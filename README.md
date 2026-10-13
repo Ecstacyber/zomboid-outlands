@@ -1,2 +1,4 @@
 # zomboid-outlands
 Project Zomboid save files for The Outlands
+
+Place these folders under %USERPROFILE%/Zomboid
