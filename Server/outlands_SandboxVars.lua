@@ -772,7 +772,55 @@ SandboxVars = {
     VRO_EnableEngineRebuild = false,
     -- Use the original repair system that allows repairs to be done standing in place, doesn't use a welding mask, any sounds or animations.
     VRO_UseVanillaFixingRecipes = false,
-    VRO_EnableFullVehicleSalvaging = true,
+    -- When enabled, repairing a part no longer increases its repair counter, so repairs never get progressively harder or less effective. (If the Old Repair System is enabled, this setting does nothing)
+    VRO_DisableDiminishingRepairs = false,
+    -- When enabled, parts at 0 condition can be repaired, whether loose in your inventory or installed on a vehicle. Windows and tire parts are excluded and still can't be repaired once fully broken. (If the Old Repair System is enabled, this setting does nothing)
+    VRO_RepairFullyBrokenParts = false,
+    -- Allow repair materials and tools stored in adjacent containers you can reach to be used without moving them into your inventory first.
+    VRO_UseNearbyContainers = true,
+    -- Allow repair materials and tools lying on the ground within reach to be used.
+    VRO_SearchNearbyGroundItems = true,
+    VSO_EnableFullVehicleSalvaging = true,
+    -- How long it takes to salvage doors. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_Doors = 600,
+    -- How long it takes to salvage military / large doors. Higher is slower. Default 700. Min: 1 Max: 5000 Default: 700
+    VSO_SalvageTime_DoorsMilitary = 700,
+    -- How long it takes to salvage trunk doors. Higher is slower. Default 500. Min: 1 Max: 5000 Default: 500
+    VSO_SalvageTime_TrunkDoors = 500,
+    -- How long it takes to salvage hoods / metal covers. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_Hoods = 600,
+    -- How long it takes to salvage military hoods / armor. Higher is slower. Default 800. Min: 1 Max: 5000 Default: 800
+    VSO_SalvageTime_HoodsMilitary = 800,
+    -- How long it takes to salvage wooden parts. Higher is slower. Default 700. Min: 1 Max: 5000 Default: 700
+    VSO_SalvageTime_Wooden = 700,
+    -- How long it takes to salvage gas tanks. Higher is slower. Default 700. Min: 1 Max: 5000 Default: 700
+    VSO_SalvageTime_GasTanks = 700,
+    -- How long it takes to salvage small gas tanks. Higher is slower. Default 500. Min: 1 Max: 5000 Default: 500
+    VSO_SalvageTime_GasTanksSmall = 500,
+    -- How long it takes to salvage mufflers. Higher is slower. Default 500. Min: 1 Max: 5000 Default: 500
+    VSO_SalvageTime_Mufflers = 500,
+    -- How long it takes to salvage suspension. Higher is slower. Default 500. Min: 1 Max: 5000 Default: 500
+    VSO_SalvageTime_Suspension = 500,
+    -- How long it takes to salvage brakes. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_Brakes = 600,
+    -- How long it takes to salvage seats. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_Seats = 600,
+    -- How long it takes to salvage tires. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_Tires = 600,
+    -- How long it takes to salvage bars (bullbars / roofracks). Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_Bars = 600,
+    -- How long it takes to salvage saddlebags / misc fabrics. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_SaddlebagsFabric = 600,
+    -- How long it takes to salvage hard saddlebags. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_SaddlebagsHard = 600,
+    -- How long it takes to salvage soft-tops. Higher is slower. Default 300. Min: 1 Max: 5000 Default: 300
+    VSO_SalvageTime_SoftTops = 300,
+    -- How long it takes to salvage small misc panels. Higher is slower. Default 600. Min: 1 Max: 5000 Default: 600
+    VSO_SalvageTime_Panels = 600,
+    -- How long it takes to salvage large container tanks. Higher is slower. Default 500. Min: 1 Max: 5000 Default: 500
+    VSO_SalvageTime_ContainerTanks = 500,
+    -- How long it takes to salvage electronics. Higher is slower. Default 500. Min: 1 Max: 5000 Default: 500
+    VSO_SalvageTime_Electronics = 500,
     -- Controls fog of war for the Navigator map and the world map opened from the Navigator. Vanilla map sandbox toggles are ignored.
     NavigatorForceOpenMap = false,
     Basement = {
@@ -4529,6 +4577,8 @@ SandboxVars = {
         Modifier = 0.5,
         -- Only modify the basic materials: logs, planks, branches, twigs, firewood, charcoal and so on. The same items as the legacy Reduced Wood Weight mods. Requires game restart to take effect.
         SimpleMode = false,
+        -- Set the burn time modifier for wooden fuel, independent of its weight. A value of 1 keeps the vanilla burn time, 2 means wood burns twice as long, 0.5 half as long, and so on. Requires game restart to take effect. Min: 0.01 Max: 10.00 Default: 1.00
+        BurnTimeModifier = 1.0,
     },
     ReadFasterWhenSitting = {
         -- Fraction of normal reading time applied when sitting on the ground, on furniture, or in a vehicle. Lower = faster. 0.66 = 34% faster, 0.5 = 50% faster, 0.05 = 95% faster. Min: 0.05 Max: 1.00 Default: 0.66
