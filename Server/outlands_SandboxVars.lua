@@ -7,7 +7,7 @@ SandboxVars = {
     -- 4 = Normal
     -- 5 = Low
     -- 6 = None
-    Zombies = 4,
+    Zombies = 3,
     -- How zombies are distributed across the map. Default = Urban Focused
     -- 1 = Urban Focused
     -- 2 = Uniform
@@ -408,7 +408,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = High
     -- 5 = Insane
-    DecayingCorpseHealthImpact = 3,
+    DecayingCorpseHealthImpact = 2,
     -- Whether nearby "living" zombies have the same impact on the player's health and emotions.
     ZombieHealthImpact = false,
     -- How much blood is sprayed on floors and walls by injuries. Default = Normal
@@ -972,7 +972,7 @@ SandboxVars = {
     },
     ZombieConfig = {
         -- Set by the "Zombie Count" population option, or by a custom number here. Insane = 2.5, Very High = 1.6, High = 1.2, Normal = 0.65, Low = 0.15, None = 0.0. Min: 0.00 Max: 4.00 Default: 0.65
-        PopulationMultiplier = 0.65,
+        PopulationMultiplier = 1.2,
         -- A multiplier for the desired zombie population at the start of the game. Insane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0. Min: 0.00 Max: 4.00 Default: 1.00
         PopulationStartMultiplier = 1.0,
         -- A multiplier for the desired zombie population on the peak day. Insane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0. Min: 0.00 Max: 4.00 Default: 1.50
@@ -3770,8 +3770,10 @@ SandboxVars = {
         ReplaceBuildMenu = false,
         -- Allow players to open Knox Planning Mode for blueprints, ghost overlays, and build queues. Admins can turn this off for stricter servers.
         EnablePlanningMode = true,
-        -- Upper limit of ghost placements a single blueprint can hold. Min: 50 Max: 5000 Default: 1000
+        -- How many planned pieces players may build a blueprint up to by hand. Blueprints are never larger than 10,000 pieces. Min: 50 Max: 10000 Default: 2500
         MaxPlacementsPerBlueprint = 1000,
+        -- Lets players import, duplicate or load from Buildworks Studio blueprints bigger than the limit above (up to 10,000 pieces). Such a blueprint stays fully editable - move, remove, replace, repaint - and can be built back up to the size it arrived with, but not grown past it. When off, nothing larger than the limit above can be imported.
+        AllowOversizedImports = true,
         -- Multiplies the XP awarded when a Knox Buildworks construction finishes. Min: 0.00 Max: 10.00 Default: 1.00
         BuildXPMultiplier = 1.0,
         -- Half-size of the square a blueprint may cover, measured from its first ghost. 200 gives a 400x400 area. Min: 20 Max: 2000 Default: 200
