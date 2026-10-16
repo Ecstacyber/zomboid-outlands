@@ -706,7 +706,7 @@ SandboxVars = {
     -- 4 = 1 point penalty for every negative trait selected after the first
     NegativeTraitsPenalty = 1,
     -- The number of in-game minutes it takes to read one page of a skill book. Min: 0.00 Max: 60.00 Default: 2.00
-    MinutesPerPage = 0.11,
+    MinutesPerPage = 0.1,
     -- When enabled, crops and herbs grown inside buildings will die. Does not affect houseplants.
     KillInsideCrops = true,
     -- When enabled, the growth of plants is affected by seasons.
@@ -1103,6 +1103,8 @@ SandboxVars = {
         BeltListening = true,
         -- A switched-on walkie-talkie hooked on the belt makes a noise that attracts zombies each time it receives a line, as in hand (same volume and range, none with headphones). Off: it only makes noise for the first line received (vanilla).
         BeltNoise = true,
+        -- A switched-on walkie-talkie hooked on the belt plays the radio sound as in hand: static while it waits, then the broadcast sound (emergency broadcast or program) for each line received. Only you hear it, as in hand. Off: no sound at the belt (vanilla).
+        BeltAudio = true,
         -- In-game hours for a radio adapted for mains power to recharge an empty battery in an electrified area (generator, or grid power inside a building). The battery must be in the radio; on mains power it no longer drains. Min: 1 Max: 240 Default: 10
         MainsRechargeHours = 10,
     },
@@ -1133,13 +1135,18 @@ SandboxVars = {
         DropZoneMaxDistance = 1500,
         -- The radio announcement and its reminders give the name of the drop zone before the grid. Off: the grid only, as near the caller.
         DropZoneAnnounceName = true,
-        -- What players must give on the radio to get a drop. A weekly code changes every Monday at 00:00 (game calendar) and the previous one is still accepted for 24 hours. After 3 wrong codes in one day, the base ignores the caller until the next day. Default = Weekly code, encrypted (numbers station and codebook)
+        -- What players must give on the radio to get a drop. A rotating code changes every week, every two weeks or every month (Code change option, game calendar) and the previous one is still accepted for 24 hours. After 3 wrong codes in one day, the base ignores the caller until the next day. Default = Rotating code, encrypted (numbers station and codebook)
         -- 1 = None
         -- 2 = Fixed code, in clear on the notes
-        -- 3 = Weekly code, in clear on the notes
-        -- 4 = Weekly code, encrypted (numbers station and codebook)
+        -- 3 = Rotating code, in clear on the notes
+        -- 4 = Rotating code, encrypted (numbers station and codebook)
         AuthCode = 4,
-        -- 0: a free shortwave frequency between 10 and 25 MHz, chosen for this game (military radios, ham radios and the best civilian walkie-talkie). Never the military frequency nor 112.2 MHz. Encrypted weekly code only. (restart required) Min: 0.00 Max: 1000.00 Default: 0.00
+        -- When the rotating code (in clear or encrypted) changes, by the game calendar: every Monday at 00:00, every other Monday at 00:00, or on the 1st of each month at 00:00. The previous code is still accepted for 24 hours. On servers where game days pass quickly, the monthly change saves looking for a new code every real day. Default = Every week (Monday)
+        -- 1 = Every week (Monday)
+        -- 2 = Every two weeks (every other Monday)
+        -- 3 = Every month (1st day)
+        CodePeriod = 1,
+        -- 0: a free shortwave frequency between 10 and 25 MHz, chosen for this game (military radios, ham radios and the best civilian walkie-talkie). Never the military frequency nor 112.2 MHz. Encrypted rotating code only. (restart required) Min: 0.00 Max: 1000.00 Default: 0.00
         NumbersStationFrequency = 0.0,
         -- If minimum and maximum are both 0, no zombies spawn. Min: 0 Max: 1000 Default: 3
         MinZombies = 3,
@@ -1161,7 +1168,7 @@ SandboxVars = {
         NoteOutfits = "Army;Police;Sheriff",
         -- Outfits containing one of these words never carry notes, separated by ;.
         NoteOutfitsExcluded = "Stripper",
-        -- Chance for a dead military zombie to carry a codebook; also sets how often codebooks are found in army storage. Encrypted weekly code only. Default = Rare (1/100)
+        -- Chance for a dead military zombie to carry a codebook; also sets how often codebooks are found in army storage. Encrypted rotating code only. Default = Rare (1/100)
         -- 1 = Extremely rare (1/1000)
         -- 2 = Very rare (1/500)
         -- 3 = Rare (1/100)
@@ -1535,6 +1542,20 @@ SandboxVars = {
         HideIndividualOptions = false,
         -- When personal feedback controls are locked, controls messages, custom animations, and sound effects for everyone.
         GlobalImpactFeedback = true,
+    },
+    EverythingHasAName = {
+        -- Restricts renaming items to admins in multiplayer. Leave unchanged for singleplayer.
+        OnlyAdminCanRenameItems = false,
+        -- Restricts renaming vehicles to admins in multiplayer. Leave unchanged for singleplayer.
+        OnlyAdminCanRenameVehicles = false,
+        -- Players will be able to rename vehicles only if they have the keys for it or if the keys are in ignition. Works only in multiplayer.
+        MustHaveKeys = false,
+        -- Whether or not it's possible to rename containers. Requires restarting to take effect.
+        CanRenameContainers = true,
+        -- Whether or not it's possible to rename vehicles. Requires restarting to take effect.
+        CanRenameVehicles = true,
+        -- Whether or not it's possible to rename items. Requires restarting to take effect.
+        CanRenameItems = true,
     },
     KillCount = {
         -- May provoke stutters.
@@ -2883,6 +2904,47 @@ SandboxVars = {
         -- Allows Project Cook to use frozen food in Base Cooking and Cooking By Recipes even when the base-game recipe requires thawed ingredients. Disabled by default. Only affects Project Cook.
         AllowFrozenCooking = false,
     },
+    PropaneRefuel = {
+        -- How much fuel a gas pump uses to fill an empty propane tank.
+        -- A full pump holds 100, so at the default of 20 each pump is worth five tanks. Raise it to make propane scarcer. Min: 1 Max: 100 Default: 20
+        PropaneTankCost = 20,
+        -- How much fuel a gas pump uses to fill an empty welding torch.
+        -- Welding torches gate most metalworking, so this decides how much building a single pump is worth. Min: 1 Max: 100 Default: 4
+        BlowTorchCost = 4,
+        -- How much fuel a gas pump uses to fill an empty propane lantern bottle.
+        -- A full pump holds 100. Min: 1 Max: 100 Default: 6
+        PropaneBottleCost = 6,
+        -- If enabled, welding torches can be filled directly at gas pumps.
+        -- Disable to keep welding fuel loot-only, so metalworking still depends on finding propane tanks.
+        AllowBlowTorch = true,
+        -- If enabled, propane lantern bottles can be filled at gas pumps, making propane lanterns a renewable light source.
+        -- Disable to keep lantern fuel loot-only.
+        AllowPropaneBottle = true,
+        -- If enabled, propane tanker trucks added by other vehicle mods carry their own propane reserve you can fill from.
+        -- Has no effect unless such a mod is installed.
+        AllowPropaneTruck = true,
+        -- If enabled, a tanker parked at a working pump can be filled from it, making it a mobile propane store you can drive away and refill later.
+        -- Disable to make each tanker a one-time find that never refills.
+        AllowTankerRefill = true,
+        -- If enabled, the large static propane tanks already on the map become working propane stores you can draw from and pour into.
+        -- Disable to leave them as scenery.
+        AllowIndustrialTanks = true,
+        -- Least propane an industrial tank can be discovered holding.
+        -- At 0 some tanks are found empty. Min: 0 Max: 10000 Default: 0
+        IndustrialTankSpawnMin = 0,
+        -- Most propane an industrial tank can be discovered holding. Each tank gets its own amount between the two, so they are not all the same.
+        -- Capped by the tank's capacity. Min: 0 Max: 10000 Default: 500
+        IndustrialTankSpawnMax = 500,
+        -- How much propane an industrial tank can hold in total, including what you pour into it.
+        -- At the default 1000 a full tank is worth fifty propane tanks. Min: 0 Max: 10000 Default: 1000
+        IndustrialTankCapacity = 1000,
+        -- Least propane a tanker can be found carrying.
+        -- At 0 some tankers are found already empty. Min: 0 Max: 1000 Default: 0
+        PropaneTruckReserveMin = 0,
+        -- How much propane a tanker can hold, and the most it can be found carrying. Each truck is found with a random amount up to this.
+        -- At the default 200 a full tanker is worth ten propane tanks. Min: 0 Max: 1000 Default: 200
+        PropaneTruckReserveMax = 200,
+    },
     ProximityInventory = {
         -- Enable this if you want the Proximity Inventory to work only on zombies
         ZombieOnly = false,
@@ -3422,6 +3484,11 @@ SandboxVars = {
         -- Off by default. When enabled, Shift + Numpad "+" (rebindable in Mod Options) spawns a single flashbang directly into your inventory for quick trajectory testing.
         DebugSpawnKeyEnabled = false,
     },
+    GasPumpIndicator = {
+        -- Adds the pump's remaining fuel to its right-click menu.
+        -- Vanilla shows this number in debug mode only.
+        ShowFuelAmount = false,
+    },
     GydeTraitMags = {
         -- Allows gaining the positive version of a trait if the character started with its negative version (ie. Sunday Driver to Speed Demon)
         -- 
@@ -3872,7 +3939,7 @@ SandboxVars = {
         -- 4 = Disabled
         DesensitizedTrait = 1,
         -- If checked, regular characters can become psychopaths when they meet the defined criteria. <BHC><LINE> The criteria must be configured in the unlock section.
-        AllowRegularToPsycho = false,
+        AllowRegularToPsycho = true,
         -- Allows the Psychopath trait to grant an XP boost in Small Blade
         AllowSmallBladeXPBoost = true,
         -- Allows the Psychopath trait to grant an XP boost in Small Blunt
@@ -4525,52 +4592,66 @@ SandboxVars = {
         WearSpeedThreshold = 0.05,
     },
     ZuperCarts = {
+        -- Rare: half default chances. Default: balanced chances. Common: double default chances. Custom: use the percentages on each cart page. Editing a percentage automatically selects Custom. Type and location switches apply to every preset. Changes affect future unrolled locations; existing carts stay in the world. Default = Default
+        -- 1 = Rare
+        -- 2 = Default
+        -- 3 = Common
+        -- 4 = Custom
         SpawnPreset = 2,
+        -- Controls natural spawns in every location. Does not remove existing items.
         SpawnCarts = true,
         CartsStores = true,
-        -- Min: 0.00 Max: 100.00 Default: 35.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 35%. Min: 0.00 Max: 100.00 Default: 35.00
         CartsStoresChance = 35.0,
         CartsWarehouses = true,
-        -- Min: 0.00 Max: 100.00 Default: 15.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 15%. Min: 0.00 Max: 100.00 Default: 15.00
         CartsWarehousesChance = 15.0,
         CartsGarages = true,
-        -- Min: 0.00 Max: 100.00 Default: 0.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 0%. Min: 0.00 Max: 100.00 Default: 0.00
         CartsGaragesChance = 0.0,
         CartsStorage = true,
-        -- Min: 0.00 Max: 100.00 Default: 10.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 10%. Min: 0.00 Max: 100.00 Default: 10.00
         CartsStorageChance = 10.0,
+        -- Controls natural spawns in every location. Does not remove existing items.
         SpawnTrolleys = true,
         TrolleysStores = true,
-        -- Min: 0.00 Max: 100.00 Default: 15.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 15%. Min: 0.00 Max: 100.00 Default: 15.00
         TrolleysStoresChance = 15.0,
         TrolleysWarehouses = true,
-        -- Min: 0.00 Max: 100.00 Default: 30.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 30%. Min: 0.00 Max: 100.00 Default: 30.00
         TrolleysWarehousesChance = 30.0,
         TrolleysGarages = true,
-        -- Min: 0.00 Max: 100.00 Default: 10.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 10%. Min: 0.00 Max: 100.00 Default: 10.00
         TrolleysGaragesChance = 10.0,
         TrolleysStorage = true,
-        -- Min: 0.00 Max: 100.00 Default: 20.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 20%. Min: 0.00 Max: 100.00 Default: 20.00
         TrolleysStorageChance = 20.0,
+        -- Controls natural spawns in every location. Does not remove existing items.
         SpawnDollies = true,
         DolliesStores = true,
-        -- Min: 0.00 Max: 100.00 Default: 5.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 5%. Min: 0.00 Max: 100.00 Default: 5.00
         DolliesStoresChance = 5.0,
         DolliesWarehouses = true,
-        -- Min: 0.00 Max: 100.00 Default: 20.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 20%. Min: 0.00 Max: 100.00 Default: 20.00
         DolliesWarehousesChance = 20.0,
         DolliesGarages = true,
-        -- Min: 0.00 Max: 100.00 Default: 30.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 30%. Min: 0.00 Max: 100.00 Default: 30.00
         DolliesGaragesChance = 30.0,
         DolliesStorage = true,
-        -- Min: 0.00 Max: 100.00 Default: 15.00
+        -- Editing this percentage automatically selects the Custom preset. 0 = never; 100 = guaranteed on an eligible square. One attempt for this type/location category per building; at most one of this type per building. Default preset: 15%. Min: 0.00 Max: 100.00 Default: 15.00
         DolliesStorageChance = 15.0,
-        -- Min: 1 Max: 37 Default: 32
+        -- Base capacity, from 1 to 37. Applies to existing carts when used; lowering it never deletes cargo. Normal inventory traits still apply. A dolly carrying one approved appliance uses a separate 40-encumbrance limit. Min: 1 Max: 37 Default: 32
         CartsCapacity = 32,
-        -- Min: 1 Max: 37 Default: 37
+        -- Base capacity, from 1 to 37. Applies to existing carts when used; lowering it never deletes cargo. Normal inventory traits still apply. A dolly carrying one approved appliance uses a separate 40-encumbrance limit. Min: 1 Max: 37 Default: 37
         TrolleysCapacity = 37,
-        -- Min: 1 Max: 40 Default: 25
+        -- Base capacity, from 1 to 40. Applies to existing carts when used; lowering it never deletes cargo. Normal inventory traits still apply. A dolly carrying one approved appliance uses a separate 40-encumbrance limit. Min: 1 Max: 40 Default: 25
         DolliesCapacity = 25,
+        -- Rolling sound while pushing any cart. Also enables zombie hearing within the configured radius. Stops when stationary, released or in a vehicle.
+        RollingNoise = true,
+        -- 0-100. Controls the audible rolling sound only; zombie hearing uses the separate radius. Default: 40. Min: 0 Max: 100 Default: 40
+        RollingVolume = 40,
+        -- Walking radius in tiles, 0-30. Zero makes rolling noise cosmetic. Sneaking halves the radius; running increases it by 25%, capped at 30. Default: 8. Min: 0 Max: 30 Default: 8
+        RollingRadius = 8,
     },
     CACustomWoodWeight = {
         -- Set the weight modifier for wooden items. A value of 2 means items will weigh double the original weight, 0.5 means half the original weight, and so on. Requires game restart to take effect. Min: 0.00 Max: 10.00 Default: 0.50
