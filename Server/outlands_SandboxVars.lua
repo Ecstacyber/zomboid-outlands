@@ -1278,6 +1278,17 @@ SandboxVars = {
         JetCrashWeight = 38,
         -- Min: 0 Max: 100 Default: 37
         HelicopterCrashWeight = 37,
+        -- Min: 0 Max: 100 Default: 100
+        MetaCrashChance = 100,
+        EnableFire = true,
+        -- Min: 0 Max: 500 Default: 200
+        PassengerZombies = 200,
+        -- Min: 0 Max: 100 Default: 25
+        PlaneCrashWeight = 25,
+        -- Min: 0 Max: 100 Default: 38
+        JetCrashWeight = 38,
+        -- Min: 0 Max: 100 Default: 37
+        HelicopterCrashWeight = 37,
     },
     ArmorMakesSense = {
         -- Scales how much worn gear slows endurance recovery and makes exertion cost more. 1.0 is the default, 0 turns the weight effect off, 2.0 doubles it. Min: 0.00 Max: 3.00 Default: 1.00
@@ -3061,6 +3072,12 @@ SandboxVars = {
         -- Set chance to spawn a key in vehicle and near it (zombies, floor, buildings). Min: 0 Max: 100 Default: 70
         KeySpawn = 70,
     },
+    ZomVisFix = {
+        -- let zombies revealed by this mod also detect the player (default: true)
+        AffectZombieVision = true,
+        -- a zombie's entire width needs to be unobscured in order to be revealed by this mod (default: false)
+        HardMode = false,
+    },
     UndeadSurvivor = {
         -- The chance is a percentage, but it is shared with the other outfits - even at 100 not every zombie will wear this outfit. Min: 0.00 Max: 100.00 Default: 0.04
         StalkerChance = 0.04,
@@ -3418,6 +3435,64 @@ SandboxVars = {
         ZombieSlowdownStrength = 100,
         -- How close a zombie must be to count as touching. Higher widens the contact range slightly so zombies count from a touch further out; 0 requires true body overlap. Min: 0 Max: 100 Default: 30
         ZombieContactSensitivity = 30,
+    },
+    ComputerMod = {
+        -- Min: 0 Max: 100 Default: 14
+        DiscSpawnChance = 14,
+        -- Min: 0 Max: 300 Default: 100
+        GameDiscWeightPercent = 100,
+        -- Min: 0 Max: 300 Default: 100
+        SystemDiscWeightPercent = 100,
+        -- Min: 0 Max: 300 Default: 100
+        BlankDiscWeightPercent = 100,
+        -- Min: 0 Max: 300 Default: 100
+        HackDiscWeightPercent = 100,
+        -- Min: 0 Max: 100 Default: 60
+        PreinstalledGameChance = 60,
+        -- Min: 0 Max: 100 Default: 34
+        PasswordChance = 34,
+        -- Min: 0 Max: 100 Default: 12
+        FramePasswordNoteChance = 12,
+        -- Min: 0 Max: 100 Default: 18
+        NearbyPasswordNoteChance = 18,
+        -- Min: 0 Max: 10 Default: 1
+        HackRequiredElectricalLevel = 1,
+        -- Min: 0 Max: 100 Default: 28
+        EmptyFolderChance = 28,
+        -- Min: 0 Max: 100 Default: 12
+        FolderMagazineChance = 12,
+        -- Min: 0 Max: 100 Default: 18
+        FolderNewspaperChance = 18,
+        -- Min: 0 Max: 100 Default: 9
+        FolderVideoChance = 9,
+        -- Min: 0 Max: 100 Default: 10
+        PaintFileChance = 10,
+        -- Min: 0 Max: 100 Default: 6
+        ComponentSpawnChance = 6,
+        -- Min: 0 Max: 100 Default: 18
+        FoundComputerBadPartChance = 18,
+        -- Min: 0 Max: 100 Default: 1
+        FoundComputerBrokenPartChance = 1,
+        -- Min: 0 Max: 300 Default: 100
+        ComponentWearRate = 100,
+        EnableGameInstallVirus = true,
+        -- Min: 0 Max: 100 Default: 8
+        GameInstallVirusChance = 8,
+        EnableBoardApp = true,
+        EnableChatApp = true,
+        EnableCommerceApp = true,
+        NetworkOutageOnPowerLoss = true,
+        NetworkTerminalNeedsPower = true,
+        -- Min: 1 Max: 168 Default: 24
+        MarketShopRefreshHours = 24,
+        -- Min: 1 Max: 168 Default: 24
+        MarketJobRefreshHours = 24,
+        -- Min: 0 Max: 100 Default: 42
+        MailAccountChance = 42,
+        -- Min: 0 Max: 100 Default: 55
+        MailLoggedInChance = 55,
+        -- Min: 0 Max: 100 Default: 28
+        SecretSiteHintChance = 28,
     },
     ConditionalSpeech = {
         SpeechCanAttractZombies = true,
