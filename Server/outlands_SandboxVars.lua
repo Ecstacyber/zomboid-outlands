@@ -3895,7 +3895,7 @@ SandboxVars = {
         -- Enables disassembly and scrap for New Music devices.
         Disassembly = true,
         -- Allows the base mod Zomboid OST items to spawn. Uncheck to disable them.
-        ZomboidOST = true,
+        ZomboidOST = false,
         -- If enabled, vanilla CDs and CD players are replaced by New Music versions.
         ConvertVanillaCDsAndCDPlayers = true,
         -- If enabled, cassettes, vinyl records, and CDs can spawn inside their case, cover, or jacket items (if one exists).
