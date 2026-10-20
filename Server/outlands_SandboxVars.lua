@@ -4284,7 +4284,7 @@ SandboxVars = {
         IlliterateSpeedMultiplier = 0.0,
         RecoverProfessionAndTraitsBonuses = false,
         -- Toggling this on will allow people to transcribe XP earned from watching TV/VHS. Note: This means players can carry over watched XP between characters cumulatively.
-        TranscribeTVXP = false,
+        TranscribeTVXP = true,
         -- Recovery percentage for passive skills (Fitness + Strength).
         -- Set this to -1 to use the General Skill Recovery Percentage. Min: -1 Max: 100 Default: 0
         RecoverPassiveSkills = 0,
@@ -4783,5 +4783,29 @@ SandboxVars = {
         -- i.e. 0.2 means you get 80% less stressed and unhappy while hugging.
         --  Min: 0.00 Max: 1.00 Default: 0.20
         MoodDecreaseModifier = 0.2,
+        -- Whether just holding a plushie in your hand, having it equipped on you or attached to your backpack, has a passive effect.
+        -- Doesn't stack with multiple plushies and doesn't apply when you're hugging a plushie.
+        -- 
+        PassiveEffect = true,
+        -- How much unhappiness to remove (negative) or add (positive) every game world minute while you're holding a plushie.
+        --  Min: -100.00 Max: 100.00 Default: -0.10
+        PassiveUnhappinessPerMinute = -0.1,
+        -- If "Unhappiness Per Minute" is negative, this is the minimum unhappiness below which holding a plushie won't reduce unhappiness.
+        -- Otherwise, this is the maximum unhappiness above which holding a plushie won't add unhappiness.
+        --  Min: 0.00 Max: 100.00 Default: 40.00
+        PassiveUnhappinessLimit = 40.0,
+        -- How much stress to remove (negative) or add (positive) every game world minute while you're holding a plushie.
+        -- Note that nicotine stress isn't affected.
+        --  Min: -100.00 Max: 100.00 Default: -0.13
+        PassiveStressPerMinute = -0.125,
+        -- If "Stress Per Minute" is negative, this is the minimum stress below which holding a plushie won't reduce stress.
+        -- Otherwise, this is the maximum stress above which holding a plushie won't add stress.
+        --  Min: 0.00 Max: 100.00 Default: 40.00
+        PassiveStressLimit = 40.0,
+        -- All unhappiness and stress you gain from any sources while holding a plushie is multiplied by this.
+        -- 
+        -- i.e. 0.85 means you get 15% less stressed and unhappy while holding a plushie.
+        --  Min: 0.00 Max: 1.00 Default: 0.85
+        PassiveMoodDecreaseModifier = 0.85,
     },
 }
