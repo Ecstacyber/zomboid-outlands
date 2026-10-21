@@ -776,6 +776,8 @@ SandboxVars = {
     VRO_DisableDiminishingRepairs = false,
     -- When enabled, parts at 0 condition can be repaired, whether loose in your inventory or installed on a vehicle. Windows and tire parts are excluded and still can't be repaired once fully broken. (If the Old Repair System is enabled, this setting does nothing)
     VRO_RepairFullyBrokenParts = false,
+    -- When enabled, parts that normally require another part to be uninstalled first — like brakes or suspension under a tire, or a window with armor on it — can be repaired without removing that part first. (If the Old Repair System is enabled, this setting does nothing)
+    VRO_DisableUninstallRequirement = false,
     -- Allow repair materials and tools stored in adjacent containers you can reach to be used without moving them into your inventory first.
     VRO_UseNearbyContainers = true,
     -- Allow repair materials and tools lying on the ground within reach to be used.
@@ -4639,6 +4641,8 @@ SandboxVars = {
         Status_tiredMultiplierPreset = 1,
         -- Custom factor from 0.1 to 5 applied to the selected base chance while tired; it is multiplied with other active status factors. Min: 0.10 Max: 5.00 Default: 1.20
         Status_tiredMultiplierCustom = 1.2,
+        -- Each Fitness level reduces the player's current trip chance by this percent. At 5% per level, Fitness 10 reduces it to half. Does not affect zombies. Min: 0 Max: 100 Default: 5
+        FitnessTripReduction = 5,
         -- When enabled, Clumsy sets the base trip chance to 60%.
         Trait_clumsy = true,
         -- When enabled, Short-sighted sets the base trip chance to 80%.
