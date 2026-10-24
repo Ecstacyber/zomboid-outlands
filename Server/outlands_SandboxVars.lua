@@ -1110,6 +1110,22 @@ SandboxVars = {
         -- In-game hours for a radio adapted for mains power to recharge an empty battery in an electrified area (generator, or grid power inside a building). The battery must be in the radio; on mains power it no longer drains. Min: 1 Max: 240 Default: 10
         MainsRechargeHours = 10,
     },
+    SignalSmoke = {
+        -- How long the colored smoke of a smoke grenade lasts, in real seconds. Min: 20 Max: 600 Default: 90
+        GrenadeSmokeSeconds = 90,
+        -- How long a lit road flare burns, in in-game minutes. Min: 10 Max: 720 Default: 60
+        FlareBurnMinutes = 60,
+        -- How long an activated chemlight glows, in in-game hours. The time keeps running while it is carried. Min: 1 Max: 48 Default: 8
+        ChemlightHours = 8,
+        -- How long the smoke of a homemade smoke bomb lasts, in real seconds. Min: 10 Max: 300 Default: 45
+        ImprovisedSmokeSeconds = 45,
+        -- Chance, in percent, that a homemade smoke bomb fizzles without smoke. Min: 0 Max: 100 Default: 20
+        ImprovisedDudChance = 20,
+        -- Multiplies the chance of finding smoke grenades, road flares and chemlights in containers. 0: none. Min: 0.00 Max: 10.00 Default: 1.00
+        LootMultiplier = 1.0,
+        -- Police cars can carry road flares in their trunk.
+        FlaresInPoliceCars = true,
+    },
     MilitaryDrop = {
         -- Minimum in-game hours between two supply drops, for the whole server. Min: 1 Max: 8760 Default: 168
         CooldownHours = 168,
@@ -3380,22 +3396,6 @@ SandboxVars = {
         -- Maximum count of regular ammo parts items that get added on each dice roll in safehouse mid Min: 1 Max: 100 Default: 20
         MaxRegularSafehouseLootMid = 20,
     },
-    SignalSmoke = {
-        -- How long the colored smoke of a smoke grenade lasts, in real seconds. Min: 20 Max: 600 Default: 90
-        GrenadeSmokeSeconds = 90,
-        -- How long a lit road flare burns, in in-game minutes. Min: 10 Max: 720 Default: 60
-        FlareBurnMinutes = 60,
-        -- How long an activated chemlight glows, in in-game hours. The time keeps running while it is carried. Min: 1 Max: 48 Default: 8
-        ChemlightHours = 8,
-        -- How long the smoke of a homemade smoke bomb lasts, in real seconds. Min: 10 Max: 300 Default: 45
-        ImprovisedSmokeSeconds = 45,
-        -- Chance, in percent, that a homemade smoke bomb fizzles without smoke. Min: 0 Max: 100 Default: 20
-        ImprovisedDudChance = 20,
-        -- Multiplies the chance of finding smoke grenades, road flares and chemlights in containers. 0: none. Min: 0.00 Max: 10.00 Default: 1.00
-        LootMultiplier = 1.0,
-        -- Police cars can carry road flares in their trunk.
-        FlaresInPoliceCars = true,
-    },
     BFLightState = {
         -- How often each client sends a background BFLightState update so the server can re-broadcast it to other players. State changes are always sent immediately. Default 30 s. Lower values make remote lights react faster after a packet drop, higher values reduce MP traffic on large servers. 0 disables the background heartbeat. Min: 0.00 Max: 300.00 Default: 30.00
         heartbeatSeconds = 30.0,
@@ -3413,6 +3413,10 @@ SandboxVars = {
         directional = true,
         -- Writes what the floor-light system is doing into the console log: when a carried flashlight is marked as wanted-on, how many of this mod's items are found on the floor nearby, and when a light is created or removed. Only for reporting a problem; leave it off for normal play.
         debug = false,
+    },
+    BFBackpackAttachment = {
+        -- Allows Torch1, Torch2, Torch3 and Torch5 to use the bottom slot of any backpack that has one: regular and large hiking bags, crafted framepacks, and ALICE or military backpacks. The flashlight shares the slot with a tent or bedroll. Its model sits sideways, but the standard beam still shines forward through the character. Disabled by default.
+        enabled = false,
     },
     Bicycle = {
         -- Percent-based multiplier applied to bicycle spawn chances. Set to 0 to disable bicycle spawns entirely. Min: 0 Max: 100 Default: 30
@@ -3817,6 +3821,18 @@ SandboxVars = {
         TrampledPathSteps = 12,
         -- Game hours a path lasts after the last walker, if no snow falls (falling snow covers it faster). Min: 1.00 Max: 336.00 Default: 48.00
         TrampledPathHours = 48.0,
+        -- Only with the Immersive Snow - Viewpoint add-on: depth of the snow on the ground in Viewpoint's 3D view at the highest snow level, less while it is building up or melting. The snow also drifts deeper against buildings, steps run together into a trench and shovelled squares stand as cuttings; from 10 cm it slows you down (3D snow slows you down). Min: 5 Max: 100 Default: 35
+        SnowDepth = 35,
+        -- Only with the Immersive Snow - Viewpoint add-on (its 3D snow on the ground): from 10 cm of snow (Snow depth) wading through it tires you, from 30 cm you cannot sprint, and a vehicle you drive goes slower (at 45 cm about half its top speed). Not on squares cleared with a shovel; on trampled paths it is easier. In MP the server decides.
+        SnowSlowdown = true,
+        -- Game hours of rain that wash a full cover of snow off the ground, in stages: the snow thins out, the prints and the depth go with it; heavy rain is twice as fast. 0: all at once at the next hour, as in vanilla. In MP the server decides. Min: 0.00 Max: 48.00 Default: 3.00
+        RainWashHours = 3.0,
+        -- Only in the 3D view of Viewpoint with the Immersive Snow - Viewpoint add-on: the snow on vehicles stands out as a layer where it settles on top (the roof, the bonnet: up to about 12 cm at the last stage at 100%); clothes, the vehicles' sides, ice and frost on the glass stay flat. 0: flat, as before. Min: 0 Max: 200 Default: 100
+        SnowThickness3D = 100,
+        -- Only in the 3D view of Viewpoint with the Immersive Snow - Viewpoint add-on: the snow on the ground has a depth (prints, ruts and furrows pressed into it). Off: the ground snow is flat, as Viewpoint lays it.
+        Snow3DGround = true,
+        -- Only in the 3D view of Viewpoint with the Immersive Snow - Viewpoint add-on: the snow on vehicles lies on top as a layer with a thickness (roof, bonnet, boot). Off: the snow on vehicles is flat, as in the isometric view.
+        Snow3DVehicles = true,
     },
     ISIL = {
         -- Enables configurable suppression strength and optional suppressor durability. Disabled by default to preserve the original mod balance.
@@ -4002,6 +4018,8 @@ SandboxVars = {
         AllowScalpelDegrade = false,
         -- If enabled, saws will degrade and break with use.
         AllowSawDegrade = true,
+        -- Allows players to place corpses in a composter to produce fertilizer
+        AllowBodyCompostage = true,
         -- Enables/Disables Lab Inter Profession Starting Kit <LINE><LINE> While unchecked Lab Intern Profession won't start with research files
         StartingKit = true,
     },
