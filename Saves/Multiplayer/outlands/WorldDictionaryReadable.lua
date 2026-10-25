@@ -128184,6 +128184,33 @@ items = {
 		obsolete = false,
 		removed = false,
 	},
+	{
+		registryID = 14394,
+		fulltype = "keerifox_MaePlushie.MaeBorowskiPlushie",
+		modID = "HugThePlushie",
+		existsAsVanilla = false,
+		isModded = true,
+		obsolete = false,
+		removed = false,
+	},
+	{
+		registryID = 14395,
+		fulltype = "keerifox_MaePlushie.NightmareEyesPlushie",
+		modID = "HugThePlushie",
+		existsAsVanilla = false,
+		isModded = true,
+		obsolete = false,
+		removed = false,
+	},
+	{
+		registryID = 14396,
+		fulltype = "keerifox_KonqiPlushie.KonqiPlushie",
+		modID = "HugThePlushie",
+		existsAsVanilla = false,
+		isModded = true,
+		obsolete = false,
+		removed = false,
+	},
 }
 
 --[[ ---- ENTITIES ---- --]]

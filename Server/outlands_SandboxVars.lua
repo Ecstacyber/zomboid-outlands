@@ -50,7 +50,7 @@ SandboxVars = {
     -- 25 = 22 Hours
     -- 26 = 23 Hours
     -- 27 = Real-time
-    DayLength = 4,
+    DayLength = 3,
     StartYear = 1,
     -- Month in which the game starts. Default = July
     -- 1 = January
@@ -1135,7 +1135,7 @@ SandboxVars = {
         DropMinDistance = 150,
         -- Maximum distance in tiles between the player who calls and the drop point. Min: 0 Max: 3000 Default: 400
         DropMaxDistance = 400,
-        -- In-game hours between two reminders, on the military frequency, of the grid of a drop whose supply cases are all still unopened. Reminders stop when a case is opened, or after the hours to recover a drop. 0 = no reminder. Min: 0 Max: 168 Default: 6
+        -- In-game hours between two reminders, on the military frequency, of the grid of a drop whose supply cases are all still unopened, and of an open reconnaissance or clearance order. Drop reminders stop when a case is opened, or after the hours to recover a drop; mission reminders stop when the order closes. 0 = no reminder. Min: 0 Max: 168 Default: 6
         DropRepeatHours = 6,
         -- Near the caller: a random point between the minimum and maximum drop distances. Drop zones: inside a zone drawn by the admin (Zomboid/Lua/MilitaryDrop/dropzones.txt, or the admin tool); without any usable zone, a vanilla town, else near the caller. Zones if one is near: a zone closer than the zone range below, else near the caller. Default = Near the caller
         -- 1 = Near the caller
@@ -3574,7 +3574,7 @@ SandboxVars = {
         -- Allows gaining the positive version of a trait if the character started with its negative version (ie. Sunday Driver to Speed Demon)
         -- 
         -- If enabled with consumable magazines off, the positive trait will be given upon reading the magazine.
-        NegativeToPositive = false,
+        NegativeToPositive = true,
         -- Reading a trait magazine will remove the associated trait if the player has it.
         ReadRemove = false,
         -- If enabled, magazines are 1-time use. Reading a magazine will consume the item and remove it from your inventory.
@@ -3836,11 +3836,11 @@ SandboxVars = {
     },
     ISIL = {
         -- Enables configurable suppression strength and optional suppressor durability. Disabled by default to preserve the original mod balance.
-        ExtendedMode = false,
+        ExtendedMode = true,
         -- Suppressors lose durability whenever the weapon is fired and are destroyed when exhausted. Only applies while Extended Realism Mode is enabled.
         EnableDurability = true,
         -- Adjusts suppressor wear by ammunition caliber. Small calibers consume less durability, while rifle and shotgun ammunition consume more. Unknown ammunition uses the standard 9mm wear rate.
-        CaliberBasedWear = true,
+        CaliberBasedWear = false,
         -- Percentage reduction applied to firearm sound radius and volume in Extended Realism Mode. Min: 0 Max: 100 Default: 60
         ProfessionalNoiseReduction = 60,
         -- Percentage reduction applied to firearm sound radius and volume in Extended Realism Mode. Min: 0 Max: 100 Default: 40
@@ -3850,13 +3850,13 @@ SandboxVars = {
         -- Percentage reduction applied to firearm sound radius and volume in Extended Realism Mode. Min: 0 Max: 100 Default: 20
         WaterBottleNoiseReduction = 20,
         -- Number of 9mm-equivalent shots before a professional suppressor is destroyed. Min: 1 Max: 10000 Default: 500
-        ProfessionalDurability = 500,
+        ProfessionalDurability = 1000,
         -- Number of 9mm-equivalent shots before a metal pipe suppressor is destroyed. Min: 1 Max: 10000 Default: 100
-        MetalPipeDurability = 100,
+        MetalPipeDurability = 500,
         -- Number of 9mm-equivalent shots before a hand torch suppressor is destroyed. Min: 1 Max: 10000 Default: 20
-        HandTorchDurability = 20,
+        HandTorchDurability = 50,
         -- Number of 9mm-equivalent shots before a water bottle suppressor is destroyed. Min: 1 Max: 10000 Default: 5
-        WaterBottleDurability = 5,
+        WaterBottleDurability = 10,
     },
     KnoxBuildworks = {
         -- The sidebar Build button opens Knox Buildworks instead of the vanilla Build Menu. When this is off, the Build button keeps vanilla as the primary action and exposes Knox Buildworks from its hover drawer.
