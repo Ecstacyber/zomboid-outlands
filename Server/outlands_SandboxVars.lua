@@ -1195,7 +1195,7 @@ SandboxVars = {
         -- 6 = Debug (1/2)
         CodebookDropRate = 3,
         -- Words searched in the zombie outfit name, separated by ;. Excluded outfits also apply.
-        CodebookOutfits = "Army",
+        CodebookOutfits = "Army;Police",
         -- Needs the Signal Smoke mod: green smoke marks the crate when it lands, for this many in-game minutes. 0: no smoke. Without Signal Smoke, this option does nothing. Min: 0 Max: 1440 Default: 60
         CrateSmokeMinutes = 60,
         -- Maximum trust each character can earn per in-game day, excluding supply drops. 0: only drops change trust. Min: 0 Max: 100 Default: 10
@@ -3023,6 +3023,12 @@ SandboxVars = {
         -- Small pieces of the soap can be combined. The merging of the soap occurs without segmentation.
         MergeableSoap = false,
     },
+    ImmersiveSuicide = {
+        -- When checked, player will always become a zombie after suicide, even if not infected.
+        ForceZombification = false,
+        -- Do you want a suicide confirmation popup to appear before performing a suicide?
+        ShowConfirmationModal = true,
+    },
     CommonSense = {
         -- Print server output.
         Debug = false,
@@ -4344,6 +4350,43 @@ SandboxVars = {
         CraftRecipe = "",
         -- USE WITH CAUTION.  Example syntax: ModDataKey1|ModDataKey2 Transcription will store a copy of the corresponding table from the player's mod data.  This can create significant issues if the data is large.  If you're not sure what any of this means, ignore it, and leave blank.
         ModDataTrack = "",
+    },
+    SurvivorBriefing = {
+        -- One look for every player on this server, or each player picks their own in the mod's options. Default = Each player picks
+        -- 1 = Each player picks
+        -- 2 = Classic
+        -- 3 = Inverted
+        -- 4 = Minimal
+        -- 5 = Camcorder (VHS)
+        -- 6 = Survivor's Journal
+        -- 7 = Case File
+        -- 8 = Emergency Broadcast
+        -- 9 = Agent (Division)
+        -- 10 = Y2K
+        -- 11 = Hip-hop (90s rap)
+        -- 12 = Terminal
+        -- 13 = Cinematic
+        -- 14 = 16-bit RPG
+        -- 15 = Quarantine Notice
+        -- 16 = Newspaper
+        -- 17 = Military Briefing
+        -- 18 = Umbrella
+        -- 19 = Wayne Enterprises
+        -- 20 = Red Dead
+        -- 21 = Hotline Miami
+        -- 22 = Max Payne
+        -- 23 = Glitch
+        -- 24 = Dying Light
+        Look = 1,
+        -- Switch the briefing's sounds off for every player, or let each player set their own volume. Default = Each player picks
+        -- 1 = Each player picks
+        -- 2 = Off for everyone
+        Sounds = 1,
+        -- Movement in the looks (rising lines, typed text, sliding bars) for every player, or each player picks. Default = Each player picks
+        -- 1 = Each player picks
+        -- 2 = Off for everyone
+        -- 3 = On for everyone
+        Motion = 1,
     },
     TakeABathAndShower = {
         -- This checkbox option does nothing itself.
