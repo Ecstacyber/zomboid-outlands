@@ -1079,6 +1079,16 @@ SandboxVars = {
         Butchering = 1.0,
         -- Rate at which Glassmaking skill levels up. Min: 0.00 Max: 1000.00 Default: 1.00
         Glassmaking = 1.0,
+        -- Rate at which Art skill levels up. Min: 0.00 Max: 1000.00 Default: 1.00
+        Art = 1.0,
+        -- Rate at which Cleaning skill levels up. Min: 0.00 Max: 1000.00 Default: 1.00
+        Cleaning = 1.0,
+        -- Rate at which Dancing skill levels up. Min: 0.00 Max: 1000.00 Default: 1.00
+        Dancing = 1.0,
+        -- Rate at which Meditation skill levels up. Min: 0.00 Max: 1000.00 Default: 1.00
+        Meditation = 1.0,
+        -- Rate at which Music skill levels up. Min: 0.00 Max: 1000.00 Default: 1.00
+        Music = 1.0,
         -- Min: 0.00 Max: 1000.00 Default: 1.00
         Insanity = 1.0,
     },
@@ -1127,6 +1137,20 @@ SandboxVars = {
         FlaresInPoliceCars = true,
     },
     MilitaryDrop = {
+        -- A storm or power-grid outage can damage a relay. Repairs use Electronic Scrap only. Backup link after 72 game hours.
+        RelayEnabled = true,
+        -- Minimum game days after repair or backup before another relay failure. Min: 1 Max: 365 Default: 7
+        RelayRearmDays = 7,
+        -- Daily capped trust for a verified concentration. 0 disables reports. Same area: one report per 24 game hours. Min: 0 Max: 20 Default: 1
+        HordeReportGain = 1,
+        -- Daily capped trust for one acknowledgement per personal recovered drop. 0 disables acknowledgements. Min: 0 Max: 20 Default: 1
+        ReceiptGain = 1,
+        -- Bonus for two categories, rotated each Monday. Included in the daily trust cap. 0 disables the bonus. Min: 0 Max: 200 Default: 50
+        WeeklyBonusPercent = 50,
+        -- 100: normal attraction, 0: no rotor attraction. The configured landing horde still spawns. Min: 0 Max: 300 Default: 100
+        RotorNoisePercent = 100,
+        -- 100: normal attraction at actual delivery, 0: no landing attraction. The configured horde still spawns. Min: 0 Max: 300 Default: 100
+        LandingNoisePercent = 100,
         -- Minimum in-game hours between two supply drops, for the whole server. Min: 1 Max: 8760 Default: 168
         CooldownHours = 168,
         -- 0: a free frequency between 120 and 170 MHz, chosen by the server for this game and written on the military notes (players must find it). A fixed value is visible to every player. Rounded to the radio tuning step (0.2 MHz). 112.2 MHz is reserved. (restart required) Min: 0.00 Max: 1000.00 Default: 0.00
@@ -1172,12 +1196,12 @@ SandboxVars = {
         MaxZombies = 30,
         -- Number of loot rolls for the crate: each roll can add a supply case. Min: 1 Max: 100 Default: 6
         CaseRolls = 6,
-        -- Chance for a dead zombie to carry a note with the military frequency and, depending on the code option, the code or the numbers station frequency. Default = Normal (1/50)
-        -- 1 = Extremely rare (1/1000)
-        -- 2 = Very rare (1/500)
-        -- 3 = Rare (1/100)
-        -- 4 = Normal (1/50)
-        -- 5 = Common (1/25)
+        -- Chance for an eligible dead zombie to carry a military memo. Also controls memos in police desks, archives and lockers, military storage and fire station lockers. Default = Normal (1/10)
+        -- 1 = Extremely rare (1/200)
+        -- 2 = Very rare (1/100)
+        -- 3 = Rare (1/20)
+        -- 4 = Normal (1/10)
+        -- 5 = Common (1/5)
         -- 6 = Debug (1/2)
         NoteDropRate = 4,
         -- Only zombies whose outfit matches the list below can carry the notes.
@@ -1186,12 +1210,12 @@ SandboxVars = {
         NoteOutfits = "Army;Police;Sheriff",
         -- Outfits containing one of these words never carry notes, separated by ;.
         NoteOutfitsExcluded = "Stripper",
-        -- Chance for a dead military zombie to carry a codebook; also sets how often codebooks are found in army storage. Encrypted rotating code only. Default = Rare (1/100)
-        -- 1 = Extremely rare (1/1000)
-        -- 2 = Very rare (1/500)
-        -- 3 = Rare (1/100)
-        -- 4 = Normal (1/50)
-        -- 5 = Common (1/25)
+        -- Chance for an eligible dead military zombie to carry a codebook. Also controls codebooks in military storage and police desks, archives and armouries. Encrypted rotating code only. Default = Rare (1/20)
+        -- 1 = Extremely rare (1/200)
+        -- 2 = Very rare (1/100)
+        -- 3 = Rare (1/20)
+        -- 4 = Normal (1/10)
+        -- 5 = Common (1/5)
         -- 6 = Debug (1/2)
         CodebookDropRate = 3,
         -- Words searched in the zombie outfit name, separated by ;. Excluded outfits also apply.
@@ -1218,11 +1242,11 @@ SandboxVars = {
         ReconHours = 48,
         -- In-game hours after a recon order closes before the next one (plus or minus 25 percent). Min: 1 Max: 720 Default: 24
         ReconIntervalHours = 24,
-        -- Trust for the character who kills the most zombies of the announced horde when 90 percent are dead. Kills are personal, including within a faction. 0 disables clearance orders. Min: 0 Max: 20 Default: 5
+        -- Trust for the character with the most eligible kills when the shared target is reached. 0 disables clearance orders. Min: 0 Max: 20 Default: 5
         CleanupGain = 5,
-        -- In-game hours to bring down 90 percent of the horde. Min: 1 Max: 720 Default: 72
+        -- In-game hours to reach the shared clearance target. Min: 1 Max: 720 Default: 72
         CleanupHours = 72,
-        -- Zombies of the horde that appears in the announced zone when a player first comes near. The order is fulfilled when 90 percent of them are dead. Min: 1 Max: 1000 Default: 30
+        -- Size of the horde deployed in the zone. Target: 90 percent of the actual horde, rounded up. Any ground-level infected killed inside the circle also counts; tracked horde members count outside. Min: 1 Max: 1000 Default: 30
         CleanupQuota = 30,
         -- In-game hours after a clearance order closes before the next one (plus or minus 25 percent). Min: 1 Max: 720 Default: 48
         CleanupIntervalHours = 48,
@@ -3207,16 +3231,24 @@ SandboxVars = {
         Ammo_m13 = 30,
     },
     ammomakerOptions = {
+        -- Activate primers as additional ammo component and full process tree to produce them
+        Primers = false,
         -- Adjust crafting speed for all Ammo Maker recipes Min: 1 Max: 10 Default: 1
         CraftingSpeed = 1,
         -- Bulk size for produce ammo recipes (reloading press) Min: 10 Max: 100 Default: 10
         ProduceAmmoBulkSize = 10,
         -- Bulk size for disassemble ammo bulk recipe (reloading press) Min: 10 Max: 100 Default: 10
         DisassembleAmmoBulkSize = 10,
-        -- Nitre per pot of bird excrement Min: 1 Max: 100 Default: 10
+        -- Bulk size for make primer recipe Min: 10 Max: 100 Default: 10
+        MakePrimerBulkSize = 10,
+        -- Nitre per pot of bird excrement Min: 1 Max: 100 Default: 20
         NitreYield = 10,
         -- Bird excrement yield per 20g of 'is seed' items (bird feeder) Min: 1 Max: 5 Default: 1
         BirdExYield = 1,
+        -- Days until nitre-rich material decomposes into nitre (nitre bed) Min: 1 Max: 365 Default: 7
+        NitreBedDays = 7,
+        -- Multiplier for the amount of nitre produced (nitre bed) Min: 1 Max: 10 Default: 1
+        NitreBedYield = 1,
         -- Minimum spawn amount per pile (foraging) Min: 1 Max: 200 Default: 8
         BirdExSpawnMin = 8,
         -- Maximum spawn amount per pile (foraging) Min: 1 Max: 200 Default: 24
@@ -3229,7 +3261,7 @@ SandboxVars = {
         CasingsSpawnMin = 1,
         -- Maximum spawn amount per stack (foraging) Min: 1 Max: 20 Default: 3
         CasingsSpawnMax = 3,
-        -- Hours until dropped casings are removed Min: 1 Max: 720 Default: 168
+        -- Hours until dropped casings are removed (0: Never remove them) Min: 0 Max: 720 Default: 168
         DroppedCasingsLifetime = 168,
         -- Percentage of old casings returned when firing regular firearms or reloading revolvers and break-action firearms Min: 0 Max: 100 Default: 10
         OldCasingsPercentage = 10,
@@ -3241,6 +3273,8 @@ SandboxVars = {
         CasingIconsCalibre = true,
         -- Adds additional seeds to the player inventory when using the collect seeds recipe from the base game
         CollectAdditionalSeeds = true,
+        -- Consider base game doorknobs as brass and adjust doorknob forge recipe accordingly
+        BrassDoorknobs = true,
         -- Allow ammo conversion recipes of supported mods
         AllowConvertRecipes = false,
         -- Shows inactive recipes as N/A in the crafting menu
@@ -3892,6 +3926,258 @@ SandboxVars = {
         -- Require paint and a paintbrush for pre-colored Expanded recipes and selected wall finishes during construction. Disable to build those colors without paint. Does not change vanilla painting of existing walls or bucket capacity.
         RequireConstructionPaint = true,
     },
+    Text = {
+        -- Enable/disable all mechanics related to Music (moodles, traits, interactions, ...).
+        DividerMusicNew = true,
+        -- Enable/disable all mechanics related to Dancing (moodles, traits, interactions, ...).
+        DividerDancingNew = true,
+        -- Enable/disable all mechanics related to Meditation and Yoga (moodles, traits, interactions, ...).
+        DividerMeditationNew = true,
+        -- Enable/disable all mechanics related to Hygiene and Cleaning (moodles, traits, interactions, ...).
+        DividerHygiene = true,
+        -- Enable/disable all mechanics related to Art (moodles, traits, interactions, ...).
+        DividerArt = true,
+        -- This is only a line separator, checking it has no effect.
+        LSDividerOther = false,
+        -- This is only a line separator, checking it has no effect.
+        DividerDebug = false,
+    },
+    LSAmbt = {
+        -- Toggle ambitions on or off. Warning: Disabling this will reset all current player progress on ambitions.
+        Toggle = true,
+        -- The number of in game hours that must pass before a player can toggle on or off a recently activated/deactivated ambition again. Min: 1 Max: 1000 Default: 36
+        Cooldown = 36,
+        -- The maximum number of incomplete ambitions players can activate and pursue. Passive ambitions are excluded. Min: 1 Max: 100 Default: 1
+        MaxInProgress = 1,
+        -- The maximum number of ambitions players can activate overall, including both completed and in-progress ambitions. Min: 1 Max: 100 Default: 3
+        MaxTotal = 3,
+        -- Whether or not resets after editing ambitions' goals apply for players currently working towards them. Forced resets still apply for everyone.
+        ResetException = false,
+        -- Hidden ambitions won't display clues on how to unlock them.
+        HideTips = false,
+    },
+    Music = {
+        -- Controls how strong music related activities are for the musician. Higher values increase their effectiveness on mood and xp gains. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+        -- Controls how strong the effects of listening to music are. Higher values increase it's effectiveness on mood. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        ListeningStrengthMultiplier = 2,
+        -- Chance of learning a new song when practicing with an instrument. Music level 2 is required to start learning songs. Default = Normal
+        -- 1 = Very Difficult
+        -- 2 = Difficult
+        -- 3 = Normal
+        -- 4 = Easy
+        -- 5 = Very Easy
+        LearningChance = 3,
+        -- Whether or not playing music is physically taxing. Default = Enabled
+        -- 1 = Enabled
+        -- 2 = Practicing only
+        -- 3 = Disabled
+        Metabolics = 1,
+    },
+    Dancing = {
+        -- Controls how powerful dancing is. Higher values increase it's effectiveness. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+    },
+    Meditation = {
+        -- Controls how powerful meditation is. Higher values increase it's effectiveness. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+        -- Controls the duration of all mindfulness states. Default = Normal
+        -- 1 = Short
+        -- 2 = Normal
+        -- 3 = Long
+        MindfulnessDuration = 2,
+        -- How much healing occurs during the Perfect Mindfulness state.
+        -- The amount varies depending on your character overall health and game-time settings. Min: 0.00 Max: 10.00 Default: 2.00
+        HealFactor = 2.0,
+        -- Controls the effectiveness of the mindfulness states bonuses (stress, pain, panic, etc...). Default = Normal
+        -- 1 = Weak
+        -- 2 = Normal
+        -- 3 = Strong
+        EffectMultiplier = 2,
+        -- Enable/Disable keeping bags and backpacks on during Meditation at lower skill levels.
+        KeepBags = false,
+    },
+    LSMeditation = {
+        -- Tick this box to disable levitation at higher levels.
+        RemoveLevitation = false,
+    },
+    Yoga = {
+        -- Controls how powerful yoga is. Higher values increases the effectiveness of it's benefits. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+        -- How exhausted a character has to be before he's unable to practice Yoga. Default = At medium exhaustion (default)
+        -- 1 = None (disable the threshold)
+        -- 2 = At low exhaustion
+        -- 3 = At medium exhaustion (default)
+        -- 4 = At high exhaustion
+        Exhaustion = 3,
+        -- How embarrassed a character has to be before he's unable to practice Yoga. Default = At low embarrassment (default)
+        -- 1 = None (disable the threshold)
+        -- 2 = At low embarrassment (default)
+        -- 3 = At medium embarrassment
+        -- 4 = At high embarrassment
+        Embarrassment = 2,
+        -- Enable/Disable mats and incenses improving Yoga.
+        AidObjects = true,
+        -- Enable/Disable Yoga mat requirement for practicing the activity.
+        RequiresMat = false,
+        -- Enable/Disable keeping bags and backpacks on during Yoga.
+        KeepBags = false,
+        -- How often a character loses balance and falls during difficult Yoga poses (affected by skill). Default = Often (default)
+        -- 1 = Never
+        -- 2 = Rarely
+        -- 3 = Sometimes
+        -- 4 = Often (default)
+        -- 5 = Very Often
+        -- 6 = Two Left Feet (almost always)
+        FailChance = 4,
+        -- Yoga. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
+        YogaXPMultiplier = 1.0,
+        -- Fitness. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
+        FitnessXPMultiplier = 1.0,
+        -- Nimble. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
+        NimbleXPMultiplier = 1.0,
+    },
+    LSHygiene = {
+        -- Values below 1.0 decrease the rate, set it to 0 stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
+        HygieneNeedMultiplier = 1.0,
+        -- Values below 1.0 decrease the rate, set it to 0 stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
+        BladderNeedMultiplier = 1.0,
+        -- How many survived days it takes for a new survivor to care about hygiene. Default = 4-12 days
+        -- 1 = 1-3 days
+        -- 2 = 4-12 days
+        -- 3 = 2-4 weeks
+        -- 4 = 1-3 months
+        HygieneNeedExpectationTime = 2,
+        -- Whether or not showering and bathing cleans body and facial makeup.
+        CleansMakeup = true,
+        -- Characters won't mind having others around while bathing or using the toilet.
+        NotEmbarrassed = false,
+        -- Toilets and other fixtures can be cleaned even while clogged.
+        CleanClogged = false,
+        -- How weak or strong the sickness from low hygiene can be. Default = Mild
+        -- 1 = Low
+        -- 2 = Mild
+        -- 3 = High
+        -- 4 = Deadly
+        ColdSeverity = 2,
+        -- Values below 1.0 lower the chance, set it to 0 to disable the mechanic. Min: 0.00 Max: 3.00 Default: 0.00
+        ColdChanceMultiplier = 0.0,
+        -- XY distance in tiles occupied by each outhouse. Min: 1 Max: 100 Default: 10
+        OuthouseRange = 10,
+        -- How many survived days it takes for a new survivor to care about their surroundings. Default = 4-12 days
+        -- 1 = 1-3 days
+        -- 2 = 4-12 days
+        -- 3 = 2-4 weeks
+        -- 4 = 1-3 months
+        CleaningExpectationTime = 2,
+        -- Chance for an unskilled character to generate waste during a skill-based activity (e.g. food scraps from cooking with low cooking skill). Default = Normal
+        -- 1 = Very Low
+        -- 2 = Low
+        -- 3 = Normal
+        -- 4 = High
+        CleaningLitterChance = 3,
+    },
+    LSArt = {
+        -- Modifies the default beauty value of all tiles, except player artworks. Min: 0.10 Max: 3.00 Default: 1.00
+        GeneralBeautyMultiplier = 1.0,
+        -- Whether or not beauty need can drop to negative levels when outdoors.
+        BeautyOutdoors = false,
+        -- Whether or not negative beauty scores can appear above outdoor tiles (will always appear if ugly outdoors is enabled).
+        BeautyShowNegative = false,
+        -- The rate at which beauty needs decreases when around ugly or neutral environments. Default = Normal
+        -- 1 = Very Slow
+        -- 2 = Slow
+        -- 3 = Normal
+        -- 4 = Fast
+        -- 5 = Very Fast
+        BeautyNeedDecayRate = 3,
+        -- How strong the effects on mood from satisfying or neglecting a character's beauty need are. Default = Normal
+        -- 1 = Very Weak
+        -- 2 = Weak
+        -- 3 = Normal
+        -- 4 = Strong
+        -- 5 = Very Strong
+        BeautyNeedStrength = 3,
+        -- Values below 1.0 lower the effect of artworks on beauty score. Min: 0.10 Max: 4.00 Default: 1.00
+        ArtworkBeautyMultiplier = 1.0,
+    },
+    LS = {
+        -- Whether or not traits can be lost or gained dynamically.
+        DynamicTraits = false,
+        -- Whether or not positive traits can be lost when DLT is enabled. 
+        --  - Never: will never lose positive traits 
+        --  - Always: can lose any lifestyle trait 
+        --  - Dynamic only: can only lose traits gained dynamically, will never lose positive traits picked during character creation Default = Never
+        -- 1 = Never
+        -- 2 = Always
+        -- 3 = Dynamic only
+        DynamicTraitsReverse = 1,
+        -- This is only a line separator, checking it has no effect.
+        DividerServer = false,
+        -- How often in game time player moddata is updated. Do not change this if you don't know what this is. Default = Set by day length (default)
+        -- 1 = Set by day length (default)
+        -- 2 = Once per minute
+        -- 3 = Per 2 minutes
+        -- 4 = Per 5 minutes
+        -- 5 = Per 10 minutes
+        -- 6 = Per 15 minutes
+        -- 7 = Per 30 minutes
+        -- 8 = Once per hour
+        -- 9 = Per 2 hours
+        -- 10 = Per 6 hours
+        -- 11 = Per 12 hours
+        -- 12 = Once per day
+        ModdataUpdate = 1,
+        -- How often in game time changes to mood are applied. Only affects passive mood gain/loss (not timed actions) Default = Set by day length (default)
+        -- 1 = Set by day length (default)
+        -- 2 = Once per minute
+        -- 3 = Per 2 minutes
+        -- 4 = Per 5 minutes
+        -- 5 = Per 10 minutes
+        -- 6 = Per 15 minutes
+        -- 7 = Per 30 minutes
+        -- 8 = Once per hour
+        -- 9 = Per 2 hours
+        MoodUpdate = 1,
+    },
+    LSComfort = {
+        -- Values below 1.0 decrease the rate, set it to 0 to stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
+        ComfortNeedMultiplier = 1.0,
+        -- Check to disable comfy chairs and beds giving positive comfort.
+        ComfortPositive = false,
+        -- Check to stop Lifestyle's Comfort need from impacting vanilla's Discomfortable moodle.
+        ComfortNoImpact = false,
+    },
+    Debug = {
+        -- Enabling this will cause other modded moodles to appear above lifestyle moodles.
+        MoodlePriority = false,
+        -- Enables manual expressions in the admin context menu
+        Expressions = false,
+        -- Enabling this will make animation names appear above some of the new animations
+        DanceAnim = false,
+        -- Prints texts. For debugging only.
+        LSVerbose = false,
+    },
     MWPWeapons = {
         -- How often MWP melee weapons spawn in containers. Normal = the pack's default tuning. Scales all weapons equally, so rare weapons stay rare relative to common ones. Stacks with the vanilla loot rarity settings. Custom uses the multiplier below. Default = Normal
         -- 1 = Extremely Rare
@@ -4182,6 +4468,25 @@ SandboxVars = {
         VehicleJumpscareChance = 10,
         -- Insanity level at which hallucinations stop occurring. Min: 1 Max: 10 Default: 10
         HallucinationCeaseLevel = 10,
+    },
+    RechargeableBatteries = {
+        -- How much time is needed to recharge a 100% empty Battery.  (Time scales with Battery % Level) Min: 0 Max: 1000 Default: 40
+        CraftTimeBase = 40,
+        -- If the player is below this Strength level, they cannot recharge Batteries. Min: 0 Max: 10 Default: 2
+        MinimumStrength = 2,
+        -- If enabled: Batteries will slowly charge during the recharge action, letting you cancel it midway.   If disabled: the recharge action has to be completed for the battery to be recharged at all.
+        DoContinuousCharging = true,
+        -- This option does nothing, and is just here to make the format better.
+        FillerBlock = false,
+        -- This will cause a Speedup/Slowdown of time, based on the players Strength Lv difference to 5.
+        StrengthBasedTime = true,
+        -- This will cut of X seconds for every level of Strength above 5. Min: 0 Max: 1000 Default: 5
+        CraftTimeSpeedup = 5,
+        -- This will add X seconds for every level of Strength below 5. Min: 0 Max: 1000 Default: 10
+        CraftTimeSlowdown = 10,
+        -- This option does nothing, and is just here to make the format better.
+        FillerBlock = false,
+        TranslationCreator = false,
     },
     RET_LTS = {
         -- Enable Prone position, disable this option if you want to use another mod that implements this position (compatibility not guaranteed), Default: enabled.
@@ -4476,6 +4781,34 @@ SandboxVars = {
         GrimeDiscomfort3 = 0.55,
         -- If you have too much Grime, you will feel a slight noxious smell.
         GrimeNoxiousSmell = true,
+    },
+    TrueSewers = {
+        -- How many zombies wait in the tunnels and side rooms. Normal: about one room in four, and a straggler now and then in the tunnels. Changing it mid-game only affects places not visited yet. Default = Normal
+        -- 1 = None
+        -- 2 = Few
+        -- 3 = Normal
+        -- 4 = Many
+        -- 5 = Infested
+        Zombies = 3,
+        -- Sledgehammer on sewer and basement walls, shovel or pickaxe through the earth: you can dig your own way between the sewers and the basements. Off: no Dig option, and Destroy works underground the way the game does. Tunnels already dug stay.
+        Digging = true,
+        -- Rare blind creatures that crawl through the deep earth galleries and hunt by sound: walk softly. Off: no new Lurker appears (those already met stay). Also none when Zombies in the sewers is set to None.
+        Lurkers = true,
+        -- How many lairs the deep galleries hold, one Lurker each, gone for good once killed. Rare: about 70 across the whole map; Extreme: about 1,400. Raising it mid-game adds lairs and never moves existing ones. Default = Rare
+        -- 1 = Rare
+        -- 2 = Few
+        -- 3 = Normal
+        -- 4 = Many
+        -- 5 = Extreme
+        LurkerDensity = 1,
+        -- Share of the sewer zombies that are bloated drowned bodies (ordinary zombies: only their look changes). Normal: about one in three. Changing it mid-game only affects places not visited yet. Default = Normal
+        -- 1 = None
+        -- 2 = Rare
+        -- 3 = Few
+        -- 4 = Normal
+        -- 5 = Many
+        -- 6 = Extreme
+        DrownedShare = 4,
     },
     UsefulBarrels = {
         -- Enables additional information for debugging purposes.
