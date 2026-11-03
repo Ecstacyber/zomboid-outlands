@@ -26570,3 +26570,244 @@ table.insert(log, {
 	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDABlack_Tier_2", registeryID = 10579, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
 	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Pink", registeryID = 11088, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
 };
+log = log or {};
+table.insert(log, {
+	-- -------------------------------------------------------
+	-- Time: 2026/11/03 20:07:15
+	{
+		type = "info",
+		timeStamp = "2026/11/03 20:07:15",
+		saveWorld = "outlands",
+		worldVersion = 249,
+		hasErrored = false,
+		itemMods = {
+			"HugThePlushie",
+			"Authentic Z - Current",
+			"VanillaFoodsExpanded",
+			"pz-vanilla",
+			"ImmersiveSnow",
+			"UndeadSuvivor",
+			"Explosives",
+			"MWPWeaponsB42",
+			"VFExpansion1",
+			"CVI",
+			"damnlib",
+			"NewMusic",
+			"VanillaGearExpanded",
+			"83gmcGseriesVans",
+			"batman_SignalSmoke",
+			"SpecialEmergencyVehicles",
+			"97bushmaster",
+			"TakeABathAndShowerNew",
+			"KI5trailers",
+			"tsarslib",
+			"alicesWeaponSling",
+			"93mustangSSP",
+			"ammomaker",
+			"VFExpansion2",
+			"92vwGolfMk2",
+			"PK42Psychopath",
+			"batman_MilitaryDrop",
+			"VehicleRepairOverhaul",
+			"ZVirusVaccine42BETA",
+			"OpenAllContainers",
+			"KnoxBuildworks",
+			"BicycleMod",
+			"BetterFlashlightsFixed",
+			"RepairableWindows",
+			"ImprovisedSilencers",
+			"ZuperCartsRebuilt",
+			"amclub",
+			"VFExpansion3",
+			"Ladders42204",
+			"isoContainers",
+			"GydeTraitMags",
+			"Navigator",
+			"Tuna_EquipmentRacks",
+			"Tuna_BookCollector",
+			"Sewars",
+			"SkillRecoveryJournal",
+			"ResearchLabInternProfession",
+			"Tuna_GunRacks",
+			"AuthenticZBackpacks+",
+			"ComputerModkum",
+			"NM_HS90",
+			"Bunnies",
+			"92amgeneralM998",
+			"RechargeableBatteries",
+			"LifestyleHobbies",
+			"TrueSewers",
+		},
+	},
+	{ type = "reg_item", fulltype = "AuthenticZClothing.Hat_GarrisonCover", registeryID = 14533, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "AuthenticZClothing.Shirt_FormalTan", registeryID = 14534, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "AuthenticZClothing.Tshirt_NavyPT_1", registeryID = 14535, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 1425, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 3330, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 6145, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 6594, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 6907, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.SpikePick", registeryID = 8484, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 10569, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 11131, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 11343, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 2695, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZBackpacksPlus.Bag_PAWSBackpackAZ", registeryID = 11936, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 6560, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 8420, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 8787, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZBackpacksPlus.Bag_JerryCanBack", registeryID = 12039, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = false, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBag_Tier_1", registeryID = 601, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBag_Tier_2", registeryID = 614, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBag_Tier_3", registeryID = 619, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Pink", registeryID = 1288, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 1425, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Yellow", registeryID = 2105, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Tier_3", registeryID = 2516, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Tier_2", registeryID = 2517, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Tier_1", registeryID = 2518, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBagTINT_Tier_1", registeryID = 2665, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBagTINT_Tier_2", registeryID = 2667, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBagTINT_Tier_3", registeryID = 2670, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Police_Tier_1", registeryID = 2761, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Police_Tier_3", registeryID = 2762, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Police_Tier_2", registeryID = 2764, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.EmptySandbag_Secondary", registeryID = 3173, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Toolbox_Secondary", registeryID = 3193, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticCanteenSilver", registeryID = 3230, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 3330, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagNBH_Tier_3", registeryID = 3565, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagNBH_Tier_2", registeryID = 3567, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagNBH_Tier_1", registeryID = 3569, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Spiffo2_Tier_1", registeryID = 3632, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Spiffo2_Tier_3", registeryID = 3645, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Spiffo2_Tier_2", registeryID = 3646, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_CamoUrban", registeryID = 3804, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDA_Tier_3", registeryID = 3957, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDA_Tier_2", registeryID = 3958, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDA_Tier_1", registeryID = 3960, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Festive_Tier_2", registeryID = 4120, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Festive_Tier_3", registeryID = 4123, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Festive_Tier_1", registeryID = 4126, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_DesertCamo_Tier_3", registeryID = 4224, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_DesertCamo_Tier_1", registeryID = 4226, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_DesertCamo_Tier_2", registeryID = 4228, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Packsport_Rim_Tier_1", registeryID = 4769, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Packsport_Rim_Tier_3", registeryID = 4771, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Packsport_Rim_Tier_2", registeryID = 4774, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ARVN_Rucksack_Tier_1", registeryID = 5208, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ARVN_Rucksack_Tier_2", registeryID = 5210, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ARVN_Rucksack_Tier_3", registeryID = 5211, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Camo", registeryID = 5500, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticCanteenDarkGrey", registeryID = 6029, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Military_Tier_2", registeryID = 6101, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Military_Tier_1", registeryID = 6102, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Military_Tier_3", registeryID = 6115, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 6145, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BEvangelo_Tier_3", registeryID = 6212, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BEvangelo_Tier_2", registeryID = 6213, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BEvangelo_Tier_1", registeryID = 6215, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 6594, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 6907, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBag_Festive_Tier_2", registeryID = 6985, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBag_Festive_Tier_1", registeryID = 6987, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBag_Festive_Tier_3", registeryID = 6991, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BHoffman_Tier_2", registeryID = 7489, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BHoffman_Tier_1", registeryID = 7490, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BHoffman_Tier_3", registeryID = 7494, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Tote_Secondary", registeryID = 7654, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Lunchbox_Secondary", registeryID = 8215, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.SpikePick", registeryID = 8484, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Cyan", registeryID = 8551, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Green", registeryID = 8976, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BMom_Tier_3", registeryID = 9357, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BMom_Tier_1", registeryID = 9359, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BMom_Tier_2", registeryID = 9360, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Cyan", registeryID = 9621, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Plasticbag_Secondary", registeryID = 10248, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BHolly_Tier_3", registeryID = 10334, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BHolly_Tier_2", registeryID = 10335, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BHolly_Tier_1", registeryID = 10338, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 10569, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Orange", registeryID = 10603, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Lunchbox2_Secondary", registeryID = 11078, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 11131, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticCanteenForestGreen", registeryID = 11328, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 11343, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Packsport_Plain_Tier_1", registeryID = 114, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Packsport_Plain_Tier_2", registeryID = 115, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Packsport_Plain_Tier_3", registeryID = 118, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDABlue_Tier_3", registeryID = 571, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDABlue_Tier_1", registeryID = 572, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDABlue_Tier_2", registeryID = 574, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Purse_Secondary", registeryID = 704, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticCanteenCadetBlue", registeryID = 1269, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Red", registeryID = 1726, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_RoadsideDuffel_Tier_2", registeryID = 1762, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_RoadsideDuffel_Tier_1", registeryID = 1763, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_RoadsideDuffel_Tier_3", registeryID = 1764, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_NormalHikingBag_Tier_3", registeryID = 1805, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_NormalHikingBag_Tier_2", registeryID = 1808, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_NormalHikingBag_Tier_1", registeryID = 1809, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Sheriff_Tier_2", registeryID = 1839, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Sheriff_Tier_1", registeryID = 1840, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Sheriff_Tier_3", registeryID = 1844, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Transparent", registeryID = 2190, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Blue", registeryID = 2275, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Purple", registeryID = 2664, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 2695, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_US", registeryID = 3089, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_BigHikingBag_Tier_3", registeryID = 3134, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_BigHikingBag_Tier_2", registeryID = 3137, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_BigHikingBag_Tier_1", registeryID = 3144, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.SeedBag_Secondary", registeryID = 3685, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Purple", registeryID = 4055, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Green", registeryID = 4223, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_MedicalBag_Tier_3", registeryID = 4362, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_MedicalBag_Tier_1", registeryID = 4363, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_MedicalBag_Tier_2", registeryID = 4364, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BWalker_Tier_2", registeryID = 4973, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BWalker_Tier_3", registeryID = 4974, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_B4BWalker_Tier_1", registeryID = 4978, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Handbag_Secondary", registeryID = 5134, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.PistolCase_Secondary", registeryID = 5292, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZBackpacksPlus.Bag_PAWSBackpackAZ", registeryID = 11936, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Garbagebag_Secondary", registeryID = 5860, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.FirstAidKit_Secondary", registeryID = 6205, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 6560, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Red", registeryID = 6747, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Kids_Tier_3", registeryID = 6936, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Kids_Tier_2", registeryID = 6938, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Kids_Tier_1", registeryID = 6943, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Blue", registeryID = 7344, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBagGrey_Tier_3", registeryID = 7480, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBagGrey_Tier_2", registeryID = 7482, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_DuffelBagGrey_Tier_1", registeryID = 7483, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SWAT_Tier_3", registeryID = 8017, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SWAT_Tier_2", registeryID = 8019, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SWAT_Tier_1", registeryID = 8022, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 8420, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 8787, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_UrbanCamo_Tier_1", registeryID = 9059, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_UrbanCamo_Tier_2", registeryID = 9069, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_UrbanCamo_Tier_3", registeryID = 9070, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Tier_2", registeryID = 9086, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Tier_3", registeryID = 9088, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticCanteenDarkGreen", registeryID = 9162, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_Schoolbag_Tier_1", registeryID = 9190, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDARed_Tier_1", registeryID = 9468, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Army_Tier_3", registeryID = 9472, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDARed_Tier_3", registeryID = 9473, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Army_Tier_2", registeryID = 9474, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDARed_Tier_2", registeryID = 9476, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_ALICEpack_Army_Tier_1", registeryID = 9477, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SpiffoBackpackAZ_Tier_1", registeryID = 9961, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SpiffoBackpackAZ_Tier_2", registeryID = 9964, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SpiffoBackpackAZ_Tier_3", registeryID = 9966, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZBackpacksPlus.Bag_JerryCanBack", registeryID = 12039, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticGymBottle_Gradient1", registeryID = 10455, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDABlack_Tier_1", registeryID = 10576, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDABlack_Tier_3", registeryID = 10577, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.Bag_SchoolBagCEDABlack_Tier_2", registeryID = 10579, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "AuthenticZClothing.AuthenticAquaBottle_Pink", registeryID = 11088, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = false }
+};

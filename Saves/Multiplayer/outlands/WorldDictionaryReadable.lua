@@ -129345,6 +129345,33 @@ items = {
 		obsolete = false,
 		removed = false,
 	},
+	{
+		registryID = 14533,
+		fulltype = "AuthenticZClothing.Hat_GarrisonCover",
+		modID = "Authentic Z - Current",
+		existsAsVanilla = false,
+		isModded = true,
+		obsolete = false,
+		removed = false,
+	},
+	{
+		registryID = 14534,
+		fulltype = "AuthenticZClothing.Shirt_FormalTan",
+		modID = "Authentic Z - Current",
+		existsAsVanilla = false,
+		isModded = true,
+		obsolete = false,
+		removed = false,
+	},
+	{
+		registryID = 14535,
+		fulltype = "AuthenticZClothing.Tshirt_NavyPT_1",
+		modID = "Authentic Z - Current",
+		existsAsVanilla = false,
+		isModded = true,
+		obsolete = false,
+		removed = false,
+	},
 }
 
 --[[ ---- ENTITIES ---- --]]

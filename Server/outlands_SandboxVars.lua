@@ -3243,7 +3243,7 @@ SandboxVars = {
         MakePrimerBulkSize = 10,
         -- Nitre per pot of bird excrement Min: 1 Max: 100 Default: 20
         NitreYield = 10,
-        -- Bird excrement yield per 20g of 'is seed' items (bird feeder) Min: 1 Max: 5 Default: 1
+        -- Bird excrement yield per 20g of seed and insect items (bird feeder) Min: 1 Max: 5 Default: 1
         BirdExYield = 1,
         -- Days until nitre-rich material decomposes into nitre (nitre bed) Min: 1 Max: 365 Default: 7
         NitreBedDays = 7,
