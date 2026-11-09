@@ -2863,22 +2863,6 @@ SandboxVars = {
         -- You can set this higher to enforce a "cooldown" between point blank kills. By default, this ensures point blank can't trigger multiple times in a single tick Min: 1.00 Max: 100000.00 Default: 1.00
         PointBlankMinTicksBetweenPointBlankKills = 1.0,
     },
-    Kamer_ShowWallHealth = {
-        -- <H2><ORANGE>Choose visiblity mode <CENTRE><TEXT>
-        -- Everyone - everyone can see menu, <LINE>Admin Only - admins/debug can see menu, <LINE>Disable - no one can see menu, <LINE> Default = Everyone
-        -- 1 = Everyone
-        -- 2 = Admin Only
-        -- 3 = Disable
-        visibility = 1,
-        -- <H2><ORANGE>Choose menu position <CENTRE><TEXT>
-        -- First - first on the list, <LINE>Middle - in between list, <LINE>Last - last on the list, <LINE>Above Repair Wall - first if 'Repair wall' mod is not enable, <LINE> Default = Above Repair Wall
-        -- 1 = First
-        -- 2 = Last
-        -- 3 = Above Repair Wall
-        position = 3,
-        -- <H2><ORANGE>Choose to show '?' icon
-        showIcons = true,
-    },
     LGExtendedPlumbing = {
         -- A rain collector plumbed into a building feeds every plumbed fixture in it, not just the one right below. Turn this off for normal plumbing.
         Enabled = true,
@@ -3743,6 +3727,8 @@ SandboxVars = {
         BloodyFootprints = true,
         -- How many steps after the blood still leave red prints. Min: 1 Max: 40 Default: 8
         BloodyFootprintSteps = 8,
+        -- Bloody footprints are also left when no snow lies: red prints on clear ground after stepping on a corpse, in any season, like the bloody tire tracks. Only with Bloody footprints on, and for whoever leaves footprints (players, zombies).
+        BloodyFootprintsNoSnow = true,
         -- Drops of blood behind a bleeding player or a wounded zombie, covered by snowfall like the footprints. In multiplayer only for players on this computer and zombies: the game does not tell other clients that a player bleeds. Off with the game's blood decals set to none.
         BloodOnSnow = true,
         -- In-game hours a tire track lasts when no snow is falling. Min: 0.50 Max: 168.00 Default: 12.00
@@ -3867,7 +3853,7 @@ SandboxVars = {
         TrampledPathHours = 48.0,
         -- Only with the Immersive Snow - Viewpoint add-on: depth of the snow on the ground in Viewpoint's 3D view at the highest snow level, less while it is building up or melting. The snow also drifts deeper against buildings, steps run together into a trench and shovelled squares stand as cuttings; from 10 cm it slows you down (3D snow slows you down). Min: 5 Max: 100 Default: 35
         SnowDepth = 35,
-        -- Only with the Immersive Snow - Viewpoint add-on (its 3D snow on the ground): from 10 cm of snow (Snow depth) wading through it tires you, from 30 cm you cannot sprint, and a vehicle you drive goes slower (at 45 cm about half its top speed). Not on squares cleared with a shovel; on trampled paths it is easier. In MP the server decides.
+        -- Only with the Immersive Snow - Viewpoint add-on (its 3D snow on the ground): from 10 cm of snow (Snow depth) wading through it tires you; no speed limits. Not on squares cleared with a shovel; on trampled paths it is easier. In MP the server decides.
         SnowSlowdown = true,
         -- Game hours of rain that wash a full cover of snow off the ground, in stages: the snow thins out, the prints and the depth go with it; heavy rain is twice as fast. 0: all at once at the next hour, as in vanilla. In MP the server decides. Min: 0.00 Max: 48.00 Default: 3.00
         RainWashHours = 3.0,
@@ -4477,7 +4463,7 @@ SandboxVars = {
         -- How much time is needed to recharge a 100% empty Battery.  (Time scales with Battery % Level) Min: 0 Max: 1000 Default: 40
         CraftTimeBase = 40,
         -- If the player is below this Strength level, they cannot recharge Batteries. Min: 0 Max: 10 Default: 2
-        MinimumStrength = 2,
+        MinimumStrength = 0,
         -- If enabled: Batteries will slowly charge during the recharge action, letting you cancel it midway.   If disabled: the recharge action has to be completed for the battery to be recharged at all.
         DoContinuousCharging = true,
         -- This option does nothing, and is just here to make the format better.
@@ -5069,91 +5055,6 @@ SandboxVars = {
         HeavyChainDurabilityPercent = 100,
         -- Rope and cloth rope lose durability once per real-time minute only while the towline is taut and the towing vehicle moves at least this speed. Heavy chain is affected by jerks only. Min: 0.01 Max: 5.00 Default: 0.05
         WearSpeedThreshold = 0.05,
-    },
-    ZombieDismemberment = {
-        Enabled = true,
-        -- Min: 0 Max: 100 Default: 45
-        LongBladeChance = 45,
-        -- Min: 0 Max: 100 Default: 25
-        AxeChance = 25,
-        -- Min: 0.00 Max: 5.00 Default: 0.75
-        DamageThreshold = 0.75,
-        -- Min: 0.00 Max: 5.00 Default: 1.80
-        UpperArmDamage = 1.8,
-        CriticalAlwaysCuts = true,
-        EnableLegs = true,
-        -- Min: 0 Max: 100 Default: 30
-        LegTargetChance = 30,
-        EnableShotguns = true,
-        -- Min: 0 Max: 100 Default: 25
-        ShotgunChance = 25,
-        EnableDecapitation = true,
-        -- Min: 0 Max: 100 Default: 5
-        DecapitationChance = 5,
-        DecapitationStrength = true,
-        DropParts = true,
-        DropCloth = false,
-        -- Min: 0 Max: 128 Default: 24
-        DropMax = 24,
-        -- Min: 0 Max: 3600 Default: 180
-        DropLife = 180,
-        -- Min: 0 Max: 200 Default: 50
-        DropDistance = 50,
-        DropFlight = true,
-        -- Does not limit amputations. One-piece allowance survives saving and loading. Cloth has its own switch. Default = Every severed limb
-        -- 1 = None
-        -- 2 = At most one
-        -- 3 = Every severed limb
-        DropPerZombie = 3,
-        DropBlood = false,
-        -- Ground-moving amputees bleed during their configured window. Leg wounds use an approximate knee position based on facing and severed side. Duration and allowance persist across saving/loading and are not renewed by further cuts.
-        CrawlBlood = true,
-        -- Each shotgun decapitation prioritizes up to six burst particles, respecting a lower configured count. Older extra particles are recycled first; maximum64 active. Extreme saturation replaces the oldest core particles. The visual core may exceed an exhausted extra budget without adding floor blood. Disabled burst, zero count or zero budget disables the core.
-        HeadBurst = true,
-        -- Min: 0 Max: 120 Default: 20
-        BleedTime = 20,
-        -- Min: 0 Max: 2048 Default: 768
-        BleedMarks = 768,
-        -- Limits ordinary extra emissions and floor blood. Core burst particles consume available budget, but remain visible when it is exhausted: a transient-only exception within the64-particle cap. Zero disables the core too. Does not replenish pools or persistent bleeding. Min: 0 Max: 256 Default: 96
-        BloodBudget = 96,
-        -- Min: 0 Max: 64 Default: 16
-        BloodMaxZombies = 16,
-        -- Dense-core pool under a living stationary amputee on the floor, including armless zombies. Grows with elapsed time and emitted blood onto neighboring loaded floors.
-        PoolBlood = true,
-        -- Remaining allowance is paced over the bleeding window so the initial pool leaves blood for later crawling. This is a maximum per pulse. Min: 1 Max: 16 Default: 12
-        BleedAmount = 12,
-        -- Min: 250 Max: 3000 Default: 250
-        BleedInterval = 250,
-        -- Min: 0.15 Max: 1.00 Default: 0.80
-        PoolRadius = 0.8,
-        -- Does not affect cloth scraps. Has its own duration and allowance, sharing the global blood budget. Saving/loading does not renew it.
-        DropPools = true,
-        -- Min: 0 Max: 15 Default: 4
-        DropPoolTime = 4,
-        -- Min: 0 Max: 24 Default: 9
-        DropPoolMarks = 9,
-        -- Adds stains and up to three visible drops at the cut. Shares the global blood limit; trails and pools may be disabled. Does not alter the original impact blood.
-        CutBlood = true,
-        -- Min: 0 Max: 64 Default: 12
-        CutBloodMarks = 12,
-        -- Min: 0.10 Max: 1.00 Default: 0.20
-        CrawlSpacing = 0.2,
-        -- Requested particle count per shotgun decapitation; zero disables particles. The first six, or all particles if fewer, receive priority. Remaining particles require space and budget.3D chunks have their own option. Min: 0 Max: 64 Default: 32
-        HeadBurstCount = 32,
-        -- Min: 250 Max: 1500 Default: 900
-        HeadBurstDuration = 900,
-        -- Requires detached pieces enabled. Whole heads only on confirmed sword or katana decapitations; shotgun uses explosion. Shares saved per-zombie allowance, total pieces, lifetime and distance. Cannot be picked up. Combat chances stay unchanged.
-        HeadDrops = true,
-        -- Up to six vanilla droplets for 650 ms from an approximate neck position. Independent of radial burst; shares global budget and 32-particle limit.
-        NeckBlood = true,
-        -- Copies the vanilla hairstyle and its original colour as part of the same static head. No beard or hat. Unknown mod hairstyles use a bald head. Enabled when a new head is created; existing heads keep their saved appearance.
-        HeadHair = true,
-        -- 0 disables solid chunks. Requires shotgun head explosion and detached-piece flight enabled; does not require whole-piece drops. Up to eight shared active flights and the global piece limit. Chunks vanish on landing and cannot become loot. Min: 0 Max: 8 Default: 6
-        HeadGoreCount = 6,
-        -- Scales only shotgun explosion blood sprites, from1 to5. Neck spray and ordinary blood retain their original size. Min: 1.00 Max: 5.00 Default: 3.00
-        HeadBurstScale = 3.0,
-        -- Controls the initial native floor splash and body stains on amputation or decapitation. Independent of extra cut blood, pools, trails, flight blood and explosions. Disable those effects too to stop all added emissions. Wound textures retain their appearance. Works in SP and MP.
-        ImpactBlood = true,
     },
     ZuperCarts = {
         -- Rare: half default chances. Default: balanced chances. Common: double default chances. Custom: use the percentages on each cart page. Editing a percentage automatically selects Custom. Type and location switches apply to every preset. Changes affect future unrolled locations; existing carts stay in the world. Default = Default
