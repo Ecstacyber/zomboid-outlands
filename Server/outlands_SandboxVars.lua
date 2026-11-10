@@ -2863,6 +2863,22 @@ SandboxVars = {
         -- You can set this higher to enforce a "cooldown" between point blank kills. By default, this ensures point blank can't trigger multiple times in a single tick Min: 1.00 Max: 100000.00 Default: 1.00
         PointBlankMinTicksBetweenPointBlankKills = 1.0,
     },
+    Kamer_ShowWallHealth = {
+        -- <H2><ORANGE>Choose visiblity mode <CENTRE><TEXT>
+        -- Everyone - everyone can see menu, <LINE>Admin Only - admins/debug can see menu, <LINE>Disable - no one can see menu, <LINE> Default = Everyone
+        -- 1 = Everyone
+        -- 2 = Admin Only
+        -- 3 = Disable
+        visibility = 1,
+        -- <H2><ORANGE>Choose menu position <CENTRE><TEXT>
+        -- First - first on the list, <LINE>Middle - in between list, <LINE>Last - last on the list, <LINE>Above Repair Wall - first if 'Repair wall' mod is not enable, <LINE> Default = Above Repair Wall
+        -- 1 = First
+        -- 2 = Last
+        -- 3 = Above Repair Wall
+        position = 3,
+        -- <H2><ORANGE>Choose to show '?' icon
+        showIcons = true,
+    },
     LGExtendedPlumbing = {
         -- A rain collector plumbed into a building feeds every plumbed fixture in it, not just the one right below. Turn this off for normal plumbing.
         Enabled = true,
@@ -2942,7 +2958,7 @@ SandboxVars = {
         AltStackCalc = false,
     },
     ProjectCook = {
-        -- Allows Project Cook to use frozen food in Base Cooking and Cooking By Recipes even when the base-game recipe requires thawed ingredients. Disabled by default. Only affects Project Cook.
+        -- Allows Project Cook to use frozen food in Base Cooking and Cooking by Recipes even when the base-game recipe requires thawed ingredients. Disabled by default. Only affects Project Cook.
         AllowFrozenCooking = false,
     },
     PropaneRefuel = {
