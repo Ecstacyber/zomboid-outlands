@@ -2863,6 +2863,22 @@ SandboxVars = {
         -- You can set this higher to enforce a "cooldown" between point blank kills. By default, this ensures point blank can't trigger multiple times in a single tick Min: 1.00 Max: 100000.00 Default: 1.00
         PointBlankMinTicksBetweenPointBlankKills = 1.0,
     },
+    Kamer_ShowWallHealth = {
+        -- <H2><ORANGE>Choose visiblity mode <CENTRE><TEXT>
+        -- Everyone - everyone can see menu, <LINE>Admin Only - admins/debug can see menu, <LINE>Disable - no one can see menu, <LINE> Default = Everyone
+        -- 1 = Everyone
+        -- 2 = Admin Only
+        -- 3 = Disable
+        visibility = 1,
+        -- <H2><ORANGE>Choose menu position <CENTRE><TEXT>
+        -- First - first on the list, <LINE>Middle - in between list, <LINE>Last - last on the list, <LINE>Above Repair Wall - first if 'Repair wall' mod is not enable, <LINE> Default = Above Repair Wall
+        -- 1 = First
+        -- 2 = Last
+        -- 3 = Above Repair Wall
+        position = 3,
+        -- <H2><ORANGE>Choose to show '?' icon
+        showIcons = true,
+    },
     LGExtendedPlumbing = {
         -- A rain collector plumbed into a building feeds every plumbed fixture in it, not just the one right below. Turn this off for normal plumbing.
         Enabled = true,
@@ -2942,7 +2958,7 @@ SandboxVars = {
         AltStackCalc = false,
     },
     ProjectCook = {
-        -- Allows Project Cook to use frozen food in Base Cooking and Cooking By Recipes even when the base-game recipe requires thawed ingredients. Disabled by default. Only affects Project Cook.
+        -- Allows Project Cook to use frozen food in Base Cooking and Cooking by Recipes even when the base-game recipe requires thawed ingredients. Disabled by default. Only affects Project Cook.
         AllowFrozenCooking = false,
     },
     PropaneRefuel = {
@@ -3458,7 +3474,7 @@ SandboxVars = {
         -- When enabled you will be slower on rough surfaces unless the bicycle has a full offroad wheel setup.
         ImmersiveMode = true,
         -- When enabled, attaching containers makes the bike harder to turn and heavy cargo slows it down. Disable for vanilla bike handling regardless of load.
-        LoadPenaltyEnabled = true,
+        LoadPenaltyEnabled = false,
         -- Maximum reduction in turn rate when all 6 containers are attached. 0 = no turning penalty. Capped at 75% to keep the bike usable. Min: 0 Max: 75 Default: 50
         MaxTurnPenalty = 50,
         -- Maximum reduction in bike speed at 20kg of cargo inside containers. Heavy cargo slows both pedal speeds proportionally; fast pedal stays faster than slow. 0 = no speed penalty. Min: 0 Max: 75 Default: 35
@@ -3924,9 +3940,9 @@ SandboxVars = {
         -- Enable/disable all mechanics related to Meditation and Yoga (moodles, traits, interactions, ...).
         DividerMeditationNew = true,
         -- Enable/disable all mechanics related to Hygiene and Cleaning (moodles, traits, interactions, ...).
-        DividerHygiene = true,
+        DividerHygiene = false,
         -- Enable/disable all mechanics related to Art (moodles, traits, interactions, ...).
-        DividerArt = true,
+        DividerArt = false,
         -- This is only a line separator, checking it has no effect.
         LSDividerOther = false,
         -- This is only a line separator, checking it has no effect.
@@ -4672,6 +4688,8 @@ SandboxVars = {
         -- 22 = Max Payne
         -- 23 = Glitch
         -- 24 = Dying Light
+        -- 25 = Days Gone
+        -- 26 = DEDSEC
         Look = 1,
         -- Switch the briefing's sounds off for every player, or let each player set their own volume. Default = Each player picks
         -- 1 = Each player picks

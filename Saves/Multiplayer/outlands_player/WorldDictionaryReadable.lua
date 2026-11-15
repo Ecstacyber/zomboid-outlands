@@ -10723,7 +10723,7 @@ items = {
 		existsAsVanilla = false,
 		isModded = true,
 		obsolete = false,
-		removed = false,
+		removed = true,
 	},
 	{
 		registryID = 1182,
@@ -15011,7 +15011,7 @@ items = {
 		existsAsVanilla = false,
 		isModded = true,
 		obsolete = false,
-		removed = false,
+		removed = true,
 	},
 	{
 		registryID = 1654,
@@ -20697,7 +20697,7 @@ items = {
 		existsAsVanilla = false,
 		isModded = true,
 		obsolete = false,
-		removed = false,
+		removed = true,
 	},
 	{
 		registryID = 2281,
@@ -35144,7 +35144,7 @@ items = {
 		existsAsVanilla = false,
 		isModded = true,
 		obsolete = false,
-		removed = false,
+		removed = true,
 	},
 	{
 		registryID = 3872,
@@ -73992,7 +73992,7 @@ items = {
 		existsAsVanilla = false,
 		isModded = true,
 		obsolete = false,
-		removed = false,
+		removed = true,
 	},
 	{
 		registryID = 8155,
@@ -79102,7 +79102,7 @@ items = {
 		existsAsVanilla = false,
 		isModded = true,
 		obsolete = false,
-		removed = false,
+		removed = true,
 	},
 	{
 		registryID = 8719,
