@@ -1,0 +1,23 @@
+DaysSinceStart = 3
+LvObfuscation = false
+93200,1,1,main,0,afeaf477-4f64-4602-870f-59e76cf9b8d6,-1
+98000,1,1,main,0,18f14182-0038-4d3b-a3d9-e02f7496f12d,-1
+101200,1,1,main,0,00616d98-0408-42d0-b1a8-cb44e8545ffc,-1
+89400,1,1,main,0,34c0f0b6-af0b-4f0b-b51c-41aa3bf9b16b,-1
+200,1,1,main,0,fe1bf109-20a0-465d-8177-b6d1df42fe36,-1
+201,1,1,main,0,ba5568fd-acf5-4701-84e1-119ba217b8e4,-1
+203,1,1,main,0,ad968fc8-cdfb-4c50-9341-45d3c6e687e1,-1
+204,1,1,main,0,d6285146-951d-4677-9842-978db57a198e,-1
+205,1,1,main,0,ea23a64d-953d-4e32-af62-1cca5d503456,-1
+91200,1,1,main,0,none,-1
+107600,1,1,main,0,none,-1
+95000,1,1,none,-1,none,-1
+206,1,1,main,0,08f4d456-d560-4ef4-a3b3-f1af1abf3cf7,-1
+207,1,1,main,0,163d0fc9-cab1-4017-a58a-209d6afe92d5,-1
+208,1,1,main,0,37061ba4-12ae-459b-9ea8-694876ca67b7,-1
+209,1,1,main,0,2935e39d-bdab-42c3-accf-244a8faa32dd,-1
+210,1,1,main,0,dd094c1d-23b5-4e4d-97a1-0976f9928f95,-1
+94200,1,1,main,0,a0d4c461-fe16-4cf5-b4ea-b5f75b1e8e72,-1
+97200,1,1,none,-1,GEN-789858,-1
+164800,1,1,none,-1,MDRP-17,-1
+21800,1,1,none,-1,MDNS-134,-1

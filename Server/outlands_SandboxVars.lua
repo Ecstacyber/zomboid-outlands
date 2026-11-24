@@ -768,6 +768,42 @@ SandboxVars = {
     CSP_XPIntermediateBase = 60.0,
     -- Base XP awarded by Advanced practice recipes. Min: 0.00 Max: 500.00 Default: 100.00
     CSP_XPAdvancedBase = 100.0,
+    -- Required skill level for Simple practice recipes (0-10). Min: 0 Max: 10 Default: 0
+    CSP_LevelSimple = 0,
+    -- Required skill level for Intermediate practice recipes (0-10). Min: 0 Max: 10 Default: 2
+    CSP_LevelIntermediate = 2,
+    -- Required skill level for Advanced practice recipes (0-10). Min: 0 Max: 10 Default: 4
+    CSP_LevelAdvanced = 4,
+    -- Enable practice recipes for Knapping. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableKnapping = true,
+    -- Enable wood carving practice recipes. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableCarvingWood = true,
+    -- Enable bone carving practice recipes. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableCarvingBone = true,
+    -- Enable surface pottery practice recipes. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnablePotterySurface = true,
+    -- Enable pottery wheel practice recipes. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnablePotteryWheel = true,
+    -- Enable practice recipes for Blacksmithing. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableBlacksmithing = true,
+    -- Enable practice recipes for Carpentry. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableCarpentry = true,
+    -- Enable practice recipes for Electronics. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableElectronics = true,
+    -- Enable practice recipes for Glassmaking. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableGlassmaking = true,
+    -- Enable practice recipes for Masonry. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableMasonry = true,
+    -- Enable practice recipes for Mechanics. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableMechanics = true,
+    -- Enable sewing practice recipes. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableTailoringSewing = true,
+    -- Enable knitting practice recipes. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableTailoringKnitting = true,
+    -- Enable practice recipes for Welding. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableWelding = true,
+    -- Enable practice recipes for First Aid. When disabled, recipes are hidden in the vanilla crafting menu, inventory context menus, and Neat Crafting only.
+    CSP_EnableFirstAid = true,
     -- Toggle whether the Engine Rebuild action is available in-game. (If Project Summer Car or another engine repair mod is enabled, this setting does nothing)
     VRO_EnableEngineRebuild = false,
     -- Use the original repair system that allows repairs to be done standing in place, doesn't use a welding mask, any sounds or animations.
@@ -2983,23 +3019,26 @@ SandboxVars = {
         -- If enabled, a tanker parked at a working pump can be filled from it, making it a mobile propane store you can drive away and refill later.
         -- Disable to make each tanker a one-time find that never refills.
         AllowTankerRefill = true,
-        -- If enabled, the large static propane tanks already on the map become working propane stores you can draw from and pour into.
-        -- Disable to leave them as scenery.
-        AllowIndustrialTanks = true,
-        -- Least propane an industrial tank can be discovered holding.
-        -- At 0 some tanks are found empty. Min: 0 Max: 10000 Default: 0
-        IndustrialTankSpawnMin = 0,
-        -- Most propane an industrial tank can be discovered holding. Each tank gets its own amount between the two, so they are not all the same.
-        -- Capped by the tank's capacity. Min: 0 Max: 10000 Default: 500
-        IndustrialTankSpawnMax = 500,
-        -- How much propane an industrial tank can hold in total, including what you pour into it.
-        -- At the default 1000 a full tank is worth fifty propane tanks. Min: 0 Max: 10000 Default: 1000
-        IndustrialTankCapacity = 1000,
-        -- Least propane a tanker can be found carrying.
-        -- At 0 some tankers are found already empty. Min: 0 Max: 1000 Default: 0
+        -- If enabled, propane can only be taken from a pump that has power -- from the grid, or from a generator when exterior generators are allowed. This matches how vanilla treats petrol.
+        -- Disable to let dead pumps still hand out propane.
+        PumpsRequirePower = true,
+        -- If enabled, every gas pump has its own propane reserve, separate from its petrol, set by the options below. Taking propane never uses up petrol.
+        -- Disable to draw propane from the pump's petrol reserve instead, so the two compete.
+        SeparatePropaneSupply = true,
+        -- Least propane a pump can start with when the supply is separate. Each pump gets its own amount between the minimum and maximum.
+        -- At the default refill cost of 20, every 20 is one full propane tank. Min: 0 Max: 10000 Default: 40
+        PumpPropaneMin = 40,
+        -- Most propane a pump can start with, and all it can ever hold, when the supply is separate. At the default 100 a full pump fills five propane tanks.
+        -- Set both to 0 to start every pump empty. Min: 0 Max: 10000 Default: 100
+        PumpPropaneMax = 100,
+        -- If enabled, pumps never run out of propane when the supply is separate. Pumps still need power.
+        -- With the supply shared, use the vanilla infinite fuel option instead.
+        PumpPropaneInfinite = false,
+        -- Least propane a tanker with no tank of its own can be found carrying. At 0 some are found empty.
+        -- Tankers that have a real propane tank part, such as Filibuster Rhymes' B42 tanker, use that tank instead and ignore this. Min: 0 Max: 1000 Default: 0
         PropaneTruckReserveMin = 0,
-        -- How much propane a tanker can hold, and the most it can be found carrying. Each truck is found with a random amount up to this.
-        -- At the default 200 a full tanker is worth ten propane tanks. Min: 0 Max: 1000 Default: 200
+        -- How much propane a tanker with no tank of its own can hold, and the most it can be found carrying. At the default 200 a full one is worth ten propane tanks.
+        -- Tankers with a real propane tank part use that tank's own capacity instead. Min: 0 Max: 1000 Default: 200
         PropaneTruckReserveMax = 200,
     },
     ProximityInventory = {
@@ -3066,7 +3105,7 @@ SandboxVars = {
         DisableLoot = false,
         -- Multiplies the amount of loot the Player receives when picking obvious stuff off the ground. Min: 0.00 Max: 100.00 Default: 1.00
         LootMultiplier = 1.0,
-        -- Toggles whether Players can pry open doors, windows, etc. using a Crowbar.
+        -- Overrides the vanilla prying doors and windows open mechanic. Also allows to force cars open.
         PryingMechanic = true,
         -- Determines the difficulty of prying open objects with a crowbar.
         -- A higher multiplier makes it more difficult to pry open objects successfully, while a lower multiplier makes it easier.
@@ -3123,6 +3162,22 @@ SandboxVars = {
         PartDamage = 0,
         -- Set chance to spawn a key in vehicle and near it (zombies, floor, buildings). Min: 0 Max: 100 Default: 70
         KeySpawn = 70,
+    },
+    ZenAnimals = {
+        -- Animals will no longer become stressed from being above ground.
+        DisableStressAboveGround = true,
+        -- Animals will no longer become stressed when exposed to rain.
+        DisableStressUnderRain = true,
+        -- Animals will no longer attack players when stressed.
+        DisableAttackIfStressed = true,
+        -- Animals will no longer be able to knock down characters with their attacks.
+        DisableKnockdownAttack = true,
+        -- Animals will no longer be able to cause laceration wounds on characters.
+        DisableCanDoLaceration = true,
+        -- When enabled, the stress gene range is locked to 0 so all newly spawned animals start genetically calm.
+        EnableZenGenome = true,
+        -- All animals inside animal zones will have 0 stress.
+        EnableZeroStress = true,
     },
     ZomVisFix = {
         -- let zombies revealed by this mod also detect the player (default: true)
@@ -4690,6 +4745,9 @@ SandboxVars = {
         -- 24 = Dying Light
         -- 25 = Days Gone
         -- 26 = DEDSEC
+        -- 27 = Arcade
+        -- 28 = Album
+        -- 29 = Radio
         Look = 1,
         -- Switch the briefing's sounds off for every player, or let each player set their own volume. Default = Each player picks
         -- 1 = Each player picks
