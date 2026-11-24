@@ -1380,6 +1380,72 @@ SandboxVars = {
         -- When enabled, sleeping in stiff gear such as armor and pads slows how fast sleep clears fatigue.
         EnableSleepPenaltyModel = true,
     },
+    BeyondTen = {
+        -- Applies only to mastery levels 11-15. Extra weapon damage for each level above 10 in the weapon's own skill: Aiming for firearms, the matching melee skill for melee weapons. 0 turns it off. Default: 3. Min: 0.00 Max: 20.00 Default: 3.00
+        WeaponDamage = 3.0,
+        -- Applies only to mastery levels 11-15. Extra melee weapon damage for each level above 10 in Strength. 0 turns it off. Default: 2. Min: 0.00 Max: 20.00 Default: 2.00
+        StrengthDamage = 2.0,
+        -- Applies only to mastery levels 11-15. Extra carry capacity for each level above 10 in Strength. 0 turns it off. Default: 1. Min: 0 Max: 5 Default: 1
+        StrengthCarry = 1,
+        -- Applies only to mastery levels 11-15. Chance for each level above 10 in Maintenance to get back a weapon condition point right after losing it. 0 turns it off. Default: 6. Min: 0.00 Max: 20.00 Default: 6.00
+        MaintenanceChance = 6.0,
+        -- Applies only to mastery levels 11-15. Each Reloading level above 10 adds 0.10 to reload speed and 0.04 to racking speed. Off: Reloading 11-15 reloads like level 10. Default: on.
+        Reloading = true,
+        -- Applies only to mastery levels 11-15. Endurance loss reduction for each level above 10 in Fitness. All endurance loss reductions together stop at 35%. 0 turns it off. Default: 2. Min: 0.00 Max: 7.00 Default: 2.00
+        FitnessEnduranceLoss = 2.0,
+        -- Applies only to mastery levels 11-15. Faster endurance recovery for each level above 10 in Fitness. Stops at 15%. 0 turns it off. Default: 2. Min: 0.00 Max: 3.00 Default: 2.00
+        FitnessEnduranceRecovery = 2.0,
+        -- Applies only to mastery levels 11-15. Endurance loss reduction while running or sprinting, for each level above 10 in Sprinting. All endurance loss reductions together stop at 35%. 0 turns it off. Default: 2. Min: 0.00 Max: 7.00 Default: 2.00
+        SprintingEnduranceLoss = 2.0,
+        -- Applies only to mastery levels 11-15. Endurance loss reduction while moving and aiming, for each level above 10 in Nimble. All endurance loss reductions together stop at 35%. 0 turns it off. Default: 1.5. Min: 0.00 Max: 7.00 Default: 1.50
+        NimbleEnduranceLoss = 1.5,
+        -- Applies only to mastery levels 11-15. Endurance loss reduction while moving and sneaking, for each level above 10 in Sneaking. All endurance loss reductions together stop at 35%. 0 turns it off. Default: 1. Min: 0.00 Max: 7.00 Default: 1.00
+        SneakingEnduranceLoss = 1.0,
+        -- Applies only to mastery levels 11-15. Endurance loss reduction while moving and sneaking, for each level above 10 in Lightfooted. All endurance loss reductions together stop at 35%. 0 turns it off. Default: 1. Min: 0.00 Max: 7.00 Default: 1.00
+        LightfootedEnduranceLoss = 1.0,
+        -- Applies only to mastery levels 11-15. Timed actions tied to a skill get this much shorter for each level above 10 in that skill. Also used for milking, shearing and other animal care cycles. 0 turns it off. Default: 2.5. Min: 0.00 Max: 10.00 Default: 2.50
+        ActionSpeed = 2.5,
+        -- Applies only to mastery levels 11-15. Extra maximum condition of crafted durable items for each level above 10 in the recipe's skill. 0 turns it off. Default: 2. Min: 0.00 Max: 10.00 Default: 2.00
+        CraftedCondition = 2.0,
+        -- Applies only to mastery levels 11-15. Extra hunger, thirst-quenching and nutrition values of food made with a recipe that gives Cooking XP, for each level above 10 in Cooking. 0 turns it off. Default: 2. Min: 0.00 Max: 10.00 Default: 2.00
+        CookingNutrition = 2.0,
+        -- Applies only to mastery levels 11-15. On: fishing calculations use Fishing and Strength levels 11-15. Off: they use level 10. Default: on.
+        FishingLevel = true,
+        -- Applies only to mastery levels 11-15. Higher maximum fish weight for each level above 10 in Fishing. Works only when "Fishing uses levels 11-15" is on. 0 turns it off. Default: 10. Min: 0.00 Max: 50.00 Default: 10.00
+        FishingWeightLimit = 10.0,
+        -- Applies only to mastery levels 11-15. On: foraged item quality and identification use Foraging levels 11-15. Off: they use level 10. Default: on.
+        ForagingLevel = true,
+        -- Applies only to mastery levels 11-15. Extra search radius in tiles for each level above 10 in Foraging. 0 turns it off. Default: 1. Min: 0 Max: 3 Default: 1
+        ForagingRadius = 1,
+        -- Applies only to mastery levels 11-15. Lower endurance and fatigue cost of foraging for each level above 10 in Foraging. 0 turns it off. Default: 5. Min: 0.00 Max: 20.00 Default: 5.00
+        ForagingCostReduction = 5.0,
+        -- Applies only to mastery levels 11-15. Milliseconds taken off the 500 ms spotting time for each level above 10 in Foraging. The time never goes below 100 ms. 0 turns it off. Default: 60. Min: 0 Max: 80 Default: 60
+        ForagingSpotTime = 60,
+        -- Applies only to mastery levels 11-15. Extra crops per harvest for each level above 10 in Farming. 0 turns it off. Default: 1. Min: 0 Max: 3 Default: 1
+        FarmingYield = 1,
+        -- Applies only to mastery levels 11-15. Chance for one more crop per harvest for each level above 10 in Farming. 0 turns it off. Default: 5. Min: 0.00 Max: 20.00 Default: 5.00
+        FarmingExtraCropChance = 5.0,
+        -- Applies only to mastery levels 11-15. Extra starting health of a planted crop for each level above 10 in Farming. 0 turns it off. Default: 1. Min: 0 Max: 5 Default: 1
+        FarmingPlantHealth = 1,
+        -- Applies only to mastery levels 11-15. On: new clothing patches get the defense of Tailoring levels 11-15. Off: they get the defense of level 10. Default: on.
+        TailoringPatchLevel = true,
+        -- Applies only to mastery levels 11-15. Higher chance to get the fabric back when removing a patch, for each level above 10 in Tailoring. 0 turns it off. Default: 5. Min: 0.00 Max: 20.00 Default: 5.00
+        TailoringPatchRecovery = 5.0,
+        -- Applies only to mastery levels 11-15. Extra animal stress removed by petting for each level above 10 in Animal Care. 0 turns it off. Default: 1. Min: 0 Max: 5 Default: 1
+        HusbandryPetStress = 1,
+        -- Applies only to mastery levels 11-15. Extra generator condition per repair for each level above 10 in Electrical, rounded to a whole number. 0 turns it off. Default: 0.5. Min: 0.00 Max: 5.00 Default: 0.50
+        ElectricalRepair = 0.5,
+        -- Applies only to mastery levels 11-15. Extra condition when repairing engine parts and lightbars for each level above 10 in Mechanics, rounded to a whole number. 0 turns it off. Default: 0.5. Min: 0.00 Max: 5.00 Default: 0.50
+        MechanicsRepair = 0.5,
+        -- Applies only to mastery levels 11-15. On: new traps use Trapping levels 11-15 for catch chance. Off: they use level 10. Default: on.
+        TrappingLevel = true,
+        -- Applies only to mastery levels 11-15. On: track inspection uses Tracking levels 11-15. Off: it uses level 10. Default: on.
+        TrackingLevel = true,
+        -- Applies only to mastery levels 11-15. On: treatment strength, pain reduction and wound handling use First Aid levels 11-15. Off: they use level 10. Default: on.
+        FirstAidLevel = true,
+        -- Applies only to mastery levels 11-15. On: animal part and meat quality chances use Butchering levels 11-15. Off: they use level 10. Default: on.
+        ButcheringLevel = true,
+    },
     ButtstrokeOption = {
         -- Min: 0.00 Max: 200.00 Default: 5.00
         Damage = 5.0,
@@ -3080,6 +3146,11 @@ SandboxVars = {
         -- 3 = Windows never break
         BreakChance = 1,
     },
+    RoosterCrow = {
+        -- On (default): chickens run to a worm put on the ground or held in a hand, and players can feed them the held worm.
+        -- Off: chickens treat worms as in the base game, and the mod stops searching the ground for worms.
+        WormRush = true,
+    },
     SandboxOptions = {
         EnableRightClick = true,
         ShowAdvanced = true,
@@ -3162,22 +3233,6 @@ SandboxVars = {
         PartDamage = 0,
         -- Set chance to spawn a key in vehicle and near it (zombies, floor, buildings). Min: 0 Max: 100 Default: 70
         KeySpawn = 70,
-    },
-    ZenAnimals = {
-        -- Animals will no longer become stressed from being above ground.
-        DisableStressAboveGround = true,
-        -- Animals will no longer become stressed when exposed to rain.
-        DisableStressUnderRain = true,
-        -- Animals will no longer attack players when stressed.
-        DisableAttackIfStressed = true,
-        -- Animals will no longer be able to knock down characters with their attacks.
-        DisableKnockdownAttack = true,
-        -- Animals will no longer be able to cause laceration wounds on characters.
-        DisableCanDoLaceration = true,
-        -- When enabled, the stress gene range is locked to 0 so all newly spawned animals start genetically calm.
-        EnableZenGenome = true,
-        -- All animals inside animal zones will have 0 stress.
-        EnableZeroStress = true,
     },
     ZomVisFix = {
         -- let zombies revealed by this mod also detect the player (default: true)
