@@ -4992,7 +4992,7 @@ SandboxVars = {
     VisibleVehicleCoupling = {
         -- When disabled, players and zombies never trip on a towline. Chance and modifier settings remain saved but are ignored.
         TripEnabled = true,
-        -- Chance to stumble when crossing a taut vehicle coupling while walking. Default = Custom
+        -- Chance to stumble when crossing a taut vehicle coupling while walking. Select Custom and set 0% to disable tripping in this movement mode, regardless of traits or character conditions. Default = Custom
         -- 1 = 15%
         -- 2 = 30%
         -- 3 = 45%
@@ -5003,7 +5003,7 @@ SandboxVars = {
         WalkChancePreset = 7,
         -- Custom walking chance, from 0 to 100%. Min: 0.00 Max: 100.00 Default: 10.00
         WalkChanceCustom = 10.0,
-        -- Chance to stumble when crossing a taut vehicle coupling while running. Default = 30%
+        -- Chance to stumble when crossing a taut vehicle coupling while running. Select Custom and set 0% to disable tripping in this movement mode, regardless of traits or character conditions. Default = 30%
         -- 1 = 15%
         -- 2 = 30%
         -- 3 = 45%
@@ -5014,7 +5014,7 @@ SandboxVars = {
         RunChancePreset = 2,
         -- Custom running chance, from 0 to 100%. Min: 0.00 Max: 100.00 Default: 30.00
         RunChanceCustom = 30.0,
-        -- Chance to stumble when crossing a taut vehicle coupling while sprinting. Default = Custom
+        -- Chance to stumble when crossing a taut vehicle coupling while sprinting. Select Custom and set 0% to disable tripping in this movement mode, regardless of traits or character conditions. Default = Custom
         -- 1 = 15%
         -- 2 = 30%
         -- 3 = 45%

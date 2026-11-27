@@ -14210,3 +14210,404 @@ table.insert(log, {
 	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11699, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
 	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZBackpacksPlus.Bag_JerryCanBack", registeryID = 12463, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = true, isLoaded = true }
 };
+log = log or {};
+table.insert(log, {
+	-- -------------------------------------------------------
+	-- Time: 2026/11/27 21:17:13
+	{
+		type = "info",
+		timeStamp = "2026/11/27 21:17:13",
+		saveWorld = "outlands-terra",
+		worldVersion = 251,
+		hasErrored = false,
+		itemMods = {
+			"Authentic Z - Current",
+			"VanillaFoodsExpanded",
+			"pz-vanilla",
+			"UndeadSuvivor",
+			"Explosives",
+			"CVI",
+			"ComputerModkum",
+			"ImmersiveSnow",
+			"NM_HS90",
+			"damnlib",
+			"NewMusic",
+			"VanillaGearExpanded",
+			"83gmcGseriesVans",
+			"SpecialEmergencyVehicles",
+			"97bushmaster",
+			"TakeABathAndShowerNew",
+			"KI5trailers",
+			"92amgeneralM998",
+			"93mustangSSP",
+			"ammomaker",
+			"MWPWeaponsB42",
+			"LifestyleHobbies",
+			"92vwGolfMk2",
+			"batman_MilitaryDrop",
+			"KnoxBuildworks",
+			"AuthenticZBackpacks+",
+			"VehicleRepairOverhaul",
+			"ZVirusVaccine42BETA",
+			"VFExpansion1",
+			"OpenAllContainers",
+			"VFExpansion2",
+			"BicycleMod",
+			"alicesWeaponSling",
+			"tsarslib",
+			"ZuperCartsRebuilt",
+			"amclub",
+			"VFExpansion3",
+			"isoContainers",
+			"GydeTraitMags",
+			"PK42Psychopath",
+			"Tuna_EquipmentRacks",
+			"Bunnies",
+			"TrueSewers",
+			"BetterFlashlightsFixed",
+			"batman_SignalSmoke",
+			"ImprovisedSilencers",
+			"RepairableWindows",
+			"Sewars",
+			"ResearchLabInternProfession",
+			"Navigator",
+			"Tuna_GunRacks",
+			"RechargeableBatteries",
+			"Tuna_BookCollector",
+			"SkillRecoveryJournal",
+			"VisibleVehicleCouplingB42",
+		},
+	},
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.FishRoeSac", registeryID = 3, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedTurkeyGravy", registeryID = 13467, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlCornbreadStuffing", registeryID = 13468, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MixingBowlColeslaw", registeryID = 13469, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.DriedWhiteBeans", registeryID = 169, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedPepperGravy", registeryID = 13470, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlOnionGravy", registeryID = 13471, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoat", registeryID = 13472, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatPork", registeryID = 13473, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.TrayCandiedYams", registeryID = 13474, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatChocolate", registeryID = 13475, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlHerbStuffing", registeryID = 13476, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.FishGuts", registeryID = 484, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.BlackCrappie", registeryID = 547, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCollardGreens", registeryID = 13477, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCollardGreens", registeryID = 13478, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 840, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerBroccoliCheeseCasserole", registeryID = 13479, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.SlicedChicken", registeryID = 13480, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerGreenBeanCasserole", registeryID = 13481, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateGlazedCarrots", registeryID = 13482, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyMixTurkey", registeryID = 13483, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.TrayMacAndCheeseCasserole", registeryID = 13484, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FryingPanFriedEggForged", registeryID = 13485, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedMetalFoodStorageContainerChowderClear", registeryID = 13486, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedFoodStorageContainerChowderTomato", registeryID = 13487, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CobblerPeach", registeryID = 13488, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.Seitan", registeryID = 13489, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatRedEye", registeryID = 13490, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatPepper", registeryID = 13491, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.ChickenWhole", registeryID = 1456, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.FryingPanFriedEgg", registeryID = 13492, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.TrayCornbreadDressing", registeryID = 13493, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlCountryGravy", registeryID = 13494, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedBowlChowderCream", registeryID = 13495, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedRoastingPanCobbler", registeryID = 13496, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.Collard", registeryID = 13497, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1921, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PotForgedNettleRennet", registeryID = 13498, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotForgedFishStock", registeryID = 13499, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlPorkGravy", registeryID = 13500, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VVC.RepairedRope", registeryID = 13501, existsVanilla = false, isModded = true, modID = "VisibleVehicleCouplingB42", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.DriedChickpeas", registeryID = 2213, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotFishStock", registeryID = 13502, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCobblerPeach", registeryID = 13503, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.LargemouthBass", registeryID = 2304, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Sauger", registeryID = 2321, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCheesyPotatoCasserole", registeryID = 13504, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedClams_Box", registeryID = 13505, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedOnionGravy", registeryID = 13506, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PanSpoonBread", registeryID = 13507, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedMetalFoodStorageContainerChowderTomato", registeryID = 13508, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.BlueCatfish", registeryID = 2835, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.SlicedSeitanRoast", registeryID = 13509, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.ThistleDried", registeryID = 13510, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCranberrySauce_Box", registeryID = 13511, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCornbreadDressing", registeryID = 13512, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedBrownGravyOpen", registeryID = 13513, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedTurkeyGravy_Box", registeryID = 13514, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedBowlGrits", registeryID = 13515, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CanisterGrits", registeryID = 13516, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.WhippedCreamHomemade", registeryID = 13517, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCountryGreenBeans", registeryID = 13518, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerTunaSalad", registeryID = 13519, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedMandarinOranges_Box", registeryID = 13520, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.HomemadeCranberrySauce", registeryID = 13521, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BagShreddedHashbrowns", registeryID = 13522, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedChickenGravy_Box", registeryID = 13523, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Lavender", registeryID = 3459, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.BagShreddedCoconut", registeryID = 13524, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCobblerMixedFruit", registeryID = 13525, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3603, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PlateMacAndCheeseCasserole", registeryID = 13526, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedClams", registeryID = 13527, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlGrandmasStuffing", registeryID = 13528, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerAmbrosia", registeryID = 13529, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedBowlChowderTomato", registeryID = 13530, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3867, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatTurkey", registeryID = 13531, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerColeslaw", registeryID = 13532, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotForgedChowderClear", registeryID = 13533, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCranberrySauceOpen", registeryID = 13534, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4050, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.DriedBlackBeans", registeryID = 4071, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedPorkGravy_Box", registeryID = 13535, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlBrownGravy", registeryID = 13536, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerGreenBeanCasserole", registeryID = 13537, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedChickenGravy", registeryID = 13538, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.SliceCranberrySauce", registeryID = 13539, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.SlicedSeitan", registeryID = 13540, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatGiblet", registeryID = 13541, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.StuffedChicken", registeryID = 13542, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.SlicedTofuRoast", registeryID = 13543, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.TraySweetPotatoCasserole", registeryID = 13544, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedBowlCobblerIceCream", registeryID = 13545, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatTomato", registeryID = 13546, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FryingPanScrambledEggs", registeryID = 13547, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCobblerBlackberry", registeryID = 13548, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlHomemadeStuffing", registeryID = 13549, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatSausage", registeryID = 13550, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.SpikePick", registeryID = 4946, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.BowlMashedPotato", registeryID = 13551, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.RedearSunfish", registeryID = 5007, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PlateCobblerApple", registeryID = 13552, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.TrayBroccoliCheeseCasserole", registeryID = 13553, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedTurkeyGravyOpen", registeryID = 13554, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FryingPanScrambledEggsForged", registeryID = 13555, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlSausageStuffing", registeryID = 13556, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedMetalFoodStorageContainerChowderCream", registeryID = 13557, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.LavenderPetalsDried", registeryID = 5279, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.GravyMixPepper", registeryID = 13558, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCollard", registeryID = 13559, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.GreenSunfish", registeryID = 5392, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.BoxInstantMashedPotato", registeryID = 13560, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.ChannelCatfish", registeryID = 5439, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PlateShreddedHashbrowns", registeryID = 13561, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyMixCountry", registeryID = 13562, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlTurkeyStuffing", registeryID = 13563, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FryingPanShreddedHashbrowns", registeryID = 13564, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateMonkeyBread", registeryID = 13565, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BoxHerbStuffingMix", registeryID = 13566, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCountryGravyOpen", registeryID = 13567, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateCheesyPotatoCasserole", registeryID = 13568, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlChickenGravy", registeryID = 13569, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotChowderClear", registeryID = 13570, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateCandiedYams", registeryID = 13571, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlGibletGravy", registeryID = 13572, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MandarinOrange", registeryID = 13573, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatCountry", registeryID = 13574, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedPepperGravy_Box", registeryID = 13575, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotChowderTomato", registeryID = 13576, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MixingBowlPotatoSalad", registeryID = 13577, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.StuffedTofuRoast", registeryID = 13578, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerSweetPotatoCasserole", registeryID = 13579, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedFoodStorageContainerChowderCream", registeryID = 13580, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCheesyPotatoCasserole", registeryID = 13581, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MagazineThanksgiving4", registeryID = 13582, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MagazineThanksgiving3", registeryID = 13583, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MagazineThanksgiving2", registeryID = 13584, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MagazineThanksgiving1", registeryID = 13585, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MagazineThanksgiving5", registeryID = 13586, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6146, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedCollardOpen", registeryID = 13587, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedChickenGravyOpen", registeryID = 13588, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerTunaSalad", registeryID = 13589, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCobblerApple", registeryID = 13590, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedMushroomGravyOpen", registeryID = 13591, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Walleye", registeryID = 6391, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PlateScrambledEggs", registeryID = 13592, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.RedRadish", registeryID = 6459, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6481, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.TrayGlazedCarrots", registeryID = 13593, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6627, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.BoxChickenStuffingMix", registeryID = 13594, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.SmallmouthBass", registeryID = 6665, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MixingBowlUnfired", registeryID = 13595, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Mussels", registeryID = 6712, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.FreshwaterDrum", registeryID = 6729, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.70ChevelleSSTire3", registeryID = 13596, existsVanilla = false, isModded = true, modID = "damnlib", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Bluegill", registeryID = 6842, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedMandarinOranges", registeryID = 13597, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.AligatorGar", registeryID = 6858, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedPorkGravyOpen", registeryID = 13598, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.HomemadeJelliedCranberrySauce", registeryID = 13599, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VVC.RopeFragment", registeryID = 13600, existsVanilla = false, isModded = true, modID = "VisibleVehicleCouplingB42", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlPotatoSalad", registeryID = 13601, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Snail", registeryID = 6982, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.WhiteCrappie", registeryID = 6986, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.BowlMushroomGravy", registeryID = 13602, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCountryGreenBeans", registeryID = 13603, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlColeslaw", registeryID = 13604, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CobblerBlackberry", registeryID = 13605, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateCobblerMixedFruit", registeryID = 13606, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.DriedSplitPeas", registeryID = 7171, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedMandarinOrangesOpen", registeryID = 13607, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlAmbrosia", registeryID = 13608, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateBroccoliCheeseCasserole", registeryID = 13609, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.HomemadeCranberrySauce_Open", registeryID = 13610, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCranberrySauce", registeryID = 13611, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.Giblets", registeryID = 13612, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlTomatoGravy", registeryID = 13613, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.FlatheadCatfish", registeryID = 7867, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.Celery", registeryID = 13614, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerMacAndCheeseCasserole", registeryID = 13615, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerGlazedCarrots", registeryID = 13616, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerPistachioDelight", registeryID = 13617, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedSausageGravy_Box", registeryID = 13618, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8257, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PlateSweetPotatoCasserole", registeryID = 13619, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedFoodStorageContainerCobbler", registeryID = 13620, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.TrayGreenBeanCasserole", registeryID = 13621, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VVC.RepairedChain", registeryID = 13622, existsVanilla = false, isModded = true, modID = "VisibleVehicleCouplingB42", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.DeviledEgg", registeryID = 13623, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BoxCornbreadStuffingMix", registeryID = 13624, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlPistachioDelight", registeryID = 13625, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerColeslaw", registeryID = 13626, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerPastaSalad", registeryID = 13627, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlPastaSalad", registeryID = 13628, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BagFriedOnion", registeryID = 13629, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateCollardGreens", registeryID = 13630, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedPorkGravy", registeryID = 13631, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedPepperGravyOpen", registeryID = 13632, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MomsThanksgivingRecipes", registeryID = 13633, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Coffee2", registeryID = 8743, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PlateCobblerCherry", registeryID = 13634, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.CommonMallowDried", registeryID = 8833, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.EggFried", registeryID = 13635, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyMixChicken", registeryID = 13636, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyMixOnion", registeryID = 13637, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlChocolateGravy", registeryID = 13638, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CobblerApple", registeryID = 13639, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerAmbrosia", registeryID = 13640, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateCobblerPeach", registeryID = 13641, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VVC.ChainFragment", registeryID = 13642, existsVanilla = false, isModded = true, modID = "VisibleVehicleCouplingB42", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedMushroomGravy", registeryID = 13643, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCobblerPeach", registeryID = 13644, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MixingBowlPistachioDelight", registeryID = 13645, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedMushroomGravy_Box", registeryID = 13646, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.TurkeyWhole", registeryID = 9369, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Muskellunge", registeryID = 9398, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.HomemadeJelliedCranberrySauce_Open", registeryID = 13647, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatOnion", registeryID = 13648, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedSaucepanGrits", registeryID = 13649, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateGreenBeanCasserole", registeryID = 13650, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlSweetPotatoMash", registeryID = 13651, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCountryGravy_Box", registeryID = 13652, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.HomemadeGrits", registeryID = 13653, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BoxTurkeyStuffingMix", registeryID = 13654, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerGlazedCarrots", registeryID = 13655, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlTunaSalad", registeryID = 13656, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCollard_Box", registeryID = 13657, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerPistachioDelight", registeryID = 13658, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.YellowPerch", registeryID = 9892, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.PlateCountryGreenBeans", registeryID = 13659, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerPotatoSalad", registeryID = 13660, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZBackpacksPlus.Bag_PAWSBackpackAZ", registeryID = 9974, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.FryingPanCollardGreensForged", registeryID = 13661, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlTurkeyGravy", registeryID = 13662, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerSweetPotatoCasserole", registeryID = 13663, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MonkeyBread", registeryID = 13664, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.SpottedBass", registeryID = 10061, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCobblerCherry", registeryID = 13665, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlSpoonBread", registeryID = 13666, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Roses", registeryID = 10232, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.BowlPepperGravy", registeryID = 13667, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyMixMushroom", registeryID = 13668, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.StuffedTurkey", registeryID = 13669, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10430, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CobblerCherry", registeryID = 13670, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedSausageGravyOpen", registeryID = 13671, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatChicken", registeryID = 13672, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotForgedChowderTomato", registeryID = 13673, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FryingPanCollardGreens", registeryID = 13674, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.DriedLentils", registeryID = 10737, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCobblerMixedFruit", registeryID = 13675, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedClamsOpen", registeryID = 13676, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCandiedYams", registeryID = 13677, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Paddlefish", registeryID = 10854, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.SourdoughDinnerRoll", registeryID = 13678, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FryingPanShreddedHashbrownsForged", registeryID = 13679, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlRedEyeGravy", registeryID = 13680, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotForgedChowderCream", registeryID = 13681, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.RiceBowl", registeryID = 10967, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCornbreadDressing", registeryID = 13682, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.SlicedTurkey", registeryID = 13683, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPlateCobbler", registeryID = 13684, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.DinnerRoll", registeryID = 13685, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PotNettleRennet", registeryID = 13686, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedOnionGravy_Box", registeryID = 13687, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyMixPork", registeryID = 13688, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerMacAndCheeseCasserole", registeryID = 13689, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.SaltCan", registeryID = 13690, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11477, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MixingBowlPastaSalad", registeryID = 13691, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PanMonkeyBread", registeryID = 13692, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.70ChevelleTire3", registeryID = 13693, existsVanilla = false, isModded = true, modID = "damnlib", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedOnionGravyOpen", registeryID = 13694, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11699, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.EvolvedPotChowderCream", registeryID = 13695, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerCandiedYams", registeryID = 13696, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CobblerMixedFruit", registeryID = 13697, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedBowlChowderClear", registeryID = 13698, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.RennetPlant", registeryID = 13699, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCobblerApple", registeryID = 13700, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerBroccoliCheeseCasserole", registeryID = 13701, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedMetalFoodStorageContainerCobbler", registeryID = 13702, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BowlSausageGravy", registeryID = 13703, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.DriedKidneyBeans", registeryID = 12058, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.TrayCountryGreenBeans", registeryID = 13704, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateCornbreadDressing", registeryID = 13705, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BoxScallopedPotatoes", registeryID = 13706, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.RosePetalsDried", registeryID = 12283, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.CannedSausageGravy", registeryID = 13707, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedFoodStorageContainerChowderClear", registeryID = 13708, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.WhiteBass", registeryID = 12440, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZBackpacksPlus.Bag_JerryCanBack", registeryID = 12463, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.BaitFish", registeryID = 12493, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerPotatoSalad", registeryID = 13709, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MixingBowl", registeryID = 13710, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCobblerCherry", registeryID = 13711, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.GravyBoatMushroom", registeryID = 13712, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.BagCranberries", registeryID = 13713, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MixingBowlTunaSalad", registeryID = 13714, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.EvolvedSaucepanCopperGrits", registeryID = 13715, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.WhippedCream", registeryID = 13716, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedCountryGravy", registeryID = 13717, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.StuffedSeitanRoast", registeryID = 13718, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.FoodStorageContainerPastaSalad", registeryID = 13719, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedBrownGravy_Box", registeryID = 13720, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.StripedBass", registeryID = 12867, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.MetalFoodStorageContainerCobblerBlackberry", registeryID = 13721, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.PlateCobblerBlackberry", registeryID = 13722, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.CannedBrownGravy", registeryID = 13723, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.GravyMix", registeryID = 13029, existsVanilla = true, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "VFX.BowlChickenStuffing", registeryID = 13724, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.MixingBowlAmbrosia", registeryID = 13725, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "VFX.TrayCheesyPotatoCasserole", registeryID = 13726, existsVanilla = false, isModded = true, modID = "VanillaFoodsExpanded", obsolete = false, removed = false, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 840, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1921, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3603, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3867, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4050, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.SpikePick", registeryID = 4946, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6146, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6481, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6627, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8257, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZBackpacksPlus.Bag_PAWSBackpackAZ", registeryID = 9974, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10430, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11477, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11699, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZBackpacksPlus.Bag_JerryCanBack", registeryID = 12463, existsVanilla = false, isModded = true, modID = "AuthenticZBackpacks+", obsolete = false, removed = true, isLoaded = true }
+};
