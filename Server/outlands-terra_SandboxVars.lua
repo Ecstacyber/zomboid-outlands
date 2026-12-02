@@ -277,7 +277,7 @@ SandboxVars = {
     -- 3 = Normal
     -- 4 = Slow
     -- 5 = Very Slow
-    FoodRotSpeed = 3,
+    FoodRotSpeed = 4,
     -- How effective a fridge will be at keeping food fresh for longer. Default = Normal
     -- 1 = Very Low
     -- 2 = Low
@@ -285,7 +285,7 @@ SandboxVars = {
     -- 4 = High
     -- 5 = Very High
     -- 6 = No decay
-    FridgeFactor = 3,
+    FridgeFactor = 4,
     -- When greater than 0, loot will not respawn in zones that have been visited within this number of in-game hours. Min: 0 Max: 2147483647 Default: 0
     SeenHoursPreventLootRespawn = 0,
     -- When greater than 0, after X hours, all containers in towns and trailer parks in the world will respawn loot. To spawn loot a container must have been looted at least once. Loot respawn is not impacted by visibility or subsequent looting. Min: 0 Max: 2147483647 Default: 0
@@ -964,7 +964,7 @@ SandboxVars = {
         -- 3 = Poor
         -- 4 = Random
         -- 5 = Random between Normal and Poor
-        Hearing = 4,
+        Hearing = 5,
         -- Activates the new advanced stealth mechanics, which allows you to hide from zombies behind cars, takes traits and weather into account, and much more.
         SpottedLogic = true,
         -- If zombies that have not seen/heard player can attack doors and constructions while roaming.
@@ -1378,7 +1378,7 @@ SandboxVars = {
         -- When enabled, heavy gear on the shoulders, arms and hands adds extra vanilla melee muscle strain during combat.
         EnableMuscleStrainModel = true,
         -- When enabled, sleeping in stiff gear such as armor and pads slows how fast sleep clears fatigue.
-        EnableSleepPenaltyModel = true,
+        EnableSleepPenaltyModel = false,
     },
     BeyondTen = {
         -- Applies only to mastery levels 11-15. Extra weapon damage for each level above 10 in the weapon's own skill: Aiming for firearms, the matching melee skill for melee weapons. 0 turns it off. Default: 3. Min: 0.00 Max: 20.00 Default: 3.00
@@ -1811,7 +1811,7 @@ SandboxVars = {
         -- If your 31-day average food score drops to or below this value, you can lose Light Eater. Lower values make the positive trait harder to lose. Min: 0.00 Max: 1.00 Default: 0.72
         FoodSystemLosePositiveThreshold = 0.72,
         -- Allows gaining and losing Gym Hater and Gym Rat from average exercise regularity. Progress updates once per in-game hour by the distance from the configured midpoint. Gym Hater is gained at -75% and lost at -25% of the counter maximum; Gym Rat is lost at 25% and gained at 75%.
-        GymTraitsSystem = true,
+        GymTraitsSystem = false,
         -- Maximum positive and negative progress. The system counter ranges from the negative of this value to the positive of this value. Min: 1 Max: 10000000 Default: 10000
         GymTraitsSystemCounter = 10000,
         -- Multiplies hourly progress toward Gym Rat when average exercise regularity is above the midpoint. Min: 0.00 Max: 100.00 Default: 1.00
@@ -1924,7 +1924,7 @@ SandboxVars = {
         -- Mod tracks at which hours you like to sleep, and as long as you sleep within around those hours, you reinforce your healthy sleep schedule. If you sleep outside of it, you lose some schedule integrity. Not sleeping for more than 24 hours also starts to damage your sleep schedule. Mod tracks at which hours you like to sleep by checking the midpoint of your last sleep, so it's possible to shift your schedule to different hours. Brief awakenings do not split one night's sleep into separate sessions: you have a one-hour grace period to return to sleep.
         -- ---Technical description, don't read this if you don't want to meta-game much---
         -- Every time you sleep, the mod tracks the midpoint of your sleep. For example, if you sleep between 23:00 and 05:30, the midpoint would be 03:45, and it would be your optimal sleeping hour. The new midpoint is committed only after you remain awake for one in-game hour. If you return to sleep during that grace period, the session continues from the original bedtime and uses the final wake-up time. If you remain awake for the full hour, the midpoint still uses the time at which you initially woke up, not the end of the grace period. If you sleep within +-6 hours of this time, you gain progress to your SleepHealthiness bar, which ranges between the configured negative and positive maximum. A check is made every 10 minutes, adding +0.167 to the bar if sleeping within the correct schedule, essentially giving +1 for every hour of correct sleep. Sleeping outside this schedule removes 0.167 from the bar every 10 minutes. After not sleeping for more than 24 hours, you start losing -0.167 every ten minutes. Gain Sleepyhead at -66% and lose it at -33%. Lose Wakeful at +33% and gain it at +66%. Starting with either trait sets the starting value of the bar to its corresponding negative or positive maximum
-        SleepSystem = true,
+        SleepSystem = false,
         -- Sets both the positive and negative limit of the Sleep System counter. Gain Sleepyhead at -66%, lose Sleepyhead at -33%, lose Wakeful at +33%, and gain Wakeful at +66%. Characters who start with Sleepyhead or Wakeful begin at the corresponding negative or positive maximum. Min: 1 Max: 10000000 Default: 300
         SleepSystemCounter = 300,
         -- Determines how fast you increase/decrease the SleepHealthiness counter, which dictates if you get/lose Wakeful and Sleepyhead. Higher values mean faster gain and loss. Lower values mean slower gain and loss Min: 0.00 Max: 100.00 Default: 1.00
@@ -4531,9 +4531,9 @@ SandboxVars = {
         -- Maximum amount of meat, in units, that can be obtained by butchering a human. Min: 1 Max: 20 Default: 8
         MaxNbMeatHuman = 8,
         -- Chance of getting infected when eating cooked zombie meat if the player is not a psychopath. Min: 1 Max: 100 Default: 50
-        OnEatCookedPlayerInfectionChance = 50,
+        OnEatCookedPlayerInfectionChance = 1,
         -- Chance of getting infected when eating cooked zombie meat if the player is a psychopath. Min: 1 Max: 100 Default: 10
-        OnEatCookedPsychopathInfectionChance = 10,
+        OnEatCookedPsychopathInfectionChance = 1,
         -- Insanity level required to unlock cannibal trait. Min: 0 Max: 10 Default: 7
         CannibalUnlockThreshold = 7,
         -- Amount of meat (in units) that must be consumed from human/zombie flesh before the character can be considered a cannibal. Min: 1 Max: 1000 Default: 100
