@@ -123025,6 +123025,15 @@ items = {
 		obsolete = false,
 		removed = false,
 	},
+	{
+		registryID = 13841,
+		fulltype = "PK42.HumanSkullNoBrain",
+		modID = "PK42Psychopath",
+		existsAsVanilla = false,
+		isModded = true,
+		obsolete = false,
+		removed = false,
+	},
 }
 
 --[[ ---- ENTITIES ---- --]]
