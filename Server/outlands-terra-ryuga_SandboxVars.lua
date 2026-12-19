@@ -66,7 +66,7 @@ SandboxVars = {
     -- 11 = November
     -- 12 = December
     StartMonth = 7,
-    -- Day of the month in which the games starts.
+    -- Day of the month in which the game starts.
     StartDay = 9,
     -- Hour of the day in which the game starts. Default = 9 AM
     -- 1 = 7 AM
@@ -128,9 +128,9 @@ SandboxVars = {
     -- 6 = 0 - 5 Years
     AlarmDecay = 2,
     -- How long after the default start date (July 9, 1993) that plumbing fixtures (eg. sinks) stop being infinite sources of water. Min: -1 Max: 2147483647 Default: 14
-    WaterShutModifier = 14,
+    WaterShutModifier = 21,
     -- How long after the default start date (July 9, 1993) that the world's electricity turns off for good. Min: -1 Max: 2147483647 Default: 14
-    ElecShutModifier = 14,
+    ElecShutModifier = 21,
     -- How long alarm batteries can last for after the power shuts off. Min: -1 Max: 2147483647 Default: 14
     AlarmDecayModifier = 14,
     -- Any food that can rot or spoil. Min: 0.00 Max: 4.00 Default: 0.80
@@ -968,9 +968,9 @@ SandboxVars = {
     },
     ZombieConfig = {
         -- Set by the "Zombie Count" population option, or by a custom number here. Insane = 2.5, Very High = 1.6, High = 1.2, Normal = 0.65, Low = 0.15, None = 0.0. Min: 0.00 Max: 4.00 Default: 0.65
-        PopulationMultiplier = 2.5,
+        PopulationMultiplier = 4.0,
         -- A multiplier for the desired zombie population at the start of the game. Insane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0. Min: 0.00 Max: 4.00 Default: 1.00
-        PopulationStartMultiplier = 0.9,
+        PopulationStartMultiplier = 0.8,
         -- A multiplier for the desired zombie population on the peak day. Insane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0. Min: 0.00 Max: 4.00 Default: 1.50
         PopulationPeakMultiplier = 1.5,
         -- The day when the population reaches its peak. Min: 1 Max: 365 Default: 28
@@ -1085,138 +1085,6 @@ SandboxVars = {
         Music = 1.0,
         -- Min: 0.00 Max: 1000.00 Default: 1.00
         Insanity = 1.0,
-    },
-    HTT = {
-        -- Quickly applies a tuned set of values for toxic and attack events. Default = Normal
-        -- 1 = Casual
-        -- 2 = Normal
-        -- 3 = Hardcore
-        BalancePreset = 2,
-        -- Master switch for this mod. If disabled, HTT will not start events.
-        EnableMod = true,
-        -- Default duration in game hours when HTT starts an event. Min: 0.05 Max: 24.00 Default: 1.50
-        DefaultEventDurationHours = 1.5,
-        -- Duration in game hours used by toxic helicopter events. Other events still use Event Duration Hours. Min: 0.05 Max: 24.00 Default: 1.50
-        ToxicEventDurationHours = 1.5,
-        -- In-game hours between vanilla-triggered HTT events. Valid range: 6 to 168. If random cooldown is enabled, this value becomes the upper bound of the random range. Min: 6.00 Max: 168.00 Default: 72.00
-        EventCooldownHours = 72.0,
-        -- When enabled, each vanilla-triggered HTT event uses a random cooldown between 6 hours and the value configured in Time Between Events.
-        EnableRandomEventCooldown = false,
-        -- When enabled, automatic HTT events ignore cooldowns and try to start once every in-game day at the fixed hour below.
-        EnableFixedDailyEventHour = false,
-        -- In-game hour used by the fixed daily scheduler. Example: 9.50 = 09:30. Min: 0.00 Max: 23.75 Default: 9.00
-        FixedDailyEventHour = 9.0,
-        -- Gradually increases intervals and lowers event probability until one final event occurs and helicopter events stop permanently.
-        EnableGradualEventCessation = false,
-        -- The server rolls and persists a cessation date within the selected period. Default = 1-2 months
-        -- 1 = 2-4 weeks
-        -- 2 = 4-6 weeks
-        -- 3 = 1-2 months
-        -- 4 = 2-4 months
-        -- 5 = 6 months-1 year
-        EventCessationTimeRange = 3,
-        -- When enabled, automatic event starts and toxic ambient loops are paused while players are sleeping or time is fast-forwarded.
-        DisableEventsDuringSleep = true,
-        -- When enabled, a vanilla helicopter activation can trigger one HTT event while the vanilla helicopter keeps running.
-        EnableVanillaHelicopterHook = true,
-        -- Applies only to legacy audio. New audio always uses Rotor-Chop.
-        UseVanillaRotorSoundsInEvents = false,
-        -- Multiplies the tile radius of event sounds that attract zombies. 100 keeps the original range; 500 gives five times the range and is the default. Range: 0-500. 50 halves it and 0 disables this attraction. Audible volume is unchanged. Min: 0 Max: 500 Default: 500
-        EventZombieAttractionRadiusPercent = 500,
-        -- When enabled, each player's character gives brief, ambiguous warnings and survival suggestions as synchronized events develop. The active event is never named directly.
-        EnableEventCharacterHints = true,
-        -- Applies preset toxic damage/exposure and tick pacing values for quick balancing. Default = Soft
-        -- 1 = Soft
-        -- 2 = Medium
-        -- 3 = Hardcore
-        ToxicDamagePreset = 1,
-        -- Seconds between each toxic damage/exposure server tick. Min: 5.00 Max: 300.00 Default: 60.00
-        ToxicTickSeconds = 60.0,
-        -- Legacy zombie toxic damage per tick. Player toxic damage uses the per-minute options below. Min: 0.00 Max: 5.00 Default: 0.75
-        ToxicDamagePerTick = 0.75,
-        -- Legacy compatibility value. Prefer the per-minute toxic damage options below. Min: 0.00 Max: 2.00 Default: 0.03
-        ToxicMaxExposureHealthDamage = 0.03,
-        -- Base player health damage per minute when toxic exposure is at 100%. Min: 0.00 Max: 10.00 Default: 1.10
-        ToxicDamagePerMinuteAtFullExposure = 1.1,
-        -- Minimum per-minute toxic player damage once exposure passes the damage threshold. Min: 0.00 Max: 5.00 Default: 0.12
-        ToxicDamageMinPerMinute = 0.12,
-        -- Damage curve exponent: higher values are gentler at low exposure and harsher near max. Min: 0.20 Max: 5.00 Default: 1.60
-        ToxicDamageCurvePower = 1.6,
-        -- Small extra per-minute damage when exposure is very high (>= 90%). Min: 0.00 Max: 2.00 Default: 0.01
-        ToxicExtraDamagePerMinuteOnMaxExposure = 0.01,
-        -- How fast toxic exposure builds per minute while unprotected. Min: 0.00 Max: 1.00 Default: 0.14
-        ToxicExposureGainPerMin = 0.14,
-        -- Percentage of a full gas-mask filter or air tank consumed per hour of direct gas exposure. Min: 0.00 Max: 100.00 Default: 40.00
-        ToxicFilterWearPercentPerHour = 40.0,
-        -- Wear limit for the same filter during one toxic event. The default prevents one new filter from being exhausted by a single event. Min: 0.00 Max: 95.00 Default: 65.00
-        ToxicFilterMaxWearPercentPerEvent = 65.0,
-        -- Toxic gas will not reduce health below this value while a recognized mask, respirator, or cloth face covering is worn. Min: 1.00 Max: 50.00 Default: 10.00
-        ToxicMaskMinHealth = 10.0,
-        -- Chance (0-100) that a vanilla helicopter trigger starts an HTT event. Min: 0 Max: 100 Default: 100
-        VanillaHookTriggerChance = 100,
-        -- Relative chance weight for the toxic event. Min: 0 Max: 1000 Default: 60
-        EventWeightToxic = 60,
-        -- Relative chance weight for the support attack event. Min: 0 Max: 1000 Default: 30
-        EventWeightSupportAttack = 30,
-        -- Relative chance weight for the hostile helicopter attack event. Min: 0 Max: 1000 Default: 10
-        EventWeightHostileAttack = 10,
-        -- Chance that a hostile burst lands a hit. Rolled once per burst. Min: 1 Max: 100 Default: 32
-        HostileAttackHitChance = 32,
-        -- Fuel percentage drained from loaded gas pumps when the fuel reclamation helicopter completes extraction. Default = 10%
-        -- 1 = 5%
-        -- 2 = 10%
-        -- 3 = 25%
-        FuelReclamationDrainPercent = 2,
-        -- Chance that the military vehicle strike event will execute the attack when a valid military vehicle is found. Min: 0 Max: 100 Default: 100
-        MilitaryVehicleStrikeChance = 100,
-        -- Allows the toxic helicopter event to run.
-        EnableEventToxic = false,
-        -- Allows the support attack helicopter event to run.
-        EnableEventSupportAttack = true,
-        -- Allows the hostile helicopter event to run.
-        EnableEventHostileAttack = false,
-        -- Allows the air bombardment helicopter event to run.
-        EnableEventAirBombardment = false,
-        -- Allows the downed helicopter crash event to run.
-        EnableEventDownedHeli = true,
-        -- Allows the surveillance event to run.
-        EnableEventSurveillanceEvent = true,
-        -- Allows the incendiary sweep event to run.
-        EnableEventIncendiarySweep = false,
-        -- If enabled, incendiary sweeps can land in a reduced but still safe range near players; players are never directly targeted.
-        EnableIncendiarySweepPlayerRisk = false,
-        -- Allows the smoke curtain event to run.
-        EnableEventSmokeCurtainEvent = true,
-        -- Allows the electromagnetic interference (EMI) event to run.
-        EnableEventEMIInterference = false,
-        -- Allows the sniper cover event to run.
-        EnableEventSniperCover = true,
-        -- Allows the propaganda broadcast event to run.
-        EnableEventPropagandaBroadcast = true,
-        -- Allows the fuel reclamation helicopter event to run.
-        EnableEventFuelReclamation = true,
-        -- Allows the military vehicle strike helicopter event to run.
-        EnableEventMilitaryVehicleStrike = false,
-        -- Allows the UAV scan event to run and broadcast zombie density reports by radio.
-        EnableEventUAVScan = true,
-        -- Restores the original sounds and event sequences. Disabled: 30-second Rotor-Chop warning, then event audio alongside a continuous rotor. New events always use the new audio.
-        UseLegacyEventSounds = false,
-        -- A helicopter drives nearby zombies away from its followed player.
-        EnableEventZombieRepellent = true,
-        -- Flashes every 12 seconds briefly whiten the vision of players outdoors within range. Interiors protect against new flashes.
-        EnableEventFlashbang = true,
-        -- Purple gas causes intense drowsiness and temporary endurance loss outdoors. Players recover the gas effect on leaving the cloud. Does not force sleep.
-        EnableEventSleepGas = false,
-        -- Radius in tiles around the followed player. Only loaded zombies can be redirected. Min: 20 Max: 200 Default: 100
-        RepellentRadius = 100,
-        -- Outdoor flash exposure radius in tiles. Min: 10 Max: 120 Default: 50
-        FlashRadius = 50,
-        -- Seconds of temporary white vision, including the gradual fade. Worn sunglasses halve this duration. Min: 1 Max: 10 Default: 4
-        FlashBlindSeconds = 4,
-        -- Outdoor gas exposure radius in tiles. Indoors and leaving this radius allow recovery. Masks slow fatigue and endurance loss; filters wear 25% faster than the base toxic gas rate, with the same per-event limit. Min: 10 Max: 100 Default: 40
-        SleepGasRadius = 40,
-        -- Toxic gas exposure radius in tiles. Range: 10-100; default: 18. Applies to players and zombies. Min: 10 Max: 100 Default: 18
-        ToxicGasRadius = 18,
     },
     UnifiedCarryWeightFramework = {
         -- PZ hardcoded on java-side to not allow player to carry more than 50kg/lb of items. If you run java mod that removes this limit, then you don't have to cap max weight at 50 and you should uncheck this box.
@@ -1434,6 +1302,10 @@ SandboxVars = {
         -- How often helium tanks and damaged Fulton kits are found in the world, wrecks and supply crates. 0: none. Min: 0 Max: 500 Default: 100
         FultonLootRate = 100,
     },
+    tsarslib = {
+        -- Multiplies what an armour protection loses each time it repairs the part it protects (1 = normal, 0.5 = protections last twice as long, 2 = half as long). Min: 0.10 Max: 10.00 Default: 1.00
+        ProtectionWearScale = 1.0,
+    },
     ArmorMakesSense = {
         -- Scales how much worn gear slows endurance recovery and makes exertion cost more. 1.0 is the default, 0 turns the weight effect off, 2.0 doubles it. Min: 0.00 Max: 3.00 Default: 1.00
         PhysicalLoadScale = 1.0,
@@ -1445,6 +1317,10 @@ SandboxVars = {
         EnableMuscleStrainModel = true,
         -- When enabled, sleeping in stiff gear such as armor and pads slows how fast sleep clears fatigue.
         EnableSleepPenaltyModel = false,
+    },
+    BetterGeneratorInfo = {
+        -- The minimum Electricity skill level required to see generator run time. Min: 0 Max: 10 Default: 0
+        ReqElecLvl = 0,
     },
     BeyondTen = {
         -- Applies only to mastery levels 11-15. Extra weapon damage for each level above 10 in the weapon's own skill: Aiming for firearms, the matching melee skill for melee weapons. 0 turns it off. Default: 3. Min: 0.00 Max: 20.00 Default: 3.00
@@ -1599,7 +1475,7 @@ SandboxVars = {
         CanRenameItems = true,
     },
     KillCount = {
-        -- May provoke stutters.
+        -- Writes the total kills to Zomboid/mod_storage/killcount/killcount.txt. May provoke stutters.
         doExport = false,
         -- Includes all kills into the final value in Post Death floating text.
         includePostDeathUI = true,
@@ -2905,9 +2781,9 @@ SandboxVars = {
         -- Gain a higher condition multiplier based on Maintence Levels. Min: 0.00 Max: 100.00 Default: 20.00
         ConditionBonusScaling = 20.0,
         -- Repairs linearly get this much weaker with each repair. Min: 0.00 Max: 100.00 Default: 10.00
-        ConditionPenaltyPerStack = 10.0,
+        ConditionPenaltyPerStack = 5.0,
         -- This provides a cap for the Repair Stack Penalty. Min: 1.00 Max: 100.00 Default: 25.00
-        ConditionPenaltyFloor = 25.0,
+        ConditionPenaltyFloor = 10.0,
         -- Default Critical Chance. Min: 0.00 Max: 100.00 Default: 4.00
         CriticalChanceBase = 4.0,
         -- Gain extra critical chance based on Maintenance level. Min: 0.00 Max: 100.00 Default: 2.00
@@ -3059,8 +2935,10 @@ SandboxVars = {
         -- Toggles whether the crowbar deteriorates when prying objects open.
         PryingLoosesCondition = true,
         -- Determines the difficulty of prying open objects with a crowbar.
-        -- A higher multiplier makes it more difficult to pry open objects successfully, while a lower multiplier makes it easier. Min: 0.00 Max: 1.00 Default: 0.90
+        -- A higher multiplier makes it more difficult to pry open objects successfully, while a lower multiplier makes it easier. Min: 0.00 Max: 1.00 Default: 0.80
         PryingChanceMultiplier = 1.0,
+        -- Determines the probability of breaking building windows when a Player fails a pry attempt. Min: 0 Max: 100 Default: 100
+        BuildingWindowShatterChance = 100,
         -- Toggles the ability to pry reinforced doors (armories, prison cells, etc.).
         -- A minimum Strength level is required, set with the Reinforced Door Minimum Level setting.
         -- WARNING: Reinforced doors that have not been pried will close again.
@@ -3069,6 +2947,8 @@ SandboxVars = {
         ReinforcedDoorLevel = 8,
         -- Toggles whether Players can pry open vehicle doors.
         PryVehicleDoors = true,
+        -- Breaks the vehicle door lock when failing a pry attempt. It's logical.
+        BreakVehicleLock = true,
         -- Determines the chance of breaking car windows when a Player fails an attempt to pry them open. Min: 0 Max: 100 Default: 20
         CarWindowShatterChance = 20,
         -- Toggles a custom User Interface that displays a gun's ammunition type, current ammo, state, etc. when one is equipped.
@@ -3191,6 +3071,8 @@ SandboxVars = {
         LootSafehouse = true,
         -- Vanilla-only firearms (JS14, L92, L94, MSR7T, Trapper Carbine, JS3T) plus the M1911 and both small revolvers stop spawning in the containers VFE fills. They still appear on zombies, in vehicles and in every other vanilla list.
         RemoveVanillaGuns = false,
+        -- It's been a while since anyone cleaned these guns. Every firearm that would have spawned pristine now rolls between 20% and 100% condition.
+        RandomGunCondition = false,
         -- Range the x2 scope adds to the weapon. Min: -20 Max: 50 Default: 5
         AT_x2ScopeRange = 5,
         -- Aiming time the x2 scope adds. Higher = slower to aim. Min: -50 Max: 50 Default: 5
@@ -3491,6 +3373,40 @@ SandboxVars = {
         ZombieSlowdownStrength = 100,
         -- How close a zombie must be to count as touching. Higher widens the contact range slightly so zombies count from a touch further out; 0 requires true body overlap. Min: 0 Max: 100 Default: 30
         ZombieContactSensitivity = 30,
+    },
+    BunkerGate = {
+        -- Closed compounds (a gate at each end of the road, walls all around, watch tower, casemate, sealed military crates) already stand on the main roads into the towns ticked below. They are locked: hack a gate's control panel to take one and open its crates. Each one appears the first time somebody comes near. Turning this off later does not remove those already there.
+        TownGates = false,
+        -- The town gates are locked. A player with a screwdriver and at least this Electrical level can hack the control panel (signal-lock mini-game) and take the gate, its tower and its casemate. A miss sets off a siren that draws the zombies. Min: 0 Max: 10 Default: 6
+        HackLevel = 6,
+        -- Gates at the entrance of Rosewood. Only works when "Gates at the entrance of towns" is on.
+        Rosewood = true,
+        -- Gates at the entrance of Muldraugh. Only works when "Gates at the entrance of towns" is on.
+        Muldraugh = true,
+        -- Gates at the entrance of West Point. Only works when "Gates at the entrance of towns" is on.
+        WestPoint = true,
+        -- Gates at the entrance of Riverside. Only works when "Gates at the entrance of towns" is on.
+        Riverside = true,
+        -- Gates at the entrance of March Ridge. Only works when "Gates at the entrance of towns" is on.
+        MarchRidge = true,
+        -- Gates at the entrance of Brandenburg. Only works when "Gates at the entrance of towns" is on.
+        Brandenburg = true,
+        -- Gates at the entrance of Ekron. Only works when "Gates at the entrance of towns" is on.
+        Ekron = true,
+        -- Gates at the entrance of Irvington. Only works when "Gates at the entrance of towns" is on.
+        Irvington = true,
+        -- Gates at the entrance of Fallas Lake. Only works when "Gates at the entrance of towns" is on.
+        FallasLake = true,
+        -- Gates at the entrance of Echo Creek. Only works when "Gates at the entrance of towns" is on.
+        EchoCreek = true,
+        -- Off: a Bunker Gate does not burn, fire on it goes out at once. On: fire burns it like any building, and a gate that loses parts to a fire is destroyed as a whole.
+        GateBurns = false,
+        -- Off: armoured walls do not burn, fire on them goes out at once. On: fire burns them, tile by tile.
+        WallBurns = false,
+        -- Off: watch towers do not burn, fire on them goes out at once. On: fire burns them, and a tower that loses parts to a fire is destroyed as a whole.
+        TowerBurns = false,
+        -- Off: casemates do not burn, fire on them goes out at once. On: fire burns them, and a casemate that loses parts to a fire is destroyed as a whole.
+        CasemateBurns = false,
     },
     Compass_Direction_Indicator = {
         -- On: the direction cone is only drawn while you carry a compass. Off: the direction cone is always drawn. Your position dot on the map is not affected either way.
@@ -4742,62 +4658,62 @@ SandboxVars = {
         GrimeNoxiousSmell = true,
     },
     UsefulBarrels = {
-        -- Enables additional information for debugging purposes.
-        DebugMode = false,
-        -- Maximum barrel capacity.
-        -- Applied only for new barrels, previously used is unaffected. Min: 1 Max: 9999 Default: 400
-        BarrelCapacity = 400,
-        -- A Pipe Wrench is required for barrel uncapping.
+        -- A Pipe Wrench or Wrench is required to unscrew a sealed barrel's plug.
         RequirePipeWrench = true,
-        -- A Rubber Hose is required to take Gas from barrel.
+        -- A Blowtorch and a Welding Mask are required to cut a barrel's lid open.
+        RequireWeldingTorch = true,
+        -- Tools are equipped in hand for the action and put back afterwards. When disabled, having the tool in inventory is enough.
+        ForceEquipTools = true,
+        -- A Rubber Hose (in inventory or nearby) is required to take fluid from a barrel into a carried item (Fill, Transfer Liquid window). Barrels with an open top don't need one for water. Transfers with objects have their own option.
         RequireHoseForTake = true,
-        -- A Funnel is required to add Gas to barrel.
+        -- A Funnel (in inventory or nearby) is required to pour fluid into a barrel. Barrels with an open top don't need one.
         RequireFunnelForFill = false,
-        -- Speed up canisters filling by modifier if there is a Funnel nearby.
-        -- Example: value 1.25 means 25% bonus or 1.25 times faster operation.
-        -- Set to 1 to disable speed bonus. 
-        --  Does not work if 'Require Funnel' disabled. Min: 1.00 Max: 2.00 Default: 1.25
+        -- Fluid transfers are this many times faster with a Funnel nearby. Example: 1.25 = 25% faster. Set to 1 to disable. Min: 1.00 Max: 2.00 Default: 1.25
         FunnelSpeedUpFillModifier = 1.25,
-        -- Acid, Alcohol, Blood, Gasoline, Dye...
-        AllowIndustrial = true,
-        -- Gasoline
-        AllowFuel = true,
-        -- Acid, Bleach, Cleaning Liquid...
-        AllowHazardous = true,
-        -- Seltzer Water, Water, Tainted Water
-        AllowWater = true,
-        -- Alcohol, Beer, Wine...
-        AllowAlcoholic = false,
-        -- Blood, Beer, Coffee, Milk, Honey, Soda...
-        AllowBeverage = false,
-        -- Alcohol
-        AllowMedical = false,
-        -- Dye, Hair Dye, Wine
-        AllowColors = false,
-        -- Dye
-        AllowDyes = false,
-        -- Hair Dye
-        AllowHairDyes = false,
-        -- No any fluids as for B42.4
-        AllowPaint = false,
-        -- Potent Poison
-        AllowPoisons = false,
+        -- Action time for each litre moved into or out of a barrel, on every route: pouring by menu or the Transfer Liquid window, Fill, and hose transfers (vehicles, fuel pumps, generators, water sources). 40 = the vanilla Transfer Liquid window (about 8 seconds for 10 L at normal game speed). Lower is faster. The Funnel bonus divides it. Min: 5 Max: 200 Default: 40
+        TransferTimePerLitre = 40,
+        -- When enabled, the Funnel speed bonus applies to every fluid transfer, not only into barrels.
+        FunnelIsGlobal = true,
+        -- Allows refuelling generators from nearby barrels with petrol.
         EnableGeneratorRefuel = true,
         GeneratorRefuelRequiresHose = true,
+        -- Allows refuelling vehicles from nearby barrels with petrol.
         EnableCarRefuel = true,
         CarRefuelRequiresHose = true,
+        -- Allows siphoning fuel from a vehicle's gas tank into a nearby barrel.
         EnableFillBarrelFromVehicles = true,
         FillBarrelFromVehiclesRequiresHose = true,
-        InitialFluid = true,
-        -- Whitespace separated list of fluids that can spawn in barrels.
+        -- Allows filling a barrel from a nearby powered fuel pump.
+        EnableFillFromGasPump = true,
+        FillBarrelFromGasPumpRequiresHose = true,
+        -- Adds Add from Object and Pour into Object to barrels: move fluid between a barrel and nearby sinks, wells, troughs, rain collectors and other barrels.
+        EnableInteractWithMapObjects = true,
+        -- A Rubber Hose (in inventory or nearby) is required for Add from Object and Pour into Object, in both directions, barrel to barrel included. No Funnel is needed for these.
+        InteractBarrelWithMapObjectsRequiresHose = true,
+        -- A plumbed sink, bath or shower below an open barrel gives whatever the barrel holds (Fill only: petrol, bleach...). When disabled, it only works while the barrel holds nothing but water. Sealed barrels never feed plumbing.
+        PlumbingAllowNonWater = true,
+        -- Barrel options you can't use right now (missing tool, too far, nothing nearby) are hidden instead of shown in red with a reason.
+        HideUnavailableOptions = false,
+        -- How far a barrel can be from a vehicle, generator, fuel pump or water source to transfer fluid with it. Min: 2 Max: 10 Default: 3
+        HoseLength = 3,
+        -- How far around the player a Funnel or Rubber Hose lying on the ground still counts. 0 = inventory only. Min: 0 Max: 5 Default: 2
+        ToolSearchDistance = 2,
+        -- Blowtorch fuel used to cut a barrel's lid open. Min: 0 Max: 20 Default: 2
+        BlowTorchUsesPerCut = 2,
+        -- 0 = default (200 L). Applies to new barrels and to existing ones on their next change (unscrew, cut, lid). A barrel never shrinks below what it already holds. Min: 0 Max: 1000 Default: 0
+        BarrelCapacity = 400,
+        -- 0 = default (300). Values below 100 count as 100. Applies to new barrels and to existing ones on their next change; damage is kept as a percentage. Min: 0 Max: 500 Default: 0
+        BarrelHealth = 0,
+        -- How fast a barrel with a cut-open lid fills with rain. 0 = default (0.4). Applies to barrels cut or opened after the change. Min: 0.00 Max: 2.00 Default: 0.00
+        OpenBarrelRainFactor = 0.0,
+        -- Chance that a barrel found in the world is not empty. Only barrels found after the change. Min: 0 Max: 100 Default: 10
+        InitialFluidSpawnChance = 25,
+        -- Initial or only barrels found after the change. Min: 0 Max: 100 Default: 10
+        InitialFluidMinPercent = 10,
+        -- Initial or only barrels found after the change. Min: 0 Max: 100 Default: 40
+        InitialFluidMaxPercent = 40,
+        -- Fluids a barrel found in the world can contain, separated by spaces, e.g. Petrol Petrol Bleach Acid. Repeat a fluid to make it more likely.  Initial or only barrels found after the change.
         InitialFluidPool = "Acid Water TaintedWater Petrol Petrol Bleach PotentPoison",
-        -- Max amount of initial fluid.
-        -- Won't be greater than the barrel capacity. Min: 0 Max: 9999 Default: 54
-        InitialFluidMaxAmount = 54,
-        -- Spawn chance of initial fluid. Min: 0.00 Max: 100.00 Default: 25.00
-        InitialFluidSpawnChance = 25.0,
-        RequireWeldingMask = true,
-        RequireBlowTorch = true,
     },
     VisibleVehicleCoupling = {
         -- When disabled, players and zombies never trip on a towline. Chance and modifier settings remain saved but are ignored.
