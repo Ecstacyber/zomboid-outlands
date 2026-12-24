@@ -972,9 +972,9 @@ SandboxVars = {
         -- A multiplier for the desired zombie population at the start of the game. Insane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0. Min: 0.00 Max: 4.00 Default: 1.00
         PopulationStartMultiplier = 0.8,
         -- A multiplier for the desired zombie population on the peak day. Insane = 3.0, Very High = 2.0, High = 1.5, Normal = 1.0, Low = 0.5, None = 0.0. Min: 0.00 Max: 4.00 Default: 1.50
-        PopulationPeakMultiplier = 1.5,
+        PopulationPeakMultiplier = 4.0,
         -- The day when the population reaches its peak. Min: 1 Max: 365 Default: 28
-        PopulationPeakDay = 28,
+        PopulationPeakDay = 42,
         -- The number of hours that must pass before zombies may respawn in a cell. If 0, spawning is disabled. Min: 0.00 Max: 8760.00 Default: 0.00
         RespawnHours = 0.0,
         -- The number of hours that a chunk must be unseen before zombies may respawn in it. Min: 0.00 Max: 8760.00 Default: 0.00
@@ -982,7 +982,7 @@ SandboxVars = {
         -- The fraction of a cell's desired population that may respawn every RespawnHours. Min: 0.00 Max: 1.00 Default: 0.00
         RespawnMultiplier = 0.0,
         -- The number of hours that must pass before zombies migrate  to empty parts of the same cell. If 0, migration is disabled. Min: 0.00 Max: 8760.00 Default: 12.00
-        RedistributeHours = 12.0,
+        RedistributeHours = 24.0,
         -- The distance a zombie will try to walk towards the last sound it heard. Min: 10 Max: 1000 Default: 100
         FollowSoundDistance = 100,
         -- The size of groups real zombies form when idle. 0 means zombies don't form groups. Groups don't form inside buildings or forest zones. Min: 0 Max: 1000 Default: 20
@@ -1459,6 +1459,29 @@ SandboxVars = {
         HideIndividualOptions = false,
         -- When personal feedback controls are locked, controls messages, custom animations, and sound effects for everyone.
         GlobalImpactFeedback = true,
+    },
+    DGMC_Bolt_Cutters = {
+        -- whether the lock on garage doors can be cut open
+        Allow_Garage_Doors = true,
+        -- whether the lock on fence gates can be cut open
+        Allow_Fence_Gates = true,
+        -- whether bolt cutters can be used to destroy fence sections
+        Allow_Fences = true,
+        -- the percentage chance to drop a resource when destroying a fence section, 0 to disable Min: 0 Max: 100 Default: 0
+        Fence_Wire_Chance = 0,
+        -- whether the lock on security shutters over doors and windows can be cut open, the shutters will be destroyed
+        Allow_Shutters = true,
+        -- a character must have at least this level of strength to perform easy actions, like cutting thin wire fences Min: 0 Max: 10 Default: 3
+        Easy_Strength_Req = 3,
+        -- a character must have at least this level of strength to perform moderate actions, like cutting locks Min: 0 Max: 10 Default: 5
+        Medium_Strength_Req = 5,
+        -- a character must have at least this level of strength to perform challenging actions, like cutting thick fences Min: 0 Max: 10 Default: 7
+        Hard_Strength_Req = 7,
+        -- how many seconds it will take, before strength is factored in Min: 0 Max: 60 Default: 22
+        Base_Duration = 22,
+        -- how much muscle strain will be applied, before strength is factored in Min: 0.00 Max: 40.00 Default: 4.00
+        Base_Muscle_Strain = 4.0,
+        Debug_Logging = false,
     },
     EverythingHasAName = {
         -- Restricts renaming items to admins in multiplayer. Leave unchanged for singleplayer.
@@ -2743,20 +2766,6 @@ SandboxVars = {
         -- <H2><ORANGE>Choose to show '?' icon
         showIcons = true,
     },
-    LGExtendedPlumbing = {
-        -- A rain collector plumbed into a building feeds every plumbed fixture in it, not just the one right below. Turn this off for normal plumbing.
-        Enabled = true,
-        -- How far a fixture looks for barrels when it is not in a real building, like a base you built yourself. Inside a real building the whole building is used and this does nothing. 12 covers a good sized base. Min: 1 Max: 64 Default: 12
-        Reach = 12,
-        -- Things that can be plumbed in to be FILLED by the supply instead of feeding it. Water dispensers by default. You still have to right-click one and plumb it with a pipe wrench. Use the object's script name, separated by semicolons. Clear the box to turn this off.
-        FedFixtures = "WaterDispenser",
-        -- Fixes two base game bugs on servers: a washing machine you cannot plumb, and one that keeps running on your screen after it runs dry. Singleplayer does not need it.
-        WasherPatch = true,
-        -- Fixes a base game bug that empties your barrels without filling anything. It only hits drinks like cola, juice and vodka. Water, beer and whiskey were never affected.
-        FluidPatch = true,
-        -- Writes every plumbing change to the log file. Only useful for tracking down a problem.
-        Debug = false,
-    },
     NeatCrafting = {
         -- When enabled, Neat Crafting uses ingredients and tools directly from accessible containers instead of transferring them to the character's main inventory first. This differs from vanilla Crafting behavior and can make some crafting actions faster. Default: Off.
         CraftDirectFromAccessibleContainers = true,
@@ -3003,6 +3012,288 @@ SandboxVars = {
         AffectZombieVision = true,
         -- a zombie's entire width needs to be unobscured in order to be revealed by this mod (default: false)
         HardMode = false,
+    },
+    Bunnies = {
+        -- If enabled, custom breeds from the mod will spawn in wild rabbit migration groups. If disabled, only vanilla breeds will spawn.
+        EnableCustomRabbitMigration = true,
+        -- If enabled, lops can spawn in wild rabbit and small animal migration groups.
+        EnableLopMigration = true,
+        -- If enabled, dwarfs can spawn in wild rabbit and small animal migration groups.
+        EnableDwarfMigration = true,
+        -- Relative spawn weight for lop groups compared to standard rabbits (default 40 vs 100). Min: 1 Max: 200 Default: 40
+        LopMigrationChance = 40,
+        -- Relative spawn weight for dwarf groups compared to standard rabbits (default 40 vs 100). Min: 1 Max: 200 Default: 40
+        DwarfMigrationChance = 40,
+        -- Minimum number of adult rabbits that spawn in a migration group. Min: 1 Max: 10 Default: 2
+        MinGroupSize = 2,
+        -- Maximum number of adult rabbits that spawn in a migration group. Min: 1 Max: 20 Default: 5
+        MaxGroupSize = 5,
+        -- Multiplies the amount of meat dropped when butchering rabbits, Lops, and Dwarfs (1.0 = mod default). Min: 0.50 Max: 5.00 Default: 1.00
+        MeatMultiplier = 1.0,
+        -- Multiplies the amount of bones dropped when butchering rabbits, Lops, and Dwarfs (1.0 = mod default). Min: 0.50 Max: 5.00 Default: 1.00
+        BonesMultiplier = 1.0,
+        -- If enabled, killing or butchering rabbits will increase the player's unhappiness.
+        RabbitGuardian = false,
+        -- Amount of unhappiness added when killing or butchering a rabbit while Rabbit Guardian is enabled (default 30). Min: 1 Max: 100 Default: 30
+        RabbitGuardianDepression = 30,
+    },
+    Text = {
+        -- Enable/disable all mechanics related to Music (moodles, traits, interactions, ...).
+        DividerMusicNew = true,
+        -- Enable/disable all mechanics related to Dancing (moodles, traits, interactions, ...).
+        DividerDancingNew = true,
+        -- Enable/disable all mechanics related to Meditation and Yoga (moodles, traits, interactions, ...).
+        DividerMeditationNew = true,
+        -- Enable/disable all mechanics related to Hygiene and Cleaning (moodles, traits, interactions, ...).
+        DividerHygiene = false,
+        -- Enable/disable all mechanics related to Art (moodles, traits, interactions, ...).
+        DividerArt = false,
+        -- This is only a line separator, checking it has no effect.
+        LSDividerOther = false,
+        -- This is only a line separator, checking it has no effect.
+        DividerDebug = false,
+    },
+    LSAmbt = {
+        -- Toggle ambitions on or off. Warning: Disabling this will reset all current player progress on ambitions.
+        Toggle = true,
+        -- The number of in game hours that must pass before a player can toggle on or off a recently activated/deactivated ambition again. Min: 1 Max: 1000 Default: 36
+        Cooldown = 36,
+        -- The maximum number of incomplete ambitions players can activate and pursue. Passive ambitions are excluded. Min: 1 Max: 100 Default: 1
+        MaxInProgress = 1,
+        -- The maximum number of ambitions players can activate overall, including both completed and in-progress ambitions. Min: 1 Max: 100 Default: 3
+        MaxTotal = 3,
+        -- Whether or not resets after editing ambitions' goals apply for players currently working towards them. Forced resets still apply for everyone.
+        ResetException = false,
+        -- Hidden ambitions won't display clues on how to unlock them.
+        HideTips = false,
+    },
+    Music = {
+        -- Controls how strong music related activities are for the musician. Higher values increase their effectiveness on mood and xp gains. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+        -- Controls how strong the effects of listening to music are. Higher values increase it's effectiveness on mood. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        ListeningStrengthMultiplier = 2,
+        -- Chance of learning a new song when practicing with an instrument. Music level 2 is required to start learning songs. Default = Normal
+        -- 1 = Very Difficult
+        -- 2 = Difficult
+        -- 3 = Normal
+        -- 4 = Easy
+        -- 5 = Very Easy
+        LearningChance = 3,
+        -- Whether or not playing music is physically taxing. Default = Enabled
+        -- 1 = Enabled
+        -- 2 = Practicing only
+        -- 3 = Disabled
+        Metabolics = 1,
+    },
+    Dancing = {
+        -- Controls how powerful dancing is. Higher values increase it's effectiveness. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+    },
+    Meditation = {
+        -- Controls how powerful meditation is. Higher values increase it's effectiveness. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+        -- Controls the duration of all mindfulness states. Default = Normal
+        -- 1 = Short
+        -- 2 = Normal
+        -- 3 = Long
+        MindfulnessDuration = 2,
+        -- How much healing occurs during the Perfect Mindfulness state.
+        -- The amount varies depending on your character overall health and game-time settings. Min: 0.00 Max: 10.00 Default: 2.00
+        HealFactor = 2.0,
+        -- Controls the effectiveness of the mindfulness states bonuses (stress, pain, panic, etc...). Default = Normal
+        -- 1 = Weak
+        -- 2 = Normal
+        -- 3 = Strong
+        EffectMultiplier = 2,
+        -- Enable/Disable keeping bags and backpacks on during Meditation at lower skill levels.
+        KeepBags = false,
+    },
+    LSMeditation = {
+        -- Tick this box to disable levitation at higher levels.
+        RemoveLevitation = false,
+    },
+    Yoga = {
+        -- Controls how powerful yoga is. Higher values increases the effectiveness of it's benefits. Default = Normal
+        -- 1 = Low
+        -- 2 = Normal
+        -- 3 = High
+        -- 4 = Very High
+        StrengthMultiplier = 2,
+        -- How exhausted a character has to be before he's unable to practice Yoga. Default = At medium exhaustion (default)
+        -- 1 = None (disable the threshold)
+        -- 2 = At low exhaustion
+        -- 3 = At medium exhaustion (default)
+        -- 4 = At high exhaustion
+        Exhaustion = 3,
+        -- How embarrassed a character has to be before he's unable to practice Yoga. Default = At low embarrassment (default)
+        -- 1 = None (disable the threshold)
+        -- 2 = At low embarrassment (default)
+        -- 3 = At medium embarrassment
+        -- 4 = At high embarrassment
+        Embarrassment = 2,
+        -- Enable/Disable mats and incenses improving Yoga.
+        AidObjects = true,
+        -- Enable/Disable Yoga mat requirement for practicing the activity.
+        RequiresMat = false,
+        -- Enable/Disable keeping bags and backpacks on during Yoga.
+        KeepBags = false,
+        -- How often a character loses balance and falls during difficult Yoga poses (affected by skill). Default = Often (default)
+        -- 1 = Never
+        -- 2 = Rarely
+        -- 3 = Sometimes
+        -- 4 = Often (default)
+        -- 5 = Very Often
+        -- 6 = Two Left Feet (almost always)
+        FailChance = 4,
+        -- Yoga. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
+        YogaXPMultiplier = 1.0,
+        -- Fitness. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
+        FitnessXPMultiplier = 1.0,
+        -- Nimble. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
+        NimbleXPMultiplier = 1.0,
+    },
+    LSHygiene = {
+        -- Values below 1.0 decrease the rate, set it to 0 stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
+        HygieneNeedMultiplier = 1.0,
+        -- Values below 1.0 decrease the rate, set it to 0 stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
+        BladderNeedMultiplier = 1.0,
+        -- How many survived days it takes for a new survivor to care about hygiene. Default = 4-12 days
+        -- 1 = 1-3 days
+        -- 2 = 4-12 days
+        -- 3 = 2-4 weeks
+        -- 4 = 1-3 months
+        HygieneNeedExpectationTime = 2,
+        -- Whether or not showering and bathing cleans body and facial makeup.
+        CleansMakeup = true,
+        -- Characters won't mind having others around while bathing or using the toilet.
+        NotEmbarrassed = false,
+        -- Toilets and other fixtures can be cleaned even while clogged.
+        CleanClogged = false,
+        -- How weak or strong the sickness from low hygiene can be. Default = Mild
+        -- 1 = Low
+        -- 2 = Mild
+        -- 3 = High
+        -- 4 = Deadly
+        ColdSeverity = 2,
+        -- Values below 1.0 lower the chance, set it to 0 to disable the mechanic. Min: 0.00 Max: 3.00 Default: 0.00
+        ColdChanceMultiplier = 0.0,
+        -- XY distance in tiles occupied by each outhouse. Min: 1 Max: 100 Default: 10
+        OuthouseRange = 10,
+        -- How many survived days it takes for a new survivor to care about their surroundings. Default = 4-12 days
+        -- 1 = 1-3 days
+        -- 2 = 4-12 days
+        -- 3 = 2-4 weeks
+        -- 4 = 1-3 months
+        CleaningExpectationTime = 2,
+        -- Chance for an unskilled character to generate waste during a skill-based activity (e.g. food scraps from cooking with low cooking skill). Default = Normal
+        -- 1 = Very Low
+        -- 2 = Low
+        -- 3 = Normal
+        -- 4 = High
+        CleaningLitterChance = 3,
+    },
+    LSArt = {
+        -- Modifies the default beauty value of all tiles, except player artworks. Min: 0.10 Max: 3.00 Default: 1.00
+        GeneralBeautyMultiplier = 1.0,
+        -- Whether or not beauty need can drop to negative levels when outdoors.
+        BeautyOutdoors = false,
+        -- Whether or not negative beauty scores can appear above outdoor tiles (will always appear if ugly outdoors is enabled).
+        BeautyShowNegative = false,
+        -- The rate at which beauty needs decreases when around ugly or neutral environments. Default = Normal
+        -- 1 = Very Slow
+        -- 2 = Slow
+        -- 3 = Normal
+        -- 4 = Fast
+        -- 5 = Very Fast
+        BeautyNeedDecayRate = 3,
+        -- How strong the effects on mood from satisfying or neglecting a character's beauty need are. Default = Normal
+        -- 1 = Very Weak
+        -- 2 = Weak
+        -- 3 = Normal
+        -- 4 = Strong
+        -- 5 = Very Strong
+        BeautyNeedStrength = 3,
+        -- Values below 1.0 lower the effect of artworks on beauty score. Min: 0.10 Max: 4.00 Default: 1.00
+        ArtworkBeautyMultiplier = 1.0,
+    },
+    LS = {
+        -- Whether or not traits can be lost or gained dynamically.
+        DynamicTraits = false,
+        -- Whether or not positive traits can be lost when DLT is enabled. 
+        --  - Never: will never lose positive traits 
+        --  - Always: can lose any lifestyle trait 
+        --  - Dynamic only: can only lose traits gained dynamically, will never lose positive traits picked during character creation Default = Never
+        -- 1 = Never
+        -- 2 = Always
+        -- 3 = Dynamic only
+        DynamicTraitsReverse = 1,
+        -- This is only a line separator, checking it has no effect.
+        DividerServer = false,
+        -- How often in game time player moddata is updated. Do not change this if you don't know what this is. Default = Set by day length (default)
+        -- 1 = Set by day length (default)
+        -- 2 = Once per minute
+        -- 3 = Per 2 minutes
+        -- 4 = Per 5 minutes
+        -- 5 = Per 10 minutes
+        -- 6 = Per 15 minutes
+        -- 7 = Per 30 minutes
+        -- 8 = Once per hour
+        -- 9 = Per 2 hours
+        -- 10 = Per 6 hours
+        -- 11 = Per 12 hours
+        -- 12 = Once per day
+        ModdataUpdate = 1,
+        -- How often in game time changes to mood are applied. Only affects passive mood gain/loss (not timed actions) Default = Set by day length (default)
+        -- 1 = Set by day length (default)
+        -- 2 = Once per minute
+        -- 3 = Per 2 minutes
+        -- 4 = Per 5 minutes
+        -- 5 = Per 10 minutes
+        -- 6 = Per 15 minutes
+        -- 7 = Per 30 minutes
+        -- 8 = Once per hour
+        -- 9 = Per 2 hours
+        MoodUpdate = 1,
+    },
+    LSComfort = {
+        -- Values below 1.0 decrease the rate, set it to 0 to stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
+        ComfortNeedMultiplier = 1.0,
+        -- Check to disable comfy chairs and beds giving positive comfort.
+        ComfortPositive = false,
+        -- Check to stop Lifestyle's Comfort need from impacting vanilla's Discomfortable moodle.
+        ComfortNoImpact = false,
+    },
+    LSS3 = {
+        -- Units can only be activated and stay active while their casket has an owner.
+        NeedOwner = false,
+        -- How many units a player can own. 0 means unlimited. Min: 0 Max: 100 Default: 0
+        MaxPerPlayer = 0,
+    },
+    Debug = {
+        -- Enabling this will cause other modded moodles to appear above lifestyle moodles.
+        MoodlePriority = false,
+        -- Enables manual expressions in the admin context menu
+        Expressions = false,
+        -- Enabling this will make animation names appear above some of the new animations
+        DanceAnim = false,
+        -- Prints texts. For debugging only.
+        LSVerbose = false,
     },
     UndeadSurvivor = {
         -- The chance is a percentage, but it is shared with the other outfits - even at 100 not every zombie will wear this outfit. Min: 0.00 Max: 100.00 Default: 0.04
@@ -3328,6 +3619,34 @@ SandboxVars = {
         -- Maximum count of regular ammo parts items that get added on each dice roll in safehouse mid Min: 1 Max: 100 Default: 20
         MaxRegularSafehouseLootMid = 20,
     },
+    LiveWater = {
+        -- Multiplies the litres a pump gives every 10 minutes (50 L for a water pump at 1.0). Min: 0.10 Max: 10.00 Default: 1.00
+        PumpFlowMultiplier = 1.0,
+        -- Multiplies the litres a filter cartridge cleans before it is worn out (500 L at 1.0). Min: 0.10 Max: 10.00 Default: 1.00
+        FilterCapacityMultiplier = 1.0,
+        -- Multiplies the efficiency a pump loses while it runs (about a week of running from 100% to 0% at 1.0; 0 = no wear). Below 20% it may break down. Min: 0.00 Max: 10.00 Default: 1.00
+        PumpWearMultiplier = 1.0,
+        -- How far (in squares) from a house water inlet the plumbed fixtures of its building get water, on every floor above it. Min: 1 Max: 100 Default: 20
+        InletRange = 20,
+        -- Away from a map building (a base you built), how far (in squares) a house water inlet serves the plumbed fixtures, on every floor above it. Min: 1 Max: 50 Default: 12
+        BaseRange = 12,
+        -- LiveWater keeps an invisible tank above each plumbed fixture: 25 L, or what the fixture needs at once when a mod says so (a shower of Take a Bath and Shower: 80 L, its bathtub: the size of its tub). No tank grows above this size, in litres. Min: 25 Max: 1000 Default: 300
+        RelayMaxLitres = 300,
+        -- On a server, the washing machines fed by a house water inlet show their real state to the players: plumbed, and stopped when they run out of water.
+        WasherFix = true,
+        -- Multiplies how far a sprinkler waters the plants (2 squares at 1.0, 10 at most). Min: 0.50 Max: 5.00 Default: 1.00
+        SprinklerRadiusMultiplier = 1.0,
+        -- Litres an open sprinkler draws every 10 minutes, whether the plants are thirsty or not (10 L by default). A quarter is lost in the air; the plants in reach take what they need, the rest is lost. Min: 0.00 Max: 100.00 Default: 10.00
+        SprinklerFlow = 10.0,
+        -- Litres each drip line square draws every 10 minutes while the network gives it water (0.5 L by default). Nothing is lost in the air; the plants beside it take what they need, the rest is lost. Min: 0.00 Max: 10.00 Default: 0.50
+        DripFlow = 0.5,
+        -- Fewest hours a player may set between two waterings of an automatic sprinkler. Min: 1 Max: 168 Default: 1
+        SprinklerTimerMin = 1,
+        -- Most hours a player may set between two waterings of an automatic sprinkler. Min: 1 Max: 168 Default: 24
+        SprinklerTimerMax = 24,
+        -- Names of entity scripts or sprites, separated by ; (water coolers: WaterDispenser). They are filled through a fill fitting, whatever their size, with tainted water, like a barrel. Barrels, rain collectors and feeding troughs always work.
+        FillContainers = "WaterDispenser",
+    },
     BFLightState = {
         -- How often each client sends a background BFLightState update so the server can re-broadcast it to other players. State changes are always sent immediately. Default 30 s. Lower values make remote lights react faster after a packet drop, higher values reduce MP traffic on large servers. 0 disables the background heartbeat. Min: 0.00 Max: 300.00 Default: 30.00
         heartbeatSeconds = 30.0,
@@ -3377,6 +3696,14 @@ SandboxVars = {
     BunkerGate = {
         -- Closed compounds (a gate at each end of the road, walls all around, watch tower, casemate, sealed military crates) already stand on the main roads into the towns ticked below. They are locked: hack a gate's control panel to take one and open its crates. Each one appears the first time somebody comes near. Turning this off later does not remove those already there.
         TownGates = false,
+        -- Each place on the roads into the ticked towns gets a compound with this chance, rolled once when somebody first comes near. 100: all of them. Lower it to have them here and there, never knowing where. Min: 0 Max: 100 Default: 100
+        TownGatesChance = 100,
+        -- Locked: hack a control panel to take the compound and its crates. Open to everybody: the gates have their own power and open for anybody, on foot or driving up. Access cards nearby: a crate outside each gate always holds a card that opens it (a new one comes back within the hour once it is empty). Neither of the last two can be dismantled, and they have no military crates. Mixed: each compound is one of the three at random. Default = Locked (hacking)
+        -- 1 = Locked (hacking)
+        -- 2 = Open to everybody
+        -- 3 = Access cards nearby
+        -- 4 = Mixed, at random
+        TownGatesState = 1,
         -- The town gates are locked. A player with a screwdriver and at least this Electrical level can hack the control panel (signal-lock mini-game) and take the gate, its tower and its casemate. A miss sets off a siren that draws the zombies. Min: 0 Max: 10 Default: 6
         HackLevel = 6,
         -- Gates at the entrance of Rosewood. Only works when "Gates at the entrance of towns" is on.
@@ -3407,6 +3734,38 @@ SandboxVars = {
         TowerBurns = false,
         -- Off: casemates do not burn, fire on them goes out at once. On: fire burns them, and a casemate that loses parts to a fire is destroyed as a whole.
         CasemateBurns = false,
+        -- Whether the admins may open the gates and armoured doors of other players. The owner may always open his own. Without power, the gates and the doors are opened by hand. Default = Always, with or without power
+        -- 1 = Always, with or without power
+        -- 2 = Only when there is power
+        -- 3 = Never
+        AccessAdmin = 1,
+        -- Whether the members of the safehouse a gate or a building stands in may open it. Default = Always, with or without power
+        -- 1 = Always, with or without power
+        -- 2 = Only when there is power
+        -- 3 = Never
+        AccessSafehouse = 1,
+        -- Whether the members of the owner's faction may open his gates and armoured doors. Default = Always, with or without power
+        -- 1 = Always, with or without power
+        -- 2 = Only when there is power
+        -- 3 = Never
+        AccessFaction = 1,
+        -- Whether one of the owner's access cards opens his gates and armoured doors. By default only when there is power: the card reader is electric. Default = Only when there is power
+        -- 1 = Always, with or without power
+        -- 2 = Only when there is power
+        -- 3 = Never
+        AccessCard = 2,
+        -- Without power a gate is pushed by hand: the Strength level it takes. Never asked of its owner. Min: 0 Max: 10 Default: 6
+        GateStrength = 6,
+        -- Without power: the share of the endurance bar (in percent) spent each time a gate is opened or closed by hand, for a character with Fitness 0. Each level of Fitness takes 7 percent of it off: 65 percent of it at Fitness 5, 30 percent at Fitness 10. Min: 0 Max: 100 Default: 15
+        GateEndurance = 15,
+        -- The Strength level it takes to open or shut an armoured door (casemate, tower). Never asked of its owner. Min: 0 Max: 10 Default: 0
+        DoorStrength = 0,
+        -- The share of the endurance bar (in percent) spent each time an armoured door is opened or shut, for a character with Fitness 0. Each level of Fitness takes 7 percent of it off: 65 percent of it at Fitness 5, 30 percent at Fitness 10. Min: 0 Max: 100 Default: 3
+        DoorEndurance = 3,
+        -- Single player: a new character keeps everything the previous ones hacked or built (gates, towers, armored doors) instead of having to hack them again. In multiplayer the owner is the account, which already keeps them after a death.
+        KeepOwnership = true,
+        -- A powered gate also opens by itself for an allowed player walking up to it (3 tiles), and closes behind them, as it does for vehicles. Off: on foot, open it from its menu.
+        AutoOpenOnFoot = false,
     },
     Compass_Direction_Indicator = {
         -- On: the direction cone is only drawn while you carry a compass. Off: the direction cone is always drawn. Your position dot on the map is not affected either way.
@@ -3635,6 +3994,15 @@ SandboxVars = {
         -- - Zombies that approach from behind will be visible much earlier.
         SpawnKeenHearing = true,
     },
+    HorseMod = {
+        -- Min: 0.10 Max: 10.00 Default: 1.00
+        WalkSpeed = 1.0,
+        -- Min: 0.10 Max: 10.00 Default: 1.00
+        GallopSpeed = 1.0,
+        -- Min: 0.10 Max: 2.00 Default: 1.00
+        StaminaMultiplier = 1.0,
+        RidingPainGrunt = true,
+    },
     ImmersiveSnow = {
         -- Who leaves footprints in ground snow: everyone (players and the zombies near a player), players only, or nobody (no footprints and no snow carried off on the soles). Each player can also show fewer for themselves in Options > Mods. Default = Everyone (players and zombies)
         -- 1 = Everyone (players and zombies)
@@ -3858,341 +4226,143 @@ SandboxVars = {
         -- Require paint and a paintbrush for pre-colored Expanded recipes and selected wall finishes during construction. Disable to build those colors without paint. Does not change vanilla painting of existing walls or bucket capacity.
         RequireConstructionPaint = true,
     },
-    Text = {
-        -- Enable/disable all mechanics related to Music (moodles, traits, interactions, ...).
-        DividerMusicNew = true,
-        -- Enable/disable all mechanics related to Dancing (moodles, traits, interactions, ...).
-        DividerDancingNew = true,
-        -- Enable/disable all mechanics related to Meditation and Yoga (moodles, traits, interactions, ...).
-        DividerMeditationNew = true,
-        -- Enable/disable all mechanics related to Hygiene and Cleaning (moodles, traits, interactions, ...).
-        DividerHygiene = false,
-        -- Enable/disable all mechanics related to Art (moodles, traits, interactions, ...).
-        DividerArt = false,
-        -- This is only a line separator, checking it has no effect.
-        LSDividerOther = false,
-        -- This is only a line separator, checking it has no effect.
-        DividerDebug = false,
-    },
-    LSAmbt = {
-        -- Toggle ambitions on or off. Warning: Disabling this will reset all current player progress on ambitions.
-        Toggle = true,
-        -- The number of in game hours that must pass before a player can toggle on or off a recently activated/deactivated ambition again. Min: 1 Max: 1000 Default: 36
-        Cooldown = 36,
-        -- The maximum number of incomplete ambitions players can activate and pursue. Passive ambitions are excluded. Min: 1 Max: 100 Default: 1
-        MaxInProgress = 1,
-        -- The maximum number of ambitions players can activate overall, including both completed and in-progress ambitions. Min: 1 Max: 100 Default: 3
-        MaxTotal = 3,
-        -- Whether or not resets after editing ambitions' goals apply for players currently working towards them. Forced resets still apply for everyone.
-        ResetException = false,
-        -- Hidden ambitions won't display clues on how to unlock them.
-        HideTips = false,
-    },
-    Music = {
-        -- Controls how strong music related activities are for the musician. Higher values increase their effectiveness on mood and xp gains. Default = Normal
-        -- 1 = Low
-        -- 2 = Normal
-        -- 3 = High
-        -- 4 = Very High
-        StrengthMultiplier = 2,
-        -- Controls how strong the effects of listening to music are. Higher values increase it's effectiveness on mood. Default = Normal
-        -- 1 = Low
-        -- 2 = Normal
-        -- 3 = High
-        -- 4 = Very High
-        ListeningStrengthMultiplier = 2,
-        -- Chance of learning a new song when practicing with an instrument. Music level 2 is required to start learning songs. Default = Normal
-        -- 1 = Very Difficult
-        -- 2 = Difficult
-        -- 3 = Normal
-        -- 4 = Easy
-        -- 5 = Very Easy
-        LearningChance = 3,
-        -- Whether or not playing music is physically taxing. Default = Enabled
-        -- 1 = Enabled
-        -- 2 = Practicing only
-        -- 3 = Disabled
-        Metabolics = 1,
-    },
-    Dancing = {
-        -- Controls how powerful dancing is. Higher values increase it's effectiveness. Default = Normal
-        -- 1 = Low
-        -- 2 = Normal
-        -- 3 = High
-        -- 4 = Very High
-        StrengthMultiplier = 2,
-    },
-    Meditation = {
-        -- Controls how powerful meditation is. Higher values increase it's effectiveness. Default = Normal
-        -- 1 = Low
-        -- 2 = Normal
-        -- 3 = High
-        -- 4 = Very High
-        StrengthMultiplier = 2,
-        -- Controls the duration of all mindfulness states. Default = Normal
-        -- 1 = Short
-        -- 2 = Normal
-        -- 3 = Long
-        MindfulnessDuration = 2,
-        -- How much healing occurs during the Perfect Mindfulness state.
-        -- The amount varies depending on your character overall health and game-time settings. Min: 0.00 Max: 10.00 Default: 2.00
-        HealFactor = 2.0,
-        -- Controls the effectiveness of the mindfulness states bonuses (stress, pain, panic, etc...). Default = Normal
-        -- 1 = Weak
-        -- 2 = Normal
-        -- 3 = Strong
-        EffectMultiplier = 2,
-        -- Enable/Disable keeping bags and backpacks on during Meditation at lower skill levels.
-        KeepBags = false,
-    },
-    LSMeditation = {
-        -- Tick this box to disable levitation at higher levels.
-        RemoveLevitation = false,
-    },
-    Yoga = {
-        -- Controls how powerful yoga is. Higher values increases the effectiveness of it's benefits. Default = Normal
-        -- 1 = Low
-        -- 2 = Normal
-        -- 3 = High
-        -- 4 = Very High
-        StrengthMultiplier = 2,
-        -- How exhausted a character has to be before he's unable to practice Yoga. Default = At medium exhaustion (default)
-        -- 1 = None (disable the threshold)
-        -- 2 = At low exhaustion
-        -- 3 = At medium exhaustion (default)
-        -- 4 = At high exhaustion
-        Exhaustion = 3,
-        -- How embarrassed a character has to be before he's unable to practice Yoga. Default = At low embarrassment (default)
-        -- 1 = None (disable the threshold)
-        -- 2 = At low embarrassment (default)
-        -- 3 = At medium embarrassment
-        -- 4 = At high embarrassment
-        Embarrassment = 2,
-        -- Enable/Disable mats and incenses improving Yoga.
-        AidObjects = true,
-        -- Enable/Disable Yoga mat requirement for practicing the activity.
-        RequiresMat = false,
-        -- Enable/Disable keeping bags and backpacks on during Yoga.
-        KeepBags = false,
-        -- How often a character loses balance and falls during difficult Yoga poses (affected by skill). Default = Often (default)
-        -- 1 = Never
-        -- 2 = Rarely
-        -- 3 = Sometimes
-        -- 4 = Often (default)
-        -- 5 = Very Often
-        -- 6 = Two Left Feet (almost always)
-        FailChance = 4,
-        -- Yoga. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
-        YogaXPMultiplier = 1.0,
-        -- Fitness. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
-        FitnessXPMultiplier = 1.0,
-        -- Nimble. Values below 1.0 decrease XP gain. Min: 0.10 Max: 5.00 Default: 1.00
-        NimbleXPMultiplier = 1.0,
-    },
-    LSHygiene = {
-        -- Values below 1.0 decrease the rate, set it to 0 stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
-        HygieneNeedMultiplier = 1.0,
-        -- Values below 1.0 decrease the rate, set it to 0 stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
-        BladderNeedMultiplier = 1.0,
-        -- How many survived days it takes for a new survivor to care about hygiene. Default = 4-12 days
-        -- 1 = 1-3 days
-        -- 2 = 4-12 days
-        -- 3 = 2-4 weeks
-        -- 4 = 1-3 months
-        HygieneNeedExpectationTime = 2,
-        -- Whether or not showering and bathing cleans body and facial makeup.
-        CleansMakeup = true,
-        -- Characters won't mind having others around while bathing or using the toilet.
-        NotEmbarrassed = false,
-        -- Toilets and other fixtures can be cleaned even while clogged.
-        CleanClogged = false,
-        -- How weak or strong the sickness from low hygiene can be. Default = Mild
-        -- 1 = Low
-        -- 2 = Mild
-        -- 3 = High
-        -- 4 = Deadly
-        ColdSeverity = 2,
-        -- Values below 1.0 lower the chance, set it to 0 to disable the mechanic. Min: 0.00 Max: 3.00 Default: 0.00
-        ColdChanceMultiplier = 0.0,
-        -- XY distance in tiles occupied by each outhouse. Min: 1 Max: 100 Default: 10
-        OuthouseRange = 10,
-        -- How many survived days it takes for a new survivor to care about their surroundings. Default = 4-12 days
-        -- 1 = 1-3 days
-        -- 2 = 4-12 days
-        -- 3 = 2-4 weeks
-        -- 4 = 1-3 months
-        CleaningExpectationTime = 2,
-        -- Chance for an unskilled character to generate waste during a skill-based activity (e.g. food scraps from cooking with low cooking skill). Default = Normal
-        -- 1 = Very Low
-        -- 2 = Low
-        -- 3 = Normal
-        -- 4 = High
-        CleaningLitterChance = 3,
-    },
-    LSArt = {
-        -- Modifies the default beauty value of all tiles, except player artworks. Min: 0.10 Max: 3.00 Default: 1.00
-        GeneralBeautyMultiplier = 1.0,
-        -- Whether or not beauty need can drop to negative levels when outdoors.
-        BeautyOutdoors = false,
-        -- Whether or not negative beauty scores can appear above outdoor tiles (will always appear if ugly outdoors is enabled).
-        BeautyShowNegative = false,
-        -- The rate at which beauty needs decreases when around ugly or neutral environments. Default = Normal
-        -- 1 = Very Slow
-        -- 2 = Slow
-        -- 3 = Normal
-        -- 4 = Fast
-        -- 5 = Very Fast
-        BeautyNeedDecayRate = 3,
-        -- How strong the effects on mood from satisfying or neglecting a character's beauty need are. Default = Normal
-        -- 1 = Very Weak
-        -- 2 = Weak
-        -- 3 = Normal
-        -- 4 = Strong
-        -- 5 = Very Strong
-        BeautyNeedStrength = 3,
-        -- Values below 1.0 lower the effect of artworks on beauty score. Min: 0.10 Max: 4.00 Default: 1.00
-        ArtworkBeautyMultiplier = 1.0,
-    },
-    LS = {
-        -- Whether or not traits can be lost or gained dynamically.
-        DynamicTraits = false,
-        -- Whether or not positive traits can be lost when DLT is enabled. 
-        --  - Never: will never lose positive traits 
-        --  - Always: can lose any lifestyle trait 
-        --  - Dynamic only: can only lose traits gained dynamically, will never lose positive traits picked during character creation Default = Never
-        -- 1 = Never
-        -- 2 = Always
-        -- 3 = Dynamic only
-        DynamicTraitsReverse = 1,
-        -- This is only a line separator, checking it has no effect.
-        DividerServer = false,
-        -- How often in game time player moddata is updated. Do not change this if you don't know what this is. Default = Set by day length (default)
-        -- 1 = Set by day length (default)
-        -- 2 = Once per minute
-        -- 3 = Per 2 minutes
-        -- 4 = Per 5 minutes
-        -- 5 = Per 10 minutes
-        -- 6 = Per 15 minutes
-        -- 7 = Per 30 minutes
-        -- 8 = Once per hour
-        -- 9 = Per 2 hours
-        -- 10 = Per 6 hours
-        -- 11 = Per 12 hours
-        -- 12 = Once per day
-        ModdataUpdate = 1,
-        -- How often in game time changes to mood are applied. Only affects passive mood gain/loss (not timed actions) Default = Set by day length (default)
-        -- 1 = Set by day length (default)
-        -- 2 = Once per minute
-        -- 3 = Per 2 minutes
-        -- 4 = Per 5 minutes
-        -- 5 = Per 10 minutes
-        -- 6 = Per 15 minutes
-        -- 7 = Per 30 minutes
-        -- 8 = Once per hour
-        -- 9 = Per 2 hours
-        MoodUpdate = 1,
-    },
-    LSComfort = {
-        -- Values below 1.0 decrease the rate, set it to 0 to stop the need from increasing. Min: 0.00 Max: 3.00 Default: 1.00
-        ComfortNeedMultiplier = 1.0,
-        -- Check to disable comfy chairs and beds giving positive comfort.
-        ComfortPositive = false,
-        -- Check to stop Lifestyle's Comfort need from impacting vanilla's Discomfortable moodle.
-        ComfortNoImpact = false,
-    },
-    Debug = {
-        -- Enabling this will cause other modded moodles to appear above lifestyle moodles.
-        MoodlePriority = false,
-        -- Enables manual expressions in the admin context menu
-        Expressions = false,
-        -- Enabling this will make animation names appear above some of the new animations
-        DanceAnim = false,
-        -- Prints texts. For debugging only.
-        LSVerbose = false,
-    },
-    MoonshineMod = {
-        -- How long a pot still on a campfire takes to finish a run.
-        -- 1 is the mod's balance: a full wash run takes 3 h in a Pot I, 4.5 h in a Pot II and 6 h in a Pot III. 2 is twice as long, 0.5 half as long.
-        -- Applies to runs that start after the change. The old crafted pots keep their recipe time. Min: 0.25 Max: 4.00 Default: 1.00
-        StillRunTime = 1.0,
-        -- How much spirit, isopropyl or gasohol a campfire still run gives.
-        -- 1 is the mod's balance. 2 doubles it, 0.5 halves it.
-        -- A still never holds more than its own size, so above 1 a full charge can fill the pot and the rest is lost. Min: 0.25 Max: 2.00 Default: 1.00
-        StillYield = 1.0,
-        -- How often the four Distilling magazines turn up in loot.
-        -- 1 is the mod's balance. 2 is twice as common, 0.5 half as common. 0 means they never spawn, and nobody can learn the recipes they teach unless an admin hands one out.
-        -- Read when the world loads. Containers whose loot was already generated keep what they have. Min: 0.00 Max: 4.00 Default: 1.00
-        MagazineLoot = 1.0,
-        -- When on, an Alcoholic who drinks far too much can black out for a few seconds and come round sitting on the ground.
-        -- When off, he never blacks out and the Blackout Risk moodle never shows.
-        AlcoholicBlackout = true,
-        -- How long a blackout keeps the screen dark and the character still, in real seconds.
-        -- 9 is the mod's balance. Min: 3 Max: 30 Default: 9
-        BlackoutSeconds = 9,
-        -- The shortest time between two blackouts, in real minutes.
-        -- 10 is the mod's balance. After a blackout he must also sober up before the next one can come. Min: 1 Max: 120 Default: 10
-        BlackoutGapMinutes = 10,
-        -- When on, an Alcoholic who stays dry builds a craving that makes him unhappy and stressed.
-        -- When off, the craving never builds. The rest of the trait stays.
-        AlcoholicCraving = true,
-        -- When on, a moderate buzz eases an Alcoholic's panic, stress and pain, and gives back some endurance.
-        -- When off, drinking does none of that, and the Dutch Courage moodles do not show.
-        DutchCourage = true,
-        -- When on, a drink makes a character who is both an Alcoholic and a Smoker want a cigarette, and a smoke while drunk eases his stress. A Smoker who runs out of cigarettes also thinks about it now and then.
-        -- When off, none of this happens. The vanilla Smoker trait is unchanged.
-        SmokerUrge = true,
-        -- When on, a character who has read Distilling Vol.4 sings while he works, and sings and talks when he has had a drink.
-        -- When off, he never sings or talks from the songbook. The magazines still teach their recipes.
-        Singing = true,
-    },
-    MWPWeapons = {
-        -- How often MWP melee weapons spawn in containers. Normal = the pack's default tuning. Scales all weapons equally, so rare weapons stay rare relative to common ones. Stacks with the vanilla loot rarity settings. Custom uses the multiplier below. Default = Normal
-        -- 1 = Extremely Rare
-        -- 2 = Rare
-        -- 3 = Normal
-        -- 4 = Common
-        -- 5 = Abundant
-        -- 6 = None
-        -- 7 = Custom
-        SpawnRate = 3,
-        -- Only used when Weapon Spawn Rate is set to Custom. 1.0 = Normal tuning, 0 = no container spawns, 10 = 2.5x the Abundant preset. For reference: Extremely Rare 0.1, Rare 0.5, Common 2, Abundant 4. Min: 0.00 Max: 10.00 Default: 1.00
-        CustomSpawnMultiplier = 1.0,
-    },
-    NewMusic = {
-        -- Determines how far each client retains tracking for active devices. Set to 0 for infinite range. Min: 0 Max: 36000 Default: 1500
-        MaxTrackingRange = 1500,
-        -- Hard cap on actively synced/playback-managed devices per client. Min: 4 Max: 50 Default: 10
-        ActiveDeviceLimit = 10,
-        -- How fast the battery drains in real life hours. Min: 0.02 Max: 1000.00 Default: 24.00
-        BatteryDrainRate = 24.0,
-        -- How far, in tiles, world playback devices can be heard at max volume. Min: 9 Max: 500 Default: 35
-        AudioMaxRadius = 35,
-        -- How far, in tiles, zombies are attracted to devices playing at max volume. Attraction range scales down with volume. Min: 9 Max: 200 Default: 105
-        ZombieAttractionRadius = 105,
-        -- Enables disassembly and scrap for New Music devices.
-        Disassembly = true,
-        -- Allows the base mod Zomboid OST items to spawn. Uncheck to disable them.
-        ZomboidOST = false,
-        -- If enabled, vanilla CDs and CD players are replaced by New Music versions.
-        ConvertVanillaCDsAndCDPlayers = true,
-        -- If enabled, cassettes, vinyl records, and CDs can spawn inside their case, cover, or jacket items (if one exists).
-        MediaSpawnsWithCases = true,
-        -- Controls cassette media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.60
-        CassettesSpawnRate = 0.6,
-        -- Controls vinyl media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.30
-        VinylRecordsSpawnRate = 0.3,
-        -- Controls CD media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.60
-        CDsSpawnRate = 0.6,
-        -- Controls walkman spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
-        WalkmanSpawnRate = 0.6,
-        -- Controls boombox spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
-        BoomboxSpawnRate = 0.6,
-        -- Controls CD player spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
-        CDPlayerSpawnRate = 0.6,
-        -- Controls record player spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
-        RecordPlayerSpawnRate = 0.6,
-        -- Controls zombie music-device spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
-        MusicalZombiesSpawnRate = 0.6,
+    LTP = {
+        -- Allow players to mine or chisel Salt Licks using a hammer + chisel or a pickaxe. The reward scales based on players Masonry skill level.
+        EnableHarvestSaltLick = true,
+        -- Default = Normal (100%)
+        -- 1 = Very Fast (25%)
+        -- 2 = Fast (50%)
+        -- 3 = Normal (100%)
+        -- 4 = Slow (150%)
+        -- 5 = Very Slow (200%)
+        -- 6 = Extremely Slow (300%)
+        SaltLickChiselTimeMultiplier = 3,
+        -- Default = Normal (100%)
+        -- 1 = Very Fast (25%)
+        -- 2 = Fast (50%)
+        -- 3 = Normal (100%)
+        -- 4 = Slow (150%)
+        -- 5 = Very Slow (200%)
+        -- 6 = Extremely Slow (300%)
+        SaltLickMineTimeMultiplier = 3,
+        -- Allow players to mine or chisel Boulders using a hammer + chisel or a pickaxe. The reward scales based on players Masonry skill level.
+        EnableHarvestBoulder = true,
+        -- Default = Normal (100%)
+        -- 1 = Very Fast (25%)
+        -- 2 = Fast (50%)
+        -- 3 = Normal (100%)
+        -- 4 = Slow (150%)
+        -- 5 = Very Slow (200%)
+        -- 6 = Extremely Slow (300%)
+        BoulderChiselTimeMultiplier = 3,
+        -- Default = Normal (100%)
+        -- 1 = Very Fast (25%)
+        -- 2 = Fast (50%)
+        -- 3 = Normal (100%)
+        -- 4 = Slow (150%)
+        -- 5 = Very Slow (200%)
+        -- 6 = Extremely Slow (300%)
+        BoulderMineTimeMultiplier = 3,
+        -- When enabled, a set perventage of Salt Rock is gained when harvesting a boulder along with Stone. Default= Enabled
+        EnableSaltRockFromBoulders = true,
+        -- Sets the percentage of Salt Rock gained when harvesting a Boulder. Default = 20%
+        -- 1 = 20%
+        -- 2 = 40%
+        -- 3 = 60%
+        -- 4 = 80%
+        SaltRockFromBouldersPercent = 1,
+        -- Controls the loot rarity of LTPE preserved foods. Does not affect vanilla items or other mods. Default = Normal (100%)
+        -- 1 = None (0%)
+        -- 2 = Extremely Rare (10%)
+        -- 3 = Rare (25%)
+        -- 4 = Normal (100%)
+        -- 5 = Common (200%)
+        -- 6 = Very Common (300%)
+        -- 7 = Abundant (500%)
+        PreservedFoodsLootRarity = 4,
+        -- Controls the loot rarity of LTPE juice bottles and jars. Does not affect vanilla items or other mods. Default = Normal (100%)
+        -- 1 = None (0%)
+        -- 2 = Extremely Rare (10%)
+        -- 3 = Rare (25%)
+        -- 4 = Normal (100%)
+        -- 5 = Common (200%)
+        -- 6 = Very Common (300%)
+        -- 7 = Abundant (500%)
+        BeveragesLootRarity = 4,
+        -- Controls the loot rarity of LTPE preservation ingredients. Does not affect vanilla items or other mods. Default = Normal (100%)
+        -- 1 = None (0%)
+        -- 2 = Extremely Rare (10%)
+        -- 3 = Rare (25%)
+        -- 4 = Normal (100%)
+        -- 5 = Common (200%)
+        -- 6 = Very Common (300%)
+        -- 7 = Abundant (500%)
+        PreservationIngredientsLootRarity = 4,
+        -- Controls the loot rarity of LTPE seeds, seed packets, leaves and sheaves. Does not affect vanilla items or other mods. Default = Normal (100%)
+        -- 1 = None (0%)
+        -- 2 = Extremely Rare (10%)
+        -- 3 = Rare (25%)
+        -- 4 = Normal (100%)
+        -- 5 = Common (200%)
+        -- 6 = Very Common (300%)
+        -- 7 = Abundant (500%)
+        SeedsAgriculturalProductsLootRarity = 4,
+        -- Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (2400 Days)
+        -- 3 = Slow (1200 Days)
+        -- 4 = Normal (600 Days)
+        -- 5 = Fast (300 Days)
+        -- 6 = Very Fast (120 Days)
+        CuredMeatSpoilageMultiplier = 1,
+        -- Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (2400 Days)
+        -- 3 = Slow (1200 Days)
+        -- 4 = Normal (600 Days)
+        -- 5 = Fast (300 Days)
+        -- 6 = Very Fast (120 Days)
+        PemmicanSpoilageMultiplier = 1,
+        -- Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (2400 Days)
+        -- 3 = Slow (1200 Days)
+        -- 4 = Normal (600 Days)
+        -- 5 = Fast (300 Days)
+        -- 6 = Very Fast (120 Days)
+        CannedPemmicanSpoilageMultiplier = 1,
+        -- Days till 'Rotten' measured in days. Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (1460 Days)
+        -- 3 = Slow (730 Days)
+        -- 4 = Normal (365 Days)
+        -- 5 = Fast (183 Days)
+        -- 6 = Very Fast (73 Days)
+        JamSpreadSpoilageMultiplier = 1,
+        -- Days till 'Rotten' measured in days. Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (240 Days)
+        -- 3 = Slow (120 Days)
+        -- 4 = Normal (60 Days)
+        -- 5 = Fast (30 Days)
+        -- 6 = Very Fast (12 Days)
+        AvocadoSpreadSpoilageMultiplier = 1,
+        -- Days till 'Rotten' measured in days. Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (1460 Days)
+        -- 3 = Slow (730 Days)
+        -- 4 = Normal (365 Days)
+        -- 5 = Fast (183 Days)
+        -- 6 = Very Fast (73 Days)
+        NutSpreadSpoilageMultiplier = 1,
+        -- Days till 'Rotten' measured in days. Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (480 Days)
+        -- 3 = Slow (240 Days)
+        -- 4 = Normal (120 Days)
+        -- 5 = Fast (60 Days)
+        -- 6 = Very Fast (24 Days)
+        MincedGarlicSpoilageMultiplier = 1,
     },
     ZombieVirusVaccineBETA = {
         -- <BHC>Do NOT change this. DEV ONLY. <RGB:1,1,1><LINE> Prints a hella lot of debug info in console.
@@ -4435,6 +4605,90 @@ SandboxVars = {
         VehicleJumpscareChance = 10,
         -- Insanity level at which hallucinations stop occurring. Min: 1 Max: 10 Default: 10
         HallucinationCeaseLevel = 10,
+    },
+    MoonshineMod = {
+        -- How long a pot still on a campfire takes to finish a run.
+        -- 1 is the mod's balance: a full wash run takes 3 h in a Pot I, 4.5 h in a Pot II and 6 h in a Pot III. 2 is twice as long, 0.5 half as long.
+        -- Applies to runs that start after the change. The old crafted pots keep their recipe time. Min: 0.25 Max: 4.00 Default: 1.00
+        StillRunTime = 1.0,
+        -- How much spirit, isopropyl or gasohol a campfire still run gives.
+        -- 1 is the mod's balance. 2 doubles it, 0.5 halves it.
+        -- A still never holds more than its own size, so above 1 a full charge can fill the pot and the rest is lost. Min: 0.25 Max: 2.00 Default: 1.00
+        StillYield = 1.0,
+        -- How often the four Distilling magazines turn up in loot.
+        -- 1 is the mod's balance. 2 is twice as common, 0.5 half as common. 0 means they never spawn, and nobody can learn the recipes they teach unless an admin hands one out.
+        -- Read when the world loads. Containers whose loot was already generated keep what they have. Min: 0.00 Max: 4.00 Default: 1.00
+        MagazineLoot = 1.0,
+        -- When on, an Alcoholic who drinks far too much can black out for a few seconds and come round sitting on the ground.
+        -- When off, he never blacks out and the Blackout Risk moodle never shows.
+        AlcoholicBlackout = true,
+        -- How long a blackout keeps the screen dark and the character still, in real seconds.
+        -- 9 is the mod's balance. Min: 3 Max: 30 Default: 9
+        BlackoutSeconds = 9,
+        -- The shortest time between two blackouts, in real minutes.
+        -- 10 is the mod's balance. After a blackout he must also sober up before the next one can come. Min: 1 Max: 120 Default: 10
+        BlackoutGapMinutes = 10,
+        -- When on, an Alcoholic who stays dry builds a craving that makes him unhappy and stressed.
+        -- When off, the craving never builds. The rest of the trait stays.
+        AlcoholicCraving = true,
+        -- When on, a moderate buzz eases an Alcoholic's panic, stress and pain, and gives back some endurance.
+        -- When off, drinking does none of that, and the Dutch Courage moodles do not show.
+        DutchCourage = true,
+        -- When on, a drink makes a character who is both an Alcoholic and a Smoker want a cigarette, and a smoke while drunk eases his stress. A Smoker who runs out of cigarettes also thinks about it now and then.
+        -- When off, none of this happens. The vanilla Smoker trait is unchanged.
+        SmokerUrge = true,
+        -- When on, a character who has read Distilling Vol.4 sings while he works, and sings and talks when he has had a drink.
+        -- When off, he never sings or talks from the songbook. The magazines still teach their recipes.
+        Singing = true,
+    },
+    MWPWeapons = {
+        -- How often MWP melee weapons spawn in containers. Normal = the pack's default tuning. Scales all weapons equally, so rare weapons stay rare relative to common ones. Stacks with the vanilla loot rarity settings. Custom uses the multiplier below. Default = Normal
+        -- 1 = Extremely Rare
+        -- 2 = Rare
+        -- 3 = Normal
+        -- 4 = Common
+        -- 5 = Abundant
+        -- 6 = None
+        -- 7 = Custom
+        SpawnRate = 3,
+        -- Only used when Weapon Spawn Rate is set to Custom. 1.0 = Normal tuning, 0 = no container spawns, 10 = 2.5x the Abundant preset. For reference: Extremely Rare 0.1, Rare 0.5, Common 2, Abundant 4. Min: 0.00 Max: 10.00 Default: 1.00
+        CustomSpawnMultiplier = 1.0,
+    },
+    NewMusic = {
+        -- Determines how far each client retains tracking for active devices. Set to 0 for infinite range. Min: 0 Max: 36000 Default: 1500
+        MaxTrackingRange = 1500,
+        -- Hard cap on actively synced/playback-managed devices per client. Min: 4 Max: 50 Default: 10
+        ActiveDeviceLimit = 10,
+        -- How fast the battery drains in real life hours. Min: 0.02 Max: 1000.00 Default: 24.00
+        BatteryDrainRate = 24.0,
+        -- How far, in tiles, world playback devices can be heard at max volume. Min: 9 Max: 500 Default: 35
+        AudioMaxRadius = 35,
+        -- How far, in tiles, zombies are attracted to devices playing at max volume. Attraction range scales down with volume. Min: 9 Max: 200 Default: 105
+        ZombieAttractionRadius = 105,
+        -- Enables disassembly and scrap for New Music devices.
+        Disassembly = true,
+        -- Allows the base mod Zomboid OST items to spawn. Uncheck to disable them.
+        ZomboidOST = false,
+        -- If enabled, vanilla CDs and CD players are replaced by New Music versions.
+        ConvertVanillaCDsAndCDPlayers = true,
+        -- If enabled, cassettes, vinyl records, and CDs can spawn inside their case, cover, or jacket items (if one exists).
+        MediaSpawnsWithCases = true,
+        -- Controls cassette media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.60
+        CassettesSpawnRate = 0.6,
+        -- Controls vinyl media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.30
+        VinylRecordsSpawnRate = 0.3,
+        -- Controls CD media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.60
+        CDsSpawnRate = 0.6,
+        -- Controls walkman spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        WalkmanSpawnRate = 0.6,
+        -- Controls boombox spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        BoomboxSpawnRate = 0.6,
+        -- Controls CD player spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        CDPlayerSpawnRate = 0.6,
+        -- Controls record player spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        RecordPlayerSpawnRate = 0.6,
+        -- Controls zombie music-device spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        MusicalZombiesSpawnRate = 0.6,
     },
     RechargeableBatteries = {
         -- How much time is needed to recharge a 100% empty Battery.  (Time scales with Battery % Level) Min: 0 Max: 1000 Default: 40

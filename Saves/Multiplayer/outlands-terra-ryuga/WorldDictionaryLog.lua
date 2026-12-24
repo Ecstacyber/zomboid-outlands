@@ -15340,3 +15340,1438 @@ table.insert(log, {
 	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
 	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
 };
+log = log or {};
+table.insert(log, {
+	-- -------------------------------------------------------
+	-- Time: 2026/12/22 20:27:18
+	{
+		type = "info",
+		timeStamp = "2026/12/22 20:27:18",
+		saveWorld = "outlands-terra-ryuga",
+		worldVersion = 253,
+		hasErrored = false,
+		itemMods = {
+			"Authentic Z - Current",
+			"VanillaFoodsExpanded",
+			"pz-vanilla",
+			"UndeadSuvivor",
+			"Explosives",
+			"CVI",
+			"ComputerModkum",
+			"ImmersiveSnow",
+			"NM_HS90",
+			"damnlib",
+			"NewMusic",
+			"VanillaGearExpanded",
+			"83gmcGseriesVans",
+			"SpecialEmergencyVehicles",
+			"97bushmaster",
+			"TakeABathAndShowerNew",
+			"MoonshineMod",
+			"KI5trailers",
+			"92amgeneralM998",
+			"93mustangSSP",
+			"ammomaker",
+			"AARMY",
+			"MWPWeaponsB42",
+			"LifestyleHobbies",
+			"92vwGolfMk2",
+			"batman_MilitaryDrop",
+			"KnoxBuildworks",
+			"VehicleRepairOverhaul",
+			"ZVirusVaccine42BETA",
+			"VFExpansion1",
+			"OpenAllContainers",
+			"VFExpansion2",
+			"BicycleMod",
+			"alicesWeaponSling",
+			"tsarslib",
+			"ZuperCartsRebuilt",
+			"amclub",
+			"VFExpansion3",
+			"isoContainers",
+			"LongTermPreservationExtended",
+			"GydeTraitMags",
+			"PK42Psychopath",
+			"Tuna_EquipmentRacks",
+			"VisibleVehicleCouplingB42",
+			"Bunnies",
+			"BetterFlashlightsFixed",
+			"batman_SignalSmoke",
+			"ImprovisedSilencers",
+			"RepairableWindows",
+			"ResearchLabInternProfession",
+			"Navigator",
+			"Tuna_GunRacks",
+			"VanillaExpandedGasMasks",
+			"RechargeableBatteries",
+			"Tuna_BookCollector",
+			"SkillRecoveryJournal",
+			"Horse",
+			"LongTermPreservationExtendedTPT",
+			"LongTermPreservationExtendedVFX",
+			"LongTermPreservationExtendedHM",
+			"batman_LiveWater",
+			"BunkerGate",
+			"UsefulBarrels",
+		},
+	},
+	{ type = "reg_item", fulltype = "LTPE.PeeledCarrots", registeryID = 13789, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredCricket_Fur_Tan_Small", registeryID = 13790, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseReins_White", registeryID = 13791, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanHabanero", registeryID = 13792, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHumanBrain_Box", registeryID = 13793, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedPumpkin", registeryID = 13794, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterPalomino_Fur_Tan_Medium", registeryID = 13795, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedTurkey_Box", registeryID = 13796, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_White", registeryID = 13797, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MincedGarlic_Open", registeryID = 13798, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBroccoliJar", registeryID = 13799, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPineappleBottle", registeryID = 13800, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.JarLabel", registeryID = 13801, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedRoseHipsBottle", registeryID = 13802, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_ThoroughbredBay", registeryID = 13803, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AppaloosaGrullaBlanket", registeryID = 13804, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.FishFat", registeryID = 13805, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedNettles", registeryID = 13806, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagRosePetal_Box", registeryID = 13807, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasStrewberrieSnackBag", registeryID = 13808, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledCucumber", registeryID = 13809, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredPork", registeryID = 13810, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagNettles", registeryID = 13811, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanGreenpeas", registeryID = 13812, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredEgg_Open", registeryID = 13813, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.CerealBar", registeryID = 13814, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredFrog", registeryID = 13815, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedTomatoJar_Open", registeryID = 13816, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasAppleSnackBag", registeryID = 13817, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedAvocadoBottle", registeryID = 13818, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_CamarilloWhite", registeryID = 13819, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCarrotBottle", registeryID = 13820, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanPeach", registeryID = 13821, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_CowSimmental", registeryID = 13822, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterStrawberryRoan_Fur", registeryID = 13823, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedPotato", registeryID = 13824, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterStrawberryRoan_Full", registeryID = 13825, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_MustangGrullaDun", registeryID = 13826, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Magazine_SaddleUp", registeryID = 13827, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledLeek", registeryID = 13828, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeef_Box", registeryID = 13829, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBird_Open", registeryID = 13830, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.SaltRockSackXL", registeryID = 13831, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LiquidSugarPot", registeryID = 13832, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedOlive", registeryID = 13833, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledApple", registeryID = 13834, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Smallanimalmeat_Salted", registeryID = 13835, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasCornSnackBag", registeryID = 13836, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanWatermelonSliced", registeryID = 13837, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLettuceBottle", registeryID = 13838, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_ThoroughbredReverseBrindle", registeryID = 13839, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredDuckBreast", registeryID = 13840, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.AvocadoSpread", registeryID = 13841, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHorse_Box", registeryID = 13842, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanAvocado", registeryID = 13843, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasCabbageSnackBag", registeryID = 13844, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPork_Open", registeryID = 13845, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMeatWaterPot", registeryID = 13846, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MashedFruits", registeryID = 13847, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLeekJar", registeryID = 13848, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_RockyMountainLiverChestnut_Fur_Tan", registeryID = 13849, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RawFishFat", registeryID = 13850, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaLeavesDried", registeryID = 13851, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Pulp", registeryID = 13852, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedVealCutlet", registeryID = 13853, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredCherry_Open", registeryID = 13854, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefShank_Open", registeryID = 13855, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FlintPeeler", registeryID = 13856, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLimeBottle", registeryID = 13857, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredHumanMeat", registeryID = 13858, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledGrapefruit", registeryID = 13859, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefBrisket", registeryID = 13860, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_BarrelFitting", registeryID = 13861, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredCricket_Fur_Tan_Wet", registeryID = 13862, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledPotato", registeryID = 13863, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPumpkinJar", registeryID = 13864, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedOnion", registeryID = 13865, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.ChamomileBagSeed_Empty", registeryID = 939, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedCabbage_Box", registeryID = 13866, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AmericanQuarterBlueRoan", registeryID = 13867, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledLemon", registeryID = 13868, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledEdamame", registeryID = 13869, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintTobiano_Fur_Tan_Small", registeryID = 13870, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanTendons", registeryID = 13871, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.ComfreyBagSeed_Empty", registeryID = 1009, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedZucchiniBottle", registeryID = 13872, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGrapefruitJar", registeryID = 13873, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.MuttonChop_Salted", registeryID = 13874, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.AnimalFatPanForged", registeryID = 13875, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredChickenWing", registeryID = 13876, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AmericanPaintOvero", registeryID = 13877, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanBerry", registeryID = 13878, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagMarigold", registeryID = 13879, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedEggplantJar_Open", registeryID = 13880, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeanutButterBar", registeryID = 13881, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangGrullaDun_Fur_Tan_Wet", registeryID = 13882, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCucumberJar", registeryID = 13883, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Fat", registeryID = 13884, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Pork_Salted", registeryID = 13885, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangGrullaDun_Fur_Tan_Wet", registeryID = 13886, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterPalomino_Full", registeryID = 13887, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TallowPanForged", registeryID = 13888, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedLambLeg_Open", registeryID = 13889, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterPalomino_Full", registeryID = 13890, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledOrange", registeryID = 13891, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasEmptySnackBagUsed", registeryID = 13892, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CabbageBagSeed2_Empty", registeryID = 1330, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.BakedDaikon", registeryID = 13893, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.BarleyBagSeed_Empty", registeryID = 1338, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AmericanQuarterStrawberryRoan", registeryID = 13894, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterSealBay_Fur", registeryID = 13895, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.RedRadishBagSeed2_Empty", registeryID = 1369, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedPorkBelly_Open", registeryID = 13896, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBroccoliJar_Open", registeryID = 13897, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasHabaneroSnackBag", registeryID = 13898, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSoybeansBottle", registeryID = 13899, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedMutton", registeryID = 13900, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Meat", registeryID = 13901, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Beef", registeryID = 13902, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedCucumber", registeryID = 13903, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedRadishBottle", registeryID = 13904, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaSeed", registeryID = 13905, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedEggplant", registeryID = 13906, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredBay_Fur_Tan", registeryID = 13907, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLemonJar", registeryID = 13908, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredBeefShortRibs", registeryID = 13909, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredBanana", registeryID = 13910, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AppaloosaLeopard", registeryID = 13911, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.QuicheSlice", registeryID = 13912, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.BellPepperBagSeed_Empty", registeryID = 1624, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_FlowMeter", registeryID = 13913, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedOrange", registeryID = 13914, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagRosehips", registeryID = 13915, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedSalt", registeryID = 13916, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.ZucchiniBagSeed_Empty", registeryID = 1673, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CuredMutton", registeryID = 13917, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedVealCutlet", registeryID = 13918, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredBeef", registeryID = 13919, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredReverseBrindle_Full", registeryID = 13920, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.SunflowerBagSeed_Empty", registeryID = 1711, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedWatermelonJar_Open", registeryID = 13921, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RicePlate", registeryID = 13922, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlueBerry_OpenBox", registeryID = 13923, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedRoseHipsJar_Open", registeryID = 13924, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CauliflowerBagSeed_Empty", registeryID = 1726, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanSoybeans", registeryID = 13925, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.SugarBeetBagSeed_Empty", registeryID = 1757, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.PeanutButterBarMix", registeryID = 13926, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaLeopard_Fur_Tan_Small", registeryID = 13927, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasSoybeanSnackBag", registeryID = 13928, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedGreenpeas", registeryID = 13929, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.HomasPepperBag", registeryID = 13930, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanBrain_Box", registeryID = 13931, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLavenderPetals_Box", registeryID = 13932, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterStrawberryRoan_Fur_Tan_Small", registeryID = 13933, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AppaloosaGrullaBlanket", registeryID = 13934, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBerryBottle", registeryID = 13935, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHorse_Box", registeryID = 13936, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanTendons_Box", registeryID = 13937, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLemon_Box", registeryID = 13938, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagSeed", registeryID = 13939, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FruitPeelings", registeryID = 13940, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterPalomino_Fur_Tan_Small", registeryID = 13941, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Mov_SaltLick", registeryID = 1850, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JarredBerry_Open", registeryID = 13942, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredEggWaterPot", registeryID = 13943, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPorkRibs", registeryID = 13944, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasCucumberSnackBag", registeryID = 13945, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCucumberBottle", registeryID = 13946, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasLemonSnackBag", registeryID = 13947, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBird_Open", registeryID = 13948, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredCricket_Full", registeryID = 13949, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterBlueRoan_Fur_Tan_Wet", registeryID = 13950, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLimeJar_Open", registeryID = 13951, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_CowHolstein", registeryID = 13952, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHumanBrain_Open", registeryID = 13953, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.PotatoBagSeed2_Empty", registeryID = 2035, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CuredHorse_Loin", registeryID = 13954, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterBlueRoan_Full", registeryID = 13955, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRodent_Box", registeryID = 13956, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedEggplantBottle", registeryID = 13957, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCauliflowerJar", registeryID = 13958, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedBrusselSprouts", registeryID = 13959, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPeachBottle", registeryID = 13960, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.HempBagSeed_Empty", registeryID = 2091, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredFleaBittenGrey_Fur_Tan_Wet", registeryID = 13961, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedLettuce", registeryID = 13962, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPorkRibs_Box", registeryID = 13963, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedSpinach", registeryID = 13964, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPorkBelly_Open", registeryID = 13965, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FruitBar", registeryID = 13966, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedChicken_Open", registeryID = 13967, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredLemon", registeryID = 13968, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintOvero_Fur_Tan_Small", registeryID = 13969, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPepper", registeryID = 13970, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterPalomino_Fur", registeryID = 13971, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagMint_Box", registeryID = 13972, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTurkey_Open", registeryID = 13973, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaGrullaBlanket_Fur_Tan", registeryID = 13974, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_CamarilloWhite", registeryID = 13975, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AmericanPaintOvero", registeryID = 13976, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedDuckBreast_Box", registeryID = 13977, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.ThymeBagSeed_Empty", registeryID = 2368, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedTaintedMeat_Box", registeryID = 13978, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedRadishJar", registeryID = 13979, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMushroomGeneric2_Open", registeryID = 13980, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredReverseBrindle_Fur_Tan", registeryID = 13981, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanEggplant", registeryID = 13982, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHumanMeat_Box", registeryID = 13983, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CucumberBagSeed_Empty", registeryID = 2406, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedBeefBrisket_Open", registeryID = 13984, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredBeefBrisket", registeryID = 13985, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefBrisket", registeryID = 13986, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaGrullaBlanket_Fur", registeryID = 13987, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedOnionBottle", registeryID = 13988, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRodent", registeryID = 13989, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSweetPotatoJar", registeryID = 13990, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedDandelionBottle", registeryID = 13991, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagGinseng_Box", registeryID = 13992, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasRadishSnackBag", registeryID = 13993, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishFatSaucepanCopper", registeryID = 13994, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasOnionSnackBag", registeryID = 13995, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanBroccoli", registeryID = 13996, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedGinseng", registeryID = 13997, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanCorn", registeryID = 13998, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedAvocado", registeryID = 13999, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagGinseng_OpenBox", registeryID = 14000, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefShank_Open", registeryID = 14001, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Steak_Salted", registeryID = 14002, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedPineapple", registeryID = 14003, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedLard_Open", registeryID = 14004, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasPumpkinSnackBag", registeryID = 14005, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasEggplantSnackBag", registeryID = 14006, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagChamomile_OpenBox", registeryID = 14007, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGreenPeasJar_Open", registeryID = 14008, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CrushedSaltSackXL_Open", registeryID = 14009, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LardSaucepan", registeryID = 14010, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredBay_Fur_Tan_Small", registeryID = 14011, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.BroccoliBagSeed2_Empty", registeryID = 2752, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedTaintedMeat_Open", registeryID = 14012, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanCauliflower", registeryID = 14013, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.HomasSaltBag", registeryID = 14014, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedLambLeg", registeryID = 14015, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.NutSpread_Open", registeryID = 14016, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.ParsleyBagSeed_Empty", registeryID = 2802, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedZombieBrain", registeryID = 14017, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_ThoroughbredBay", registeryID = 14018, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredInfectedTendons", registeryID = 14019, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RawSchmaltz", registeryID = 14020, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagRosehips_OpenBox", registeryID = 14021, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredApple", registeryID = 14022, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefShortRibs_Open", registeryID = 14023, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasBroccoliSnackBag", registeryID = 14024, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedBanana", registeryID = 14025, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedTurkey_Open", registeryID = 14026, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_ThoroughbredCricket", registeryID = 14027, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_RockyMountainLiverChestnut_Full", registeryID = 14028, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedPeanuts", registeryID = 14029, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedMango", registeryID = 14030, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_Landrace", registeryID = 14031, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRoe_Box", registeryID = 14032, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanLettuce", registeryID = 14033, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanLime", registeryID = 14034, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedOrangeJar_Open", registeryID = 14035, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLimeJar", registeryID = 14036, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedChicken", registeryID = 14037, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredBay_Fur", registeryID = 14038, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintTobiano_Full", registeryID = 14039, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanPineapple", registeryID = 14040, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagOrange", registeryID = 14041, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedRosehips", registeryID = 14042, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLeekBottle", registeryID = 14043, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedGrapefruit", registeryID = 14044, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagCommonMallow_OpenBox", registeryID = 14045, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCarrotJar", registeryID = 14046, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LardPot", registeryID = 14047, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedInfectedTendons", registeryID = 14048, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_White", registeryID = 14049, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedVenison_Open", registeryID = 14050, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedOnion", registeryID = 14051, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.GreenpeasBagSeed_Empty", registeryID = 3145, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCherryBottle", registeryID = 14052, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledGreenpeas", registeryID = 14053, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_RockyMountainLiverChestnut_Fur_Tan_Small", registeryID = 14054, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseManeEnd", registeryID = 14055, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.ShakerEmpty", registeryID = 14056, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagSeed_Empty", registeryID = 14057, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBlackBerryJar_Open", registeryID = 14058, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LardPan", registeryID = 14059, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPorkRibs_Open", registeryID = 14060, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLavenderPetals", registeryID = 14061, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedInfectedTendons_Box", registeryID = 14062, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedSugarBeet", registeryID = 14063, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BonePeeler", registeryID = 14064, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_ThoroughbredFleaBittenGrey", registeryID = 14065, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_CamarilloWhite", registeryID = 14066, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AmericanPaintOvero", registeryID = 14067, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedStrawberrieJar", registeryID = 14068, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AmericanQuarterSealBay", registeryID = 14069, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Beef_Salted", registeryID = 14070, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedCauliflower", registeryID = 14071, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPeachJar", registeryID = 14072, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledZucchini", registeryID = 14073, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFish_Box", registeryID = 14074, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_MustangBuckskinDun", registeryID = 14075, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_ThoroughbredReverseBrindle", registeryID = 14076, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_RockyMountainLiverChestnut_Fur_Tan_Wet", registeryID = 14077, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterSealBay_Fur_Tan_Small", registeryID = 14078, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_ThoroughbredCricket", registeryID = 14079, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanOnion", registeryID = 14080, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedKaleBottle", registeryID = 14081, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBlueBerryJar_Open", registeryID = 14082, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedCabbage", registeryID = 14083, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintTobiano_Fur_Tan", registeryID = 14084, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredVenison", registeryID = 14085, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledSquash", registeryID = 14086, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedDaikonJar", registeryID = 14087, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseManeStart", registeryID = 14088, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedMushrooms", registeryID = 14089, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBird_Box", registeryID = 14090, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintOvero_Fur", registeryID = 14091, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredLime", registeryID = 14092, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedFat", registeryID = 14093, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredTurkeyLeg", registeryID = 14094, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AmericanPaintTobiano", registeryID = 14095, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_ThoroughbredFleaBittenGrey", registeryID = 14096, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGreenPeasJar", registeryID = 14097, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanPeanuts", registeryID = 14098, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.RoseBagSeed_Empty", registeryID = 3736, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.TeaBag_Box", registeryID = 14099, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedZucchini", registeryID = 14100, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.OatBar", registeryID = 14101, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterBlueRoan_Fur_Tan_Wet", registeryID = 14102, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasBellPepperSnackBag", registeryID = 14103, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AmericanQuarterPalomino", registeryID = 14104, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTaintedMeat_Open", registeryID = 14105, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Fish", registeryID = 14106, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredRodent", registeryID = 14107, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedEdamame", registeryID = 14108, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlack_OpenBox", registeryID = 14109, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBananaJar_Open", registeryID = 14110, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHumanBrain", registeryID = 14111, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanMushrooms", registeryID = 14112, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedDuckBreast_Open", registeryID = 14113, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlueBerry", registeryID = 14114, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedSquash", registeryID = 14115, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedChicken_Box", registeryID = 14116, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.ChickenWings_Salted", registeryID = 14117, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.VeggieQuichePreparation", registeryID = 14118, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasGrapefruitSnackBag", registeryID = 14119, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintTobiano_Fur_Tan_Wet", registeryID = 14120, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedCherry", registeryID = 14121, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Human", registeryID = 14122, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.TobaccoBagSeed_Empty", registeryID = 4028, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBlackBerryJar", registeryID = 14123, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedEggplant", registeryID = 14124, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterPalomino_Fur_Tan_Wet", registeryID = 14125, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredEgg", registeryID = 14126, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefShank", registeryID = 14127, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JarredCherry", registeryID = 14128, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CarrotBagSeed2_Empty", registeryID = 4131, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedHumanTendons_Open", registeryID = 14129, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AmericanQuarterSealBay", registeryID = 14130, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedOnionJar", registeryID = 14131, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.SweetPotatoBagSeed_Empty", registeryID = 4181, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.HomasPotatoSnackBag", registeryID = 14132, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredBay_Fur_Tan_Small", registeryID = 14133, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMushroomGeneric", registeryID = 14134, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.CrackerDough", registeryID = 14135, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMango_Open", registeryID = 14136, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterSealBay_Full", registeryID = 14137, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedDaikonBottle", registeryID = 14138, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_CamarilloWhite_Fur", registeryID = 14139, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasJalapenoSnackBag", registeryID = 14140, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_PondPump", registeryID = 14141, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedRabbit", registeryID = 14142, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterSealBay_Fur_Tan", registeryID = 14143, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledTurnip", registeryID = 14144, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedMutton", registeryID = 14145, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagCommonMallow_Box", registeryID = 14146, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaLeopard_Fur", registeryID = 14147, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasSquashSnackBag", registeryID = 14148, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangBuckskinDun_Fur", registeryID = 14149, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPearBottle", registeryID = 14150, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "VanillaFoodsExpanded", fulltype = "Base.Salt", registeryID = 4418, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanPumpkin", registeryID = 14151, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterSealBay_Fur_Tan_Small", registeryID = 14152, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledCherry", registeryID = 14153, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.BlackSageBagSeed_Empty", registeryID = 4469, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedPork_Box", registeryID = 14154, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasOliveSnackBag", registeryID = 14155, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanGrapefruit", registeryID = 14156, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedTomato", registeryID = 14157, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHorse", registeryID = 14158, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasTomatoSnackBag", registeryID = 14159, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagMint_OpenBox", registeryID = 14160, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BerryBar", registeryID = 14161, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AmericanPaintOvero", registeryID = 14162, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanMango", registeryID = 14163, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedTurnip", registeryID = 14164, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangBuckskinDun_Fur_Tan_Small", registeryID = 14165, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredFleaBittenGrey_Fur_Tan", registeryID = 14166, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Peppercorn", registeryID = 14167, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.FlaxBagSeed_Empty", registeryID = 4582, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.HomasLettuceSnackBag", registeryID = 14168, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedOrange", registeryID = 14169, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedVenison", registeryID = 14170, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeef_Open", registeryID = 14171, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaLeopard_Fur_Tan", registeryID = 14172, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedCarrots", registeryID = 14173, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlackBerry_OpenBox", registeryID = 14174, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TallowPan", registeryID = 14175, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaGrullaBlanket_Fur_Tan_Medium", registeryID = 14176, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSpinachJar", registeryID = 14177, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_Western", registeryID = 14178, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CornBagSeed_Empty", registeryID = 4772, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_CowSimmental", registeryID = 14179, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Poultry", registeryID = 14180, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AmericanQuarterPalomino", registeryID = 14181, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPepper_Open", registeryID = 14182, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_CamarilloWhite_Fur_Tan_Wet", registeryID = 14183, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHumanTendons_Open", registeryID = 14184, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMushroomGeneric2", registeryID = 14185, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedPotato", registeryID = 14186, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanSpinach", registeryID = 14187, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredFish", registeryID = 14188, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredPorkRibs", registeryID = 14189, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledTomato", registeryID = 14190, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintOvero_Full", registeryID = 14191, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedMangoJar_Open", registeryID = 14192, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledEggplant", registeryID = 14193, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_CamarilloWhite_Fur_Tan_Small", registeryID = 14194, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredChickenLeg", registeryID = 14195, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedTomatoBottle", registeryID = 14196, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RawLard", registeryID = 14197, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PastaPlate", registeryID = 14198, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_CamarilloWhite", registeryID = 14199, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.TallowPot", registeryID = 14200, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.JalapenoBagSeed_Empty", registeryID = 5050, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AmericanPaintTobiano", registeryID = 14201, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredChickenFillet", registeryID = 14202, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPemmican_Box", registeryID = 14203, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredCricket_Fur_Tan_Wet", registeryID = 14204, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedTurnipBottle", registeryID = 14205, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BerryBarMix", registeryID = 14206, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLemonJar_Open", registeryID = 14207, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedCabbage", registeryID = 14208, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.SageBagSeed_Empty", registeryID = 5120, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_CamarilloWhite_Fur_Tan_Small", registeryID = 14209, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredReverseBrindle_Fur", registeryID = 14210, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.MeatScraps", registeryID = 14211, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintOvero_Fur", registeryID = 14212, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaGrullaBlanket_Fur", registeryID = 14213, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanBrain_Open", registeryID = 14214, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBroccoliBottle", registeryID = 14215, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CannedCarrots_Box", registeryID = 5218, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_Crude", registeryID = 14216, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredFleaBittenGrey_Full", registeryID = 14217, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterPalomino_Fur", registeryID = 14218, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanOrange", registeryID = 14219, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedRosehips", registeryID = 14220, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedAppleJar_Open", registeryID = 14221, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedApple", registeryID = 14222, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasPeachSnackBag", registeryID = 14223, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasWatermelonSmashedSnackBag", registeryID = 14224, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCucumberJar_Open", registeryID = 14225, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedThistle", registeryID = 14226, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLime", registeryID = 14227, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagPoppyPods", registeryID = 14228, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasBerrySnackBag", registeryID = 14229, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGrapeJar_Open", registeryID = 14230, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FrogMeat_Salted", registeryID = 14231, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_CamarilloWhite_Fur", registeryID = 14232, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedPeach", registeryID = 14233, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedVenison", registeryID = 14234, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedSweetPotato", registeryID = 14235, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AppaloosaGrullaBlanket", registeryID = 14236, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredTaintedMeat", registeryID = 14237, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPork_Box", registeryID = 14238, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFish_Open", registeryID = 14239, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.VegetablePeelings", registeryID = 14240, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasEdamameSnackBag", registeryID = 14241, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCherryJar_Open", registeryID = 14242, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanBanana", registeryID = 14243, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPotatoJar", registeryID = 14244, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_MustangGrullaDun", registeryID = 14245, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FruitBarMix", registeryID = 14246, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LardPotForged", registeryID = 14247, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangGrullaDun_Fur_Tan_Small", registeryID = 14248, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredBay_Full", registeryID = 14249, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterStrawberryRoan_Fur_Tan_Wet", registeryID = 14250, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedStrewberrie", registeryID = 14251, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.VeggieBar", registeryID = 14252, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.MeatPatty_Salted", registeryID = 14253, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SchmaltzPotForged", registeryID = 14254, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintOvero_Fur_Tan_Small", registeryID = 14255, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.WildGarlicBagSeed_Empty", registeryID = 5581, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.CricketHorse", registeryID = 14256, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedPear", registeryID = 14257, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CrushedPepper", registeryID = 14258, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BloodTerrinePreparation", registeryID = 14259, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledPear", registeryID = 14260, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredBay_Fur_Tan_Wet", registeryID = 14261, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredFleaBittenGrey_Full", registeryID = 14262, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPineappleJar", registeryID = 14263, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_CamarilloWhite", registeryID = 14264, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredReverseBrindle_Full", registeryID = 14265, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaLeopard_Fur_Tan_Small", registeryID = 14266, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredLambLeg", registeryID = 14267, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGrapeBottle", registeryID = 14268, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Salmon_Salted", registeryID = 14269, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPemmican", registeryID = 14270, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_ThoroughbredBay", registeryID = 14271, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSugarBeetBottle", registeryID = 14272, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Venison_Salted", registeryID = 14273, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLemonGrass_Box", registeryID = 14274, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AmericanQuarterSealBay", registeryID = 14275, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSquashBottle", registeryID = 14276, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterSealBay_Fur", registeryID = 14277, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedTomatoJar", registeryID = 14278, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredFleaBittenGrey_Fur_Tan_Small", registeryID = 14279, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagChamomile_Box", registeryID = 14280, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanMeat", registeryID = 14281, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSpinachBottle", registeryID = 14282, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AmericanQuarterSealBay", registeryID = 14283, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedKaleJar", registeryID = 14284, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredFleaBittenGrey_Fur", registeryID = 14285, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPearJar", registeryID = 14286, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedChicken", registeryID = 14287, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefShank_Box", registeryID = 14288, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFat_Open", registeryID = 14289, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Venison", registeryID = 14290, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangBuckskinDun_Fur_Tan_Medium", registeryID = 14291, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledOnion", registeryID = 14292, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.BroadleafPlantainBagSeed_Empty", registeryID = 6010, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintOvero_Fur_Tan", registeryID = 14293, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterStrawberryRoan_Fur_Tan", registeryID = 14294, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SugarBeetWaterPotForged", registeryID = 14295, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedChicken_Box", registeryID = 14296, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TerrinePreparation", registeryID = 14297, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MincedGarlicMash", registeryID = 14298, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_ThoroughbredBay", registeryID = 14299, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedLambLeg_Box", registeryID = 14300, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPorkRibs_Open", registeryID = 14301, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Horse_Loin", registeryID = 14302, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPork_Open", registeryID = 14303, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedLemon", registeryID = 14304, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBird_Box", registeryID = 14305, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedBerry", registeryID = 14306, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PorkChop_Salted", registeryID = 14307, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterBlueRoan_Full", registeryID = 14308, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedZucchiniJar_Open", registeryID = 14309, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintOvero_Fur_Tan_Wet", registeryID = 14310, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RawAnimalFat", registeryID = 14311, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseManeMid", registeryID = 14312, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PemmicanBarMix", registeryID = 14313, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFrog_Box", registeryID = 14314, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredReverseBrindle_Fur_Tan_Wet", registeryID = 14315, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LiquidSugarPotForged", registeryID = 14316, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.PotHorseGlue", registeryID = 14317, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedPear", registeryID = 14318, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasEmptySnackBag", registeryID = 14319, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AmericanPaintTobiano", registeryID = 14320, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.BakedSpinach", registeryID = 14321, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaLeopard_Fur_Tan_Wet", registeryID = 14322, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterBlueRoan_Fur_Tan_Small", registeryID = 14323, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedLambLeg_Box", registeryID = 14324, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTaintedMeat_Box", registeryID = 14325, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedLemonGrass", registeryID = 14326, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RawTallow", registeryID = 14327, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_CamarilloWhite_Full", registeryID = 14328, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.BoxOfLabeledJars", registeryID = 14329, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedGrapes", registeryID = 14330, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagThistle_Box", registeryID = 14331, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.AnimalFatSaucepan", registeryID = 14332, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedWatermelonSliced", registeryID = 14333, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredFleaBittenGrey_Fur_Tan_Small", registeryID = 14334, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintTobiano_Fur_Tan", registeryID = 14335, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedWatermelonSmashed", registeryID = 14336, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHumanTendons_Box", registeryID = 14337, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagGreen", registeryID = 14338, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasMushroomSnackBag", registeryID = 14339, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_RockyMountainLiverChestnut_Fur_Tan_Medium", registeryID = 14340, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredPeach_Open", registeryID = 14341, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefBrisket_Box", registeryID = 14342, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledWatermelon", registeryID = 14343, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.WheatBagSeed_Empty", registeryID = 6498, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.BakedBrusselSprouts", registeryID = 14344, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanMeat_Box", registeryID = 14345, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasCauliflowerSnackBag", registeryID = 14346, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangGrullaDun_Fur", registeryID = 14347, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.PumpkinBagSeed_Empty", registeryID = 6542, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedOrangeBottle", registeryID = 14348, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredWatermelon_Open", registeryID = 14349, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanPotato", registeryID = 14350, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintTobiano_Full", registeryID = 14351, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.SaltRockSackXL_Open", registeryID = 14352, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.UnCookedBaconChips", registeryID = 14353, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaGrullaBlanket_Fur_Tan_Wet", registeryID = 14354, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_ThoroughbredFleaBittenGrey", registeryID = 14355, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasLeekSnackBag", registeryID = 14356, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredBay_Fur_Tan", registeryID = 14357, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterSealBay_Fur_Tan_Wet", registeryID = 14358, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangBuckskinDun_Fur_Tan_Wet", registeryID = 14359, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedMutton_Box", registeryID = 14360, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagMarigold_Box", registeryID = 14361, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedJalapeno", registeryID = 14362, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLemonGrass_OpenBox", registeryID = 14363, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasWatermelonSlicedSnackBag", registeryID = 14364, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TallowSaucepan", registeryID = 14365, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TurkeyFillet_Salted", registeryID = 14366, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredHumanBrain", registeryID = 14367, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishFatPanForged", registeryID = 14368, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedDandelionJar_Open", registeryID = 14369, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_RockyMountainLiverChestnut", registeryID = 14370, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPumpkinBottle", registeryID = 14371, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlackSage", registeryID = 14372, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanEdamame", registeryID = 14373, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.OatSeed", registeryID = 14374, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBlueBerryJar", registeryID = 14375, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.GarlicBagSeed_Empty", registeryID = 6928, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanTomato", registeryID = 14376, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaGrullaBlanket_Full", registeryID = 14377, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasRosehipSnackBag", registeryID = 14378, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLemonBottle", registeryID = 14379, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CrushedSaltSackXL", registeryID = 14380, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaLeaves", registeryID = 14381, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlack_Box", registeryID = 14382, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.JamSpread", registeryID = 14383, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Schmaltz", registeryID = 14384, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedMutton_Open", registeryID = 14385, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HayBale", registeryID = 14386, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishScraps", registeryID = 14387, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishFatSaucepan", registeryID = 14388, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasCherrySnackBag", registeryID = 14389, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredOrange", registeryID = 14390, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledMango", registeryID = 14391, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.OatBarMix", registeryID = 14392, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagPoppyPods_Box", registeryID = 14393, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRabbit_Open", registeryID = 14394, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedZombieBrain_Open", registeryID = 14395, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_MustangBuckskinDun", registeryID = 14396, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.LeekBagSeed_Empty", registeryID = 7151, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedHorse_Open", registeryID = 14397, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedVealCutlet_Box", registeryID = 14398, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredPorkBelly", registeryID = 14399, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintTobiano_Fur", registeryID = 14400, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedRodent_Open", registeryID = 14401, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledGrapes", registeryID = 14402, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedSoybeans", registeryID = 14403, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefBrisket_Box", registeryID = 14404, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedPineapple", registeryID = 14405, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.RosemaryBagSeed_Empty", registeryID = 7355, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JarredPeach", registeryID = 14406, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangGrullaDun_Fur_Tan", registeryID = 14407, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AmericanQuarterStrawberryRoan", registeryID = 14408, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AmericanQuarterSealBay", registeryID = 14409, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CommonMallowBagSeed_Empty", registeryID = 7369, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagAcorn", registeryID = 14410, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedDaikon", registeryID = 14411, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedPumpkin", registeryID = 14412, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_CamarilloWhite_Fur_Tan", registeryID = 14413, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_ThoroughbredFleaBittenGrey", registeryID = 14414, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedSchmaltz", registeryID = 14415, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedInfectedTendons_Box", registeryID = 14416, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSquashJar_Open", registeryID = 14417, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredBay_Fur", registeryID = 14418, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_Black", registeryID = 14419, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangBuckskinDun_Fur", registeryID = 14420, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedEggplant_Box", registeryID = 14421, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTaintedMeat", registeryID = 14422, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintTobiano_Fur_Tan_Small", registeryID = 14423, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MashedBerries", registeryID = 14424, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledDaikon", registeryID = 14425, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedOnionJar_Open", registeryID = 14426, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_MustangBuckskinDun", registeryID = 14427, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.NutSpread", registeryID = 14428, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasSpinachSnackBag", registeryID = 14429, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlackBerry_Box", registeryID = 14430, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedFish", registeryID = 14431, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.UnCookedBaconStrips", registeryID = 14432, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredFleaBittenGrey_Fur_Tan_Wet", registeryID = 14433, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanCabbage", registeryID = 14434, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MashedVeggies", registeryID = 14435, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLemonGrass", registeryID = 14436, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagMint", registeryID = 14437, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Rabbitmeat_Salted", registeryID = 14438, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredEggWaterPotForged", registeryID = 14439, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterSealBay_Full", registeryID = 14440, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TerrineSlice", registeryID = 14441, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Zombie", registeryID = 14442, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangGrullaDun_Fur_Tan", registeryID = 14443, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredReverseBrindle_Fur_Tan", registeryID = 14444, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Horse_Steak", registeryID = 14445, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagNettles_OpenBox", registeryID = 14446, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedZucchiniJar", registeryID = 14447, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCherryJar", registeryID = 14448, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPumpkinJar_Open", registeryID = 14449, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.JamSpread_Box", registeryID = 14450, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasAvocadoSnackBag", registeryID = 14451, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.KentuckyFriedRabbit", registeryID = 14452, existsVanilla = false, isModded = true, modID = "Bunnies", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHorse_Open", registeryID = 14453, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanOlive", registeryID = 14454, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRabbit_Box", registeryID = 14455, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedZombieBrain_Open", registeryID = 14456, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintTobiano_Fur", registeryID = 14457, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedWatermelonJar", registeryID = 14458, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedChicken_Open", registeryID = 14459, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Horse_Hoof", registeryID = 14460, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedRadishJar_Open", registeryID = 14461, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.AnimalFatPot", registeryID = 14462, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRodent_Open", registeryID = 14463, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangBuckskinDun_Fur_Tan", registeryID = 14464, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredOrange_Open", registeryID = 14465, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredCricket_Fur_Tan_Small", registeryID = 14466, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PemmicanBar", registeryID = 14467, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangBuckskinDun_Full", registeryID = 14468, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeef_Box", registeryID = 14469, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagChamomile", registeryID = 14470, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseReins_Brown", registeryID = 14471, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedPeanuts", registeryID = 14472, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanMeat_Open", registeryID = 14473, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredBay_Fur_Tan_Wet", registeryID = 14474, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Chicken_Salted", registeryID = 14475, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanSquash", registeryID = 14476, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.GrassBale", registeryID = 14477, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedVenison_Open", registeryID = 14478, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasSweetPotatoSnackBag", registeryID = 14479, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SugarBeetWaterPot", registeryID = 14480, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterSealBay_Fur_Tan_Medium", registeryID = 14481, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.AnimalFatPan", registeryID = 14482, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedTurnipJar", registeryID = 14483, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanBellPepper", registeryID = 14484, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBerryJar", registeryID = 14485, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.VeggieBarMix", registeryID = 14486, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasBananaSnackBag", registeryID = 14487, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CrushedSalt", registeryID = 14488, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterStrawberryRoan_Fur", registeryID = 14489, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AmericanQuarterPalomino", registeryID = 14490, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedSchmaltz_Open", registeryID = 14491, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMeat_Open", registeryID = 14492, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanWatermelon", registeryID = 14493, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefShortRibs", registeryID = 14494, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AppaloosaGrullaBlanket", registeryID = 14495, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasBaconStripsSnack", registeryID = 14496, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedGreenpeas", registeryID = 14497, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasMangoSnackBag", registeryID = 14498, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlackSage_Box", registeryID = 14499, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaGrullaBlanket_Fur_Tan_Small", registeryID = 14500, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTallow", registeryID = 14501, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasGreenpeaSnackBag", registeryID = 14502, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMeat", registeryID = 14503, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.KFRRecipeMagazine", registeryID = 14504, existsVanilla = false, isModded = true, modID = "Bunnies", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedRabbit_Box", registeryID = 14505, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AmericanQuarterBlueRoan", registeryID = 14506, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagGreen_Box", registeryID = 14507, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefShank_Box", registeryID = 14508, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedPorkRibs_Box", registeryID = 14509, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MincedGarlic", registeryID = 14510, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredCricket_Fur", registeryID = 14511, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.SaltShaker_Box", registeryID = 14512, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.KaleBagSeed_Empty", registeryID = 8463, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterStrawberryRoan_Fur_Tan_Small", registeryID = 14513, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlackBerry", registeryID = 14514, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagEmpty_OpenBox", registeryID = 14515, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AmericanQuarterStrawberryRoan", registeryID = 14516, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPorkBelly", registeryID = 14517, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangGrullaDun_Fur_Tan_Small", registeryID = 14518, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasTurnipSnackBag", registeryID = 14519, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.OnionBagSeed_Empty", registeryID = 8567, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterBlueRoan_Fur_Tan_Medium", registeryID = 14520, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.VeggieQuicheSlice", registeryID = 14521, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_ThoroughbredReverseBrindle", registeryID = 14522, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedBellPepper", registeryID = 14523, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AmericanQuarterBlueRoan", registeryID = 14524, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AmericanQuarterPalomino", registeryID = 14525, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SchmaltzSaucepanCopper", registeryID = 14526, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCauliflowerBottle", registeryID = 14527, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.TurnipBagSeed_Empty", registeryID = 8658, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.BakedBerry", registeryID = 14528, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedMutton_Open", registeryID = 14529, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterStrawberryRoan_Full", registeryID = 14530, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFish", registeryID = 14531, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishFatPot", registeryID = 14532, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedEggplantJar", registeryID = 14533, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredEgg2_Open", registeryID = 14534, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TurkeyWings_Salted", registeryID = 14535, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AppaloosaLeopard", registeryID = 14536, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedTurkey", registeryID = 14537, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_RockyMountainLiverChestnut_Fur", registeryID = 14538, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBlueBerryBottle", registeryID = 14539, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRabbit", registeryID = 14540, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaLeopard_Fur_Tan", registeryID = 14541, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedMushrooms", registeryID = 14542, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPotatoBottle", registeryID = 14543, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_Black", registeryID = 14544, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPearJar_Open", registeryID = 14545, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaLeopard_Full", registeryID = 14546, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_Sprinkler", registeryID = 14547, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFrog_Open", registeryID = 14548, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedCarrots", registeryID = 14549, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagWildGarlic_OpenBox", registeryID = 14550, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanCucumber", registeryID = 14551, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_RockyMountainLiverChestnut_Fur_Tan", registeryID = 14552, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BloodTerrineSlice", registeryID = 14553, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagWildGarlic", registeryID = 14554, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.CerealBarMix", registeryID = 14555, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredTurkey", registeryID = 14556, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishFatPan", registeryID = 14557, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.WoodenSaltLickMold", registeryID = 14558, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_Valve", registeryID = 14559, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredPineapple_Open", registeryID = 14560, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangBuckskinDun_Fur_Tan", registeryID = 14561, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanSugarBeet", registeryID = 14562, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedInfectedTendons_Open", registeryID = 14563, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedHabanero", registeryID = 14564, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredPineapple", registeryID = 14565, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.OatBagSeed", registeryID = 14566, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledCauliflower", registeryID = 14567, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredCricket_Fur_Tan", registeryID = 14568, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedJerky_Game", registeryID = 14569, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterPalomino_Fur_Tan_Small", registeryID = 14570, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeef_Open", registeryID = 14571, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedZucchini", registeryID = 14572, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasKaleSnackBag", registeryID = 14573, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedStrewberrie", registeryID = 14574, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.LavenderBagSeed_Empty", registeryID = 9102, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredCricket_Fur_Tan", registeryID = 14575, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedDandelionJar", registeryID = 14576, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_ThoroughbredBay", registeryID = 14577, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedMangoJar", registeryID = 14578, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedVealCutlet_Box", registeryID = 14579, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPorkBelly_Box", registeryID = 14580, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSquashJar", registeryID = 14581, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPotatoJar_Open", registeryID = 14582, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanBrusselSprouts", registeryID = 14583, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBroccoli_Box", registeryID = 14584, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSoybeansJar", registeryID = 14585, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedZombieBrain_Box", registeryID = 14586, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedFrog_Box", registeryID = 14587, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPepper_Box", registeryID = 14588, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterPalomino_Fur_Tan", registeryID = 14589, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangGrullaDun_Full", registeryID = 14590, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedApple", registeryID = 14591, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.EmptyJarLabeled", registeryID = 14592, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredZombieBrain", registeryID = 14593, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedMutton_Box", registeryID = 14594, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanJalapeno", registeryID = 14595, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AmericanQuarterBlueRoan", registeryID = 14596, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanWatermelonSmashed", registeryID = 14597, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLavenderPetals_OpenBox", registeryID = 14598, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedVealCutlet_Open", registeryID = 14599, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanCarrots", registeryID = 14600, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedBanana", registeryID = 14601, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedSugarBeet", registeryID = 14602, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefShank", registeryID = 14603, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledPeach", registeryID = 14604, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefShortRibs_Open", registeryID = 14605, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterStrawberryRoan_Fur_Tan_Wet", registeryID = 14606, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredCricket_Fur_Tan_Medium", registeryID = 14607, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_RockyMountainLiverChestnut_Full", registeryID = 14608, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedRadish", registeryID = 14609, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_MustangBuckskinDun_Fur_Tan_Small", registeryID = 14610, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasDaikonSnackBag", registeryID = 14611, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_RockyMountainLiverChestnut", registeryID = 14612, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledAvocado", registeryID = 14613, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LiveWater.WaterFilter", registeryID = 14614, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredWatermelon", registeryID = 14615, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AppaloosaLeopard", registeryID = 14616, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedLettuce", registeryID = 14617, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCauliflowerJar_Open", registeryID = 14618, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagRosehips_Box", registeryID = 14619, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlackSage_OpenBox", registeryID = 14620, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.SoybeansBagSeed_Empty", registeryID = 9584, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanPear", registeryID = 14621, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLemon_OpenBox", registeryID = 14622, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredMeatScraps", registeryID = 14623, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBellPepper_Box", registeryID = 14624, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedDuckBreast_Open", registeryID = 14625, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.QuichePreparation", registeryID = 14626, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSugarBeetJar_Open", registeryID = 14627, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTurkey", registeryID = 14628, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_CamarilloWhite_Full", registeryID = 14629, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AmericanPaintTobiano", registeryID = 14630, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedBroccoli", registeryID = 14631, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredFleaBittenGrey_Fur_Tan_Medium", registeryID = 14632, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Dung_Horse", registeryID = 14633, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaGrullaBlanket_Fur_Tan_Small", registeryID = 14634, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredReverseBrindle_Fur", registeryID = 14635, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanStrewberrie", registeryID = 14636, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.OreganoBagSeed_Empty", registeryID = 9840, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.BakedBellPepper", registeryID = 14637, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_Pipe", registeryID = 14638, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLeekJar_Open", registeryID = 14639, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterPalomino_Fur_Tan", registeryID = 14640, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanDaikon", registeryID = 14641, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedDuckBreast", registeryID = 14642, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintOvero_Fur_Tan", registeryID = 14643, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_RockyMountainLiverChestnut", registeryID = 14644, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledBanana", registeryID = 14645, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedFrog_Open", registeryID = 14646, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanZucchini", registeryID = 14647, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMango", registeryID = 14648, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGrapefruitJar_Open", registeryID = 14649, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.BunkerAccessCard", registeryID = 14650, existsVanilla = false, isModded = true, modID = "BunkerGate", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedEdamameBottle", registeryID = 14651, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedLeek_Box", registeryID = 14652, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintOvero_Full", registeryID = 14653, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.PepperShaker_Box", registeryID = 14654, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_RockyMountainLiverChestnut_Fur_Tan_Small", registeryID = 14655, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TallowSaucepanCopper", registeryID = 14656, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredBay_Fur_Tan_Medium", registeryID = 14657, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_ThoroughbredReverseBrindle", registeryID = 14658, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagPoppyPods_OpenBox", registeryID = 14659, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBananaJar", registeryID = 14660, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredCricket_Fur", registeryID = 14661, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedGrapefruit", registeryID = 14662, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedHumanMeat_Open", registeryID = 14663, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedEdamameJar_Open", registeryID = 14664, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.LemonGrassBagSeed_Empty", registeryID = 10151, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.JuicedAppleBottle", registeryID = 14665, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSugarBeetJar", registeryID = 14666, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MashedVeggieOil", registeryID = 14667, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SchmaltzPanForged", registeryID = 14668, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedCauliflower", registeryID = 14669, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredTurkeyWing", registeryID = 14670, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGreenPeasBottle", registeryID = 14671, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBerryJar_Open", registeryID = 14672, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedKale", registeryID = 14673, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredApple_Open", registeryID = 14674, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPineappleJar_Open", registeryID = 14675, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedLambLeg_Open", registeryID = 14676, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.AnimalFatSaucepanCopper", registeryID = 14677, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledSweetPotato", registeryID = 14678, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasSugarBeetSnackBag", registeryID = 14679, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_RockyMountainLiverChestnut", registeryID = 14680, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedFish_Open", registeryID = 14681, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLemon", registeryID = 14682, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.BoxOfEmptyLabeledJars", registeryID = 14683, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedVenison_Box", registeryID = 14684, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBird", registeryID = 14685, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Horse_Skull", registeryID = 14686, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledSpinach", registeryID = 14687, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefBrisket_Open", registeryID = 14688, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPemmican_Open", registeryID = 14689, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_MustangGrullaDun", registeryID = 14690, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSpinachJar_Open", registeryID = 14691, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedLemon", registeryID = 14692, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedRedRadish_Box", registeryID = 14693, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredPear", registeryID = 14694, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaLeopard_Fur_Tan_Wet", registeryID = 14695, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedLeek", registeryID = 14696, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeefShortRibs_Box", registeryID = 14697, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.OatSheaf", registeryID = 14698, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedPeachJar_Open", registeryID = 14699, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Smallbirdmeat_Salted", registeryID = 14700, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangGrullaDun_Fur_Tan_Medium", registeryID = 14701, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTallow_Open", registeryID = 14702, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledSugarBeet", registeryID = 14703, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefShortRibs_Box", registeryID = 14704, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedOrangeJar", registeryID = 14705, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPork", registeryID = 14706, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintOvero_Fur_Tan_Wet", registeryID = 14707, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasCarrotSnackBag", registeryID = 14708, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasZucchiniSnackBag", registeryID = 14709, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMushroomGeneric_Open", registeryID = 14710, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedRodent", registeryID = 14711, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedHumanTendons", registeryID = 14712, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_Landrace", registeryID = 14713, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterSealBay_Fur_Tan_Wet", registeryID = 14714, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedTurnipJar_Open", registeryID = 14715, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedKale", registeryID = 14716, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaGrullaBlanket_Full", registeryID = 14717, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_ThoroughbredFleaBittenGrey", registeryID = 14718, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_MustangGrullaDun", registeryID = 14719, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedDuckBreast_Box", registeryID = 14720, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasGrapesSnackBag", registeryID = 14721, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_MustangBuckskinDun", registeryID = 14722, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AmericanQuarterPalomino", registeryID = 14723, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedDaikonJar_Open", registeryID = 14724, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseReins_Crude", registeryID = 14725, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaLeopard_Fur", registeryID = 14726, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHorse", registeryID = 14727, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_Crude", registeryID = 14728, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AmericanQuarterStrawberryRoan", registeryID = 14729, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterBlueRoan_Fur_Tan_Small", registeryID = 14730, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredPear_Open", registeryID = 14731, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedEdamame", registeryID = 14732, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedFrog", registeryID = 14733, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredFleaBittenGrey_Fur_Tan", registeryID = 14734, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedFish_Box", registeryID = 14735, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.MarigoldBagSeed_Empty", registeryID = 11005, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.TallowPotForged", registeryID = 14736, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedTomato", registeryID = 14737, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_CamarilloWhite_Fur_Tan_Wet", registeryID = 14738, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedPeach", registeryID = 14739, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Skull", registeryID = 14740, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBird", registeryID = 14741, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagBlueBerry_Box", registeryID = 14742, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBag_OpenBox", registeryID = 14743, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedRadish", registeryID = 14744, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedZombieBrain", registeryID = 14745, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangGrullaDun_Full", registeryID = 14746, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedStrawberrieJar_Open", registeryID = 14747, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.PoppyBagSeed_Empty", registeryID = 11130, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CuredRabbit", registeryID = 14748, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSweetPotatoBottle", registeryID = 14749, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSoybeansJar_Open", registeryID = 14750, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "pz-vanilla", fulltype = "Base.Rope", registeryID = 11177, existsVanilla = true, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLime_Box", registeryID = 14751, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedAvocadoJar_Open", registeryID = 14752, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_ThoroughbredCricket", registeryID = 14753, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredReverseBrindle_Fur_Tan_Medium", registeryID = 14754, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredBeefShank", registeryID = 14755, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.LettuceBagSeed_Empty", registeryID = 11216, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.BakedWatermelonSmashed", registeryID = 14756, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.AnimalFatPotForged", registeryID = 14757, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanApple", registeryID = 14758, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.MincedMeat_Salted", registeryID = 14759, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredReverseBrindle_Fur_Tan_Small", registeryID = 14760, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPorkRibs", registeryID = 14761, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedCucumber", registeryID = 14762, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.AnimalFeedBag", registeryID = 11346, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.ShakerEmpty_Box", registeryID = 14763, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredHorse_Steak", registeryID = 14764, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedHM", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredEgg2", registeryID = 14765, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterBlueRoan_Fur_Tan", registeryID = 14766, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagEmpty", registeryID = 14767, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedEdamameJar", registeryID = 14768, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedLeek", registeryID = 14769, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.JamSpread_Open", registeryID = 14770, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedSoybeans", registeryID = 14771, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanLeek", registeryID = 14772, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanSweetPotato", registeryID = 14773, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredSausage", registeryID = 14774, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedVenison_Box", registeryID = 14775, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_AmericanPaintOvero", registeryID = 14776, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangBuckskinDun_Fur_Tan_Wet", registeryID = 14777, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanRosehip", registeryID = 14778, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_AppaloosaLeopard", registeryID = 14779, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.HopsBagSeed_Empty", registeryID = 11542, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.PeeledPineapple", registeryID = 14780, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFishFat", registeryID = 14781, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagWildGarlic_Box", registeryID = 14782, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedAvocadoJar", registeryID = 14783, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedAvocado", registeryID = 14784, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredReverseBrindle_Fur_Tan_Small", registeryID = 14785, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBlackBerryBottle", registeryID = 14786, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_AppaloosaLeopard", registeryID = 14787, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedTurnip", registeryID = 14788, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanKale", registeryID = 14789, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedLambLeg", registeryID = 14790, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Stallion_Head_MustangBuckskinDun", registeryID = 14791, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.HomasPineappleSnackBag", registeryID = 14792, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasPeanutsSnackBag", registeryID = 14793, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagGinseng", registeryID = 14794, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AmericanQuarterBlueRoan", registeryID = 14795, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagLime_OpenBox", registeryID = 14796, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterPalomino_Fur_Tan_Wet", registeryID = 14797, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredBanana_Open", registeryID = 14798, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.Marinade", registeryID = 14799, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedSweetPotatoJar_Open", registeryID = 14800, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasOrangeSnackBag", registeryID = 14801, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedHumanBrain", registeryID = 14802, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedInfectedTendons_Open", registeryID = 14803, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanGrapes", registeryID = 14804, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagMarigold_OpenBox", registeryID = 14805, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedAppleJar", registeryID = 14806, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagNettles_Box", registeryID = 14807, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaLeopard_Full", registeryID = 14808, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedTaintedMeat", registeryID = 14809, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_MustangGrullaDun", registeryID = 14810, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_CamarilloWhite_Fur_Tan", registeryID = 14811, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_ThoroughbredCricket", registeryID = 14812, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Pemmican", registeryID = 14813, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintTobiano_Fur_Tan_Medium", registeryID = 14814, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredReverseBrindle_Fur_Tan_Wet", registeryID = 14815, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishFillet_Salted", registeryID = 14816, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_HouseInlet", registeryID = 14817, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPorkBelly", registeryID = 14818, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CuredVealCutlet", registeryID = 14819, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanRadish", registeryID = 14820, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagThistle", registeryID = 14821, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebags_AppaloosaGrullaBlanket", registeryID = 14822, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.WatermelonBagSeed_Empty", registeryID = 11981, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LiveWater.WaterFilterSpent", registeryID = 14823, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagGreen_OpenBox", registeryID = 14824, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BowlSugarBeet", registeryID = 14825, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CannedTomato_Box", registeryID = 12020, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.StrewberrieBagSeed2_Empty", registeryID = 12023, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CornedDuckBreast", registeryID = 14826, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredFleaBittenGrey_Fur", registeryID = 14827, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasBrusselSproutSnackBag", registeryID = 14828, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredPorkChop", registeryID = 14829, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterBlueRoan_Fur", registeryID = 14830, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.ShipsBisketDough", registeryID = 14831, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedSquash", registeryID = 14832, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedMango", registeryID = 14833, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagThistle_OpenBox", registeryID = 14834, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedCarrotJar_Open", registeryID = 14835, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_ThoroughbredReverseBrindle", registeryID = 14836, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaGrullaBlanket_Fur_Tan", registeryID = 14837, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.DriedLime", registeryID = 14838, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.ShipsBisket", registeryID = 14839, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.PaperMold", registeryID = 14840, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TurkeyLegs_Salted", registeryID = 14841, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.RyeBagSeed_Empty", registeryID = 12195, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangGrullaDun_Fur", registeryID = 14842, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AppaloosaLeopard_Fur_Tan_Medium", registeryID = 14843, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedRodent_Box", registeryID = 14844, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.OatBagSeed_Empty", registeryID = 14845, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledPumpkin", registeryID = 14846, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeef", registeryID = 14847, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagAcorn_Box", registeryID = 14848, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanLemon", registeryID = 14849, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedStrawberrieBottle", registeryID = 14850, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.CilantroBagSeed_Empty", registeryID = 12287, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterBlueRoan_Fur", registeryID = 14851, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.BasilBagSeed_Empty", registeryID = 12301, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.HomasLimeSnackBag", registeryID = 14852, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedRabbit_Open", registeryID = 14853, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedWatermelonSliced", registeryID = 14854, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterStrawberryRoan_Fur_Tan", registeryID = 14855, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasPearSnackBag", registeryID = 14856, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AmericanQuarterStrawberryRoan", registeryID = 14857, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanCherry", registeryID = 14858, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledLime", registeryID = 14859, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_CamarilloWhite_Fur_Tan_Medium", registeryID = 14860, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredSteak", registeryID = 14861, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredHumanTendons", registeryID = 14862, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedCherry", registeryID = 14863, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddlebagsContainer", registeryID = 14864, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLettuceJar_Open", registeryID = 14865, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.AvocadoSpread_Open", registeryID = 14866, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterBlueRoan_Fur_Tan", registeryID = 14867, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredLime_Open", registeryID = 14868, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SchmaltzPan", registeryID = 14869, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.HomasBaconBitsSnack", registeryID = 14870, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedWatermelonBottle", registeryID = 14871, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SchmaltzSaucepan", registeryID = 14872, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedBeefShortRibs", registeryID = 14873, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedPork", registeryID = 14874, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedSweetPotato", registeryID = 14875, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedZombieBrain_Box", registeryID = 14876, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_RockyMountainLiverChestnut_Fur", registeryID = 14877, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseSaddle_CowHolstein", registeryID = 14878, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMushroomWaterPotForged", registeryID = 14879, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedRoseHipsJar", registeryID = 14880, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedFrog", registeryID = 14881, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagRosePetal", registeryID = 14882, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanPaintOvero_Fur_Tan_Medium", registeryID = 14883, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_DripLine", registeryID = 14884, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedKaleJar_Open", registeryID = 14885, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.ChickenFillet_Salted", registeryID = 14886, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedBroccoli", registeryID = 14887, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_AmericanQuarterStrawberryRoan_Fur_Tan_Medium", registeryID = 14888, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.AvocadoSpread_Box", registeryID = 14889, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedVealCutlet_Open", registeryID = 14890, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Mare_Head_AmericanPaintTobiano", registeryID = 14891, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.SugarCube", registeryID = 14892, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.OatSheafDried", registeryID = 14893, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledBroccoli", registeryID = 14894, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedBeef", registeryID = 14895, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.SpinachBagSeed_Empty", registeryID = 12793, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_RockyMountainLiverChestnut", registeryID = 14896, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGrapefruitBottle", registeryID = 14897, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredLemon_Open", registeryID = 14898, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedLettuceJar", registeryID = 14899, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.NutSpread_Box", registeryID = 14900, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.FishFatPotForged", registeryID = 14901, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMeatWaterPotForged", registeryID = 14902, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredBerry", registeryID = 14903, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_MustangBuckskinDun_Full", registeryID = 14904, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "VanillaFoodsExpanded", fulltype = "Base.Lard", registeryID = 12981, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "HorseMod.PotForgedHorseGlue", registeryID = 14905, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedSalt_Box", registeryID = 14906, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseReins_Black", registeryID = 14907, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.HabaneroBagSeed_Empty", registeryID = 13028, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.SaltRock", registeryID = 14908, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.TomatoBagSeed2_Empty", registeryID = 13032, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "LTPE.SchmaltzPot", registeryID = 14909, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedLime", registeryID = 14910, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AppaloosaGrullaBlanket_Fur_Tan_Wet", registeryID = 14911, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_ThoroughbredBay_Full", registeryID = 14912, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedCorn", registeryID = 14913, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagAcorn_OpenBox", registeryID = 14914, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanPaintTobiano_Fur_Tan_Wet", registeryID = 14915, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedBananaBottle", registeryID = 14916, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedSalt_Open", registeryID = 14917, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedTurkey_Box", registeryID = 14918, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedLard", registeryID = 14919, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagOrange_Box", registeryID = 14920, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagEmpty_Box", registeryID = 14921, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.MintBagSeed_Empty", registeryID = 13189, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedFishFat_Open", registeryID = 14922, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.Foal_Head_ThoroughbredCricket", registeryID = 14923, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.HorseLeather_ThoroughbredCricket_Full", registeryID = 14924, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedOlives", registeryID = 14925, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Mov_LiveWater_SprinklerAuto", registeryID = 14926, existsVanilla = false, isModded = true, modID = "batman_LiveWater", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_AmericanQuarterSealBay_Fur_Tan", registeryID = 14927, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "HorseMod.FoalLeather_RockyMountainLiverChestnut_Fur_Tan_Wet", registeryID = 14928, existsVanilla = false, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.PeeledRedRadish", registeryID = 14929, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedMangoBottle", registeryID = 14930, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "CVI", fulltype = "Base.ChivesBagSeed_Empty", registeryID = 13250, existsVanilla = true, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Base.CannedHumanMeat", registeryID = 14931, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LardSaucepanCopper", registeryID = 14932, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CuredBird", registeryID = 14933, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.RoastingPanTurnip", registeryID = 14934, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagCommonMallow", registeryID = 14935, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.Tallow", registeryID = 14936, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JarredMushroomWaterPot", registeryID = 14937, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.MincedGarlic_Box", registeryID = 14938, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagOrange_OpenBox", registeryID = 14939, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.JuicedGrapeJar", registeryID = 14940, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.BakedGrapes", registeryID = 14941, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.LardPanForged", registeryID = 14942, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtended", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CornedPorkBelly_Box", registeryID = 14943, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "LTPE.TeaBagRosePetal_OpenBox", registeryID = 14944, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedVFX", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Base.CannedInfectedTendons", registeryID = 14945, existsVanilla = false, isModded = true, modID = "LongTermPreservationExtendedTPT", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_entity", oldModID = "pz-vanilla", fulltype = "Base.DryingRackLarge", registeryID = 13491, existsVanilla = true, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_entity", fulltype = "Base.BunkerScene_towerst", registeryID = 14946, existsVanilla = false, isModded = true, modID = "BunkerGate", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_entity", oldModID = "pz-vanilla", fulltype = "Base.DryingRackMedium", registeryID = 13578, existsVanilla = true, isModded = true, modID = "Horse", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_entity", fulltype = "Base.BunkerScene_towerin", registeryID = 14947, existsVanilla = false, isModded = true, modID = "BunkerGate", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_entity", fulltype = "Base.BunkerScene_walllamp", registeryID = 14948, existsVanilla = false, isModded = true, modID = "BunkerGate", obsolete = false, removed = false, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "reg_script", name = "Base.BunkerScene_towerst", registeryID = 283, version = -5979780164693711464, isLoaded = true }
+	{ type = "reg_script", name = "Base.BunkerScene_towerin", registeryID = 284, version = -650616491186968501, isLoaded = true }
+	{ type = "reg_script", name = "Base.BunkerScene_walllamp", registeryID = 285, version = -3263288868393433785, isLoaded = true }
+	{ type = "script_version", old_version = -8850654873243108175,name = "Base.DryingRackMedium", registeryID = 0, version = 3011683370788865731, isLoaded = false }
+	{ type = "script_version", old_version = -136833388947840848,name = "Base.DryingRackLarge", registeryID = 0, version = 2938876484141841328, isLoaded = false }
+};
+log = log or {};
+table.insert(log, {
+	-- -------------------------------------------------------
+	-- Time: 2026/12/22 20:30:58
+	{
+		type = "info",
+		timeStamp = "2026/12/22 20:30:58",
+		saveWorld = "outlands-terra-ryuga",
+		worldVersion = 253,
+		hasErrored = false,
+		itemMods = {
+			"Authentic Z - Current",
+			"VanillaFoodsExpanded",
+			"pz-vanilla",
+			"UndeadSuvivor",
+			"Explosives",
+			"CVI",
+			"ComputerModkum",
+			"ImmersiveSnow",
+			"NM_HS90",
+			"damnlib",
+			"NewMusic",
+			"VanillaGearExpanded",
+			"83gmcGseriesVans",
+			"SpecialEmergencyVehicles",
+			"97bushmaster",
+			"TakeABathAndShowerNew",
+			"MoonshineMod",
+			"KI5trailers",
+			"92amgeneralM998",
+			"93mustangSSP",
+			"ammomaker",
+			"AARMY",
+			"MWPWeaponsB42",
+			"LifestyleHobbies",
+			"92vwGolfMk2",
+			"batman_MilitaryDrop",
+			"KnoxBuildworks",
+			"VehicleRepairOverhaul",
+			"ZVirusVaccine42BETA",
+			"VFExpansion1",
+			"OpenAllContainers",
+			"VFExpansion2",
+			"BicycleMod",
+			"alicesWeaponSling",
+			"tsarslib",
+			"ZuperCartsRebuilt",
+			"amclub",
+			"VFExpansion3",
+			"isoContainers",
+			"LongTermPreservationExtended",
+			"GydeTraitMags",
+			"PK42Psychopath",
+			"Tuna_EquipmentRacks",
+			"VisibleVehicleCouplingB42",
+			"Bunnies",
+			"BetterFlashlightsFixed",
+			"batman_SignalSmoke",
+			"ImprovisedSilencers",
+			"RepairableWindows",
+			"ResearchLabInternProfession",
+			"Navigator",
+			"Tuna_GunRacks",
+			"VanillaExpandedGasMasks",
+			"RechargeableBatteries",
+			"Tuna_BookCollector",
+			"SkillRecoveryJournal",
+			"Horse",
+			"LongTermPreservationExtendedTPT",
+			"LongTermPreservationExtendedVFX",
+			"LongTermPreservationExtendedHM",
+			"batman_LiveWater",
+			"BunkerGate",
+			"UsefulBarrels",
+		},
+	},
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+};
