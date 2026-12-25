@@ -16775,3 +16775,401 @@ table.insert(log, {
 	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
 	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
 };
+log = log or {};
+table.insert(log, {
+	-- -------------------------------------------------------
+	-- Time: 2026/12/23 19:49:22
+	{
+		type = "info",
+		timeStamp = "2026/12/23 19:49:22",
+		saveWorld = "outlands-terra-ryuga",
+		worldVersion = 253,
+		hasErrored = false,
+		itemMods = {
+			"Authentic Z - Current",
+			"VanillaFoodsExpanded",
+			"pz-vanilla",
+			"UndeadSuvivor",
+			"Explosives",
+			"CVI",
+			"ComputerModkum",
+			"ImmersiveSnow",
+			"NM_HS90",
+			"damnlib",
+			"NewMusic",
+			"VanillaGearExpanded",
+			"83gmcGseriesVans",
+			"SpecialEmergencyVehicles",
+			"97bushmaster",
+			"TakeABathAndShowerNew",
+			"MoonshineMod",
+			"KI5trailers",
+			"92amgeneralM998",
+			"93mustangSSP",
+			"ammomaker",
+			"AARMY",
+			"MWPWeaponsB42",
+			"LifestyleHobbies",
+			"92vwGolfMk2",
+			"batman_MilitaryDrop",
+			"KnoxBuildworks",
+			"VehicleRepairOverhaul",
+			"ZVirusVaccine42BETA",
+			"VFExpansion1",
+			"OpenAllContainers",
+			"VFExpansion2",
+			"BicycleMod",
+			"alicesWeaponSling",
+			"tsarslib",
+			"ZuperCartsRebuilt",
+			"amclub",
+			"VFExpansion3",
+			"isoContainers",
+			"LongTermPreservationExtended",
+			"GydeTraitMags",
+			"PK42Psychopath",
+			"Tuna_EquipmentRacks",
+			"VisibleVehicleCouplingB42",
+			"Bunnies",
+			"BetterFlashlightsFixed",
+			"batman_SignalSmoke",
+			"ImprovisedSilencers",
+			"RepairableWindows",
+			"ResearchLabInternProfession",
+			"Navigator",
+			"Tuna_GunRacks",
+			"VanillaExpandedGasMasks",
+			"RechargeableBatteries",
+			"Tuna_BookCollector",
+			"SkillRecoveryJournal",
+			"Horse",
+			"LongTermPreservationExtendedTPT",
+			"LongTermPreservationExtendedVFX",
+			"LongTermPreservationExtendedHM",
+			"batman_LiveWater",
+			"BunkerGate",
+			"UsefulBarrels",
+		},
+	},
+	{ type = "reg_item", fulltype = "Moonshine.MshYeastStarter", registeryID = 14949, existsVanilla = false, isModded = true, modID = "MoonshineMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Moonshine.MagazineBrew2", registeryID = 14950, existsVanilla = false, isModded = true, modID = "MoonshineMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Moonshine.MagazineBrew1", registeryID = 14951, existsVanilla = false, isModded = true, modID = "MoonshineMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+};
+log = log or {};
+table.insert(log, {
+	-- -------------------------------------------------------
+	-- Time: 2026/12/24 19:41:10
+	{
+		type = "info",
+		timeStamp = "2026/12/24 19:41:10",
+		saveWorld = "outlands-terra-ryuga",
+		worldVersion = 253,
+		hasErrored = false,
+		itemMods = {
+			"Authentic Z - Current",
+			"VanillaFoodsExpanded",
+			"pz-vanilla",
+			"UndeadSuvivor",
+			"Explosives",
+			"CVI",
+			"ComputerModkum",
+			"ImmersiveSnow",
+			"NM_HS90",
+			"damnlib",
+			"NewMusic",
+			"VanillaGearExpanded",
+			"83gmcGseriesVans",
+			"SpecialEmergencyVehicles",
+			"97bushmaster",
+			"TakeABathAndShowerNew",
+			"MoonshineMod",
+			"KI5trailers",
+			"92amgeneralM998",
+			"93mustangSSP",
+			"ammomaker",
+			"AARMY",
+			"MWPWeaponsB42",
+			"LifestyleHobbies",
+			"92vwGolfMk2",
+			"batman_MilitaryDrop",
+			"KnoxBuildworks",
+			"VehicleRepairOverhaul",
+			"ZVirusVaccine42BETA",
+			"VFExpansion1",
+			"OpenAllContainers",
+			"VFExpansion2",
+			"BicycleMod",
+			"alicesWeaponSling",
+			"tsarslib",
+			"ZuperCartsRebuilt",
+			"amclub",
+			"VFExpansion3",
+			"isoContainers",
+			"LongTermPreservationExtended",
+			"GydeTraitMags",
+			"PK42Psychopath",
+			"Tuna_EquipmentRacks",
+			"VisibleVehicleCouplingB42",
+			"Bunnies",
+			"BetterFlashlightsFixed",
+			"batman_SignalSmoke",
+			"ImprovisedSilencers",
+			"RepairableWindows",
+			"ResearchLabInternProfession",
+			"Navigator",
+			"Tuna_GunRacks",
+			"VanillaExpandedGasMasks",
+			"RechargeableBatteries",
+			"Tuna_BookCollector",
+			"SkillRecoveryJournal",
+			"Horse",
+			"LongTermPreservationExtendedTPT",
+			"LongTermPreservationExtendedVFX",
+			"LongTermPreservationExtendedHM",
+			"batman_LiveWater",
+			"BunkerGate",
+			"BuildableGarageDoors",
+			"UsefulBarrels",
+		},
+	},
+	{ type = "reg_item", fulltype = "NewMusic.WalkmanRazorZB", registeryID = 14952, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.EmptyCassetteCasePack", registeryID = 14953, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "NewMusic.AudioTomorrow1", registeryID = 14954, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "NewMusic.CDLootRepresentative", registeryID = 14955, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Bicycle.Bicycle_HubDynamo", registeryID = 14956, existsVanilla = false, isModded = true, modID = "BicycleMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.CassetteShell", registeryID = 14957, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.BlankCassette", registeryID = 14958, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.WritableCDCoverFull", registeryID = 14959, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.CassetteLootRepresentative", registeryID = 14960, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.RecordPlayerRosewood", registeryID = 14961, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "Bicycle.Bicycle_ChainCover", registeryID = 14962, existsVanilla = false, isModded = true, modID = "BicycleMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.RecordPlayerGold", registeryID = 14963, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "NewMusic.WritableCDCoverEmpty", registeryID = 14964, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "NewMusic.WritableCassetteCaseEmpty", registeryID = 14965, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.BlankCassetteStack", registeryID = 14966, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.Earbuds", registeryID = 14967, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Bicycle.Bicycle_Spiffo", registeryID = 14968, existsVanilla = false, isModded = true, modID = "BicycleMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.WritableCassetteCaseFull", registeryID = 14969, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "NewMusic.HeadphonesCatnipp", registeryID = 14970, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.PremiumStereo", registeryID = 14971, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.BlankCassetteCasePack", registeryID = 14972, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.VinylLootRepresentative", registeryID = 14973, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "NewMusic.RecordCrate", registeryID = 14974, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.RecordPlayerMetal", registeryID = 14975, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.Headphones", registeryID = 14976, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.EmptyJewelCasePack", registeryID = 14977, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.MagTape", registeryID = 14978, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Bicycle.Bicycle_Lilac", registeryID = 14979, existsVanilla = false, isModded = true, modID = "BicycleMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.BlankCDRSpindle", registeryID = 14980, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "modchange_item", oldModID = "NewMusic", fulltype = "Base.Headphones", registeryID = 11048, existsVanilla = true, isModded = false, modID = "pz-vanilla", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "Bicycle.Bicycle_RustyGreen", registeryID = 14981, existsVanilla = false, isModded = true, modID = "BicycleMod", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reg_item", fulltype = "NewMusic.BlankCDRCasePack", registeryID = 14982, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.WritableCD", registeryID = 14983, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.RecordPlayerEbony", registeryID = 14984, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.RecordPlayerOak", registeryID = 14985, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_item", fulltype = "NewMusic.CDDrive", registeryID = 14986, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_entity", fulltype = "Base.Walls_GarageDoor_Fancy", registeryID = 14987, existsVanilla = false, isModded = true, modID = "BuildableGarageDoors", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_entity", fulltype = "Base.Walls_GarageDoor_Warehouse", registeryID = 14988, existsVanilla = false, isModded = true, modID = "BuildableGarageDoors", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_entity", fulltype = "Base.Walls_GarageDoor_Basic", registeryID = 14989, existsVanilla = false, isModded = true, modID = "BuildableGarageDoors", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_entity", fulltype = "Base.Walls_GarageDoor_Bunker2", registeryID = 14990, existsVanilla = false, isModded = true, modID = "BuildableGarageDoors", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_entity", fulltype = "Base.Walls_GarageDoor_Bunker1", registeryID = 14991, existsVanilla = false, isModded = true, modID = "BuildableGarageDoors", obsolete = false, removed = false, isLoaded = true }
+	{ type = "reg_entity", fulltype = "Base.Walls_GarageDoor_FireDepartment", registeryID = 14992, existsVanilla = false, isModded = true, modID = "BuildableGarageDoors", obsolete = false, removed = false, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaDiscStoreTopUp", registeryID = 1250, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceWalkman", registeryID = 1947, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceWalkmanStoreTopUp", registeryID = 2084, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaWax", registeryID = 2198, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerOak", registeryID = 2524, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaTapeStoreTopUp", registeryID = 6410, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaDisc", registeryID = 6529, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaTape", registeryID = 7298, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceCDPlayer", registeryID = 7585, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaWaxStoreTopUp", registeryID = 8134, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerEbony", registeryID = 8363, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceBoombox", registeryID = 9287, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerRosewood", registeryID = 10108, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerMetal", registeryID = 10521, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceCDPlayerStoreTopUp", registeryID = 11698, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceBoomboxStoreTopUp", registeryID = 11825, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceRecordPlayer", registeryID = 11883, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceRecordPlayerStoreTopUp", registeryID = 12727, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "reg_script", name = "Base.Walls_GarageDoor_Fancy", registeryID = 286, version = -8440959314381562945, isLoaded = true }
+	{ type = "reg_script", name = "Base.Walls_GarageDoor_Warehouse", registeryID = 287, version = 6794673867308430574, isLoaded = true }
+	{ type = "reg_script", name = "Base.Walls_GarageDoor_Basic", registeryID = 288, version = 8323307661915611631, isLoaded = true }
+	{ type = "reg_script", name = "Base.Walls_GarageDoor_Bunker2", registeryID = 289, version = 3793744055020533420, isLoaded = true }
+	{ type = "reg_script", name = "Base.Walls_GarageDoor_Bunker1", registeryID = 290, version = -1905929145471339035, isLoaded = true }
+	{ type = "reg_script", name = "Base.Walls_GarageDoor_FireDepartment", registeryID = 291, version = -3428871976094822089, isLoaded = true }
+};
+log = log or {};
+table.insert(log, {
+	-- -------------------------------------------------------
+	-- Time: 2026/12/24 20:23:21
+	{
+		type = "info",
+		timeStamp = "2026/12/24 20:23:21",
+		saveWorld = "outlands-terra-ryuga",
+		worldVersion = 253,
+		hasErrored = false,
+		itemMods = {
+			"Authentic Z - Current",
+			"VanillaFoodsExpanded",
+			"pz-vanilla",
+			"UndeadSuvivor",
+			"Explosives",
+			"CVI",
+			"ComputerModkum",
+			"ImmersiveSnow",
+			"NM_HS90",
+			"damnlib",
+			"NewMusic",
+			"VanillaGearExpanded",
+			"83gmcGseriesVans",
+			"SpecialEmergencyVehicles",
+			"97bushmaster",
+			"TakeABathAndShowerNew",
+			"MoonshineMod",
+			"KI5trailers",
+			"92amgeneralM998",
+			"93mustangSSP",
+			"ammomaker",
+			"AARMY",
+			"MWPWeaponsB42",
+			"LifestyleHobbies",
+			"92vwGolfMk2",
+			"batman_MilitaryDrop",
+			"KnoxBuildworks",
+			"VehicleRepairOverhaul",
+			"ZVirusVaccine42BETA",
+			"VFExpansion1",
+			"OpenAllContainers",
+			"VFExpansion2",
+			"BicycleMod",
+			"alicesWeaponSling",
+			"tsarslib",
+			"ZuperCartsRebuilt",
+			"amclub",
+			"VFExpansion3",
+			"isoContainers",
+			"LongTermPreservationExtended",
+			"GydeTraitMags",
+			"PK42Psychopath",
+			"Tuna_EquipmentRacks",
+			"VisibleVehicleCouplingB42",
+			"Bunnies",
+			"BetterFlashlightsFixed",
+			"batman_SignalSmoke",
+			"ImprovisedSilencers",
+			"RepairableWindows",
+			"ResearchLabInternProfession",
+			"Navigator",
+			"Tuna_GunRacks",
+			"VanillaExpandedGasMasks",
+			"RechargeableBatteries",
+			"Tuna_BookCollector",
+			"SkillRecoveryJournal",
+			"Horse",
+			"LongTermPreservationExtendedTPT",
+			"LongTermPreservationExtendedVFX",
+			"LongTermPreservationExtendedHM",
+			"batman_LiveWater",
+			"BunkerGate",
+			"BuildableGarageDoors",
+			"UsefulBarrels",
+		},
+	},
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "reinstate_item", fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = false, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Hat_DeathMask", registeryID = 849, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaDiscStoreTopUp", registeryID = 1250, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyePurple", registeryID = 1944, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceWalkman", registeryID = 1947, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceWalkmanStoreTopUp", registeryID = 2084, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaWax", registeryID = 2198, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerOak", registeryID = 2524, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Fat03_Coveralls", registeryID = 3662, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Bag_PAWSBackpackAZ", registeryID = 3929, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.MediumMetalSpike", registeryID = 4112, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.SpikePick", registeryID = 5034, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.Authentic_WalkieTalkie", registeryID = 6267, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaTapeStoreTopUp", registeryID = 6410, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaDisc", registeryID = 6529, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkBrown", registeryID = 6611, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpear", registeryID = 6759, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaTape", registeryID = 7298, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceCDPlayer", registeryID = 7585, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepMediaWaxStoreTopUp", registeryID = 8134, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerEbony", registeryID = 8363, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.ShortMetalSpike", registeryID = 8411, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceBoombox", registeryID = 9287, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerRosewood", registeryID = 10108, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.VinylplayerMetal", registeryID = 10521, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.HairDyeDarkerBrown", registeryID = 10638, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceCDPlayerStoreTopUp", registeryID = 11698, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.RemoteControl_Box", registeryID = 11705, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceBoomboxStoreTopUp", registeryID = 11825, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceRecordPlayer", registeryID = 11883, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+	{ type = "removed_item", scriptMissing = true, fulltype = "AuthenticZClothing.KnifeEnd", registeryID = 11927, existsVanilla = false, isModded = true, modID = "Authentic Z - Current", obsolete = false, removed = true, isLoaded = true }
+	{ type = "removed_item", scriptMissing = false, fulltype = "NewMusic.LootRepDeviceRecordPlayerStoreTopUp", registeryID = 12727, existsVanilla = false, isModded = true, modID = "NewMusic", obsolete = false, removed = true, isLoaded = false }
+};

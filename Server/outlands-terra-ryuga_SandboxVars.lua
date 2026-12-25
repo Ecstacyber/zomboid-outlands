@@ -908,21 +908,21 @@ SandboxVars = {
         -- 4 = None
         -- 5 = Random
         -- 6 = Random between Normal and None
-        Memory = 2,
+        Memory = 5,
         -- Zombie vision radius. Default = Random between Normal and Poor
         -- 1 = Eagle
         -- 2 = Normal
         -- 3 = Poor
         -- 4 = Random
         -- 5 = Random between Normal and Poor
-        Sight = 5,
+        Sight = 4,
         -- Zombie hearing radius. Default = Random between Normal and Poor
         -- 1 = Pinpoint
         -- 2 = Normal
         -- 3 = Poor
         -- 4 = Random
         -- 5 = Random between Normal and Poor
-        Hearing = 5,
+        Hearing = 4,
         -- Activates the new advanced stealth mechanics, which allows you to hide from zombies behind cars, takes traits and weather into account, and much more.
         SpottedLogic = true,
         -- If zombies that have not seen/heard player can attack doors and constructions while roaming.
@@ -2961,7 +2961,7 @@ SandboxVars = {
         -- Determines the chance of breaking car windows when a Player fails an attempt to pry them open. Min: 0 Max: 100 Default: 20
         CarWindowShatterChance = 20,
         -- Toggles a custom User Interface that displays a gun's ammunition type, current ammo, state, etc. when one is equipped.
-        GunStats = true,
+        GunStats = false,
         -- Enables/disables the menu to automatically reload all selected magazines.
         ReloadAllMags = true,
         -- Enables/disables the menu to directly replace dirty bandages.
@@ -3079,7 +3079,7 @@ SandboxVars = {
         -- 2 = Normal
         -- 3 = High
         -- 4 = Very High
-        ListeningStrengthMultiplier = 2,
+        ListeningStrengthMultiplier = 1,
         -- Chance of learning a new song when practicing with an instrument. Music level 2 is required to start learning songs. Default = Normal
         -- 1 = Very Difficult
         -- 2 = Difficult
@@ -3686,12 +3686,22 @@ SandboxVars = {
         MaxTurnPenalty = 50,
         -- Maximum reduction in bike speed at 20kg of cargo inside containers. Heavy cargo slows both pedal speeds proportionally; fast pedal stays faster than slow. 0 = no speed penalty. Min: 0 Max: 75 Default: 35
         MaxSpeedPenalty = 35,
-        -- When riding, zombies that physically press against you slow the bike - a single bump bleeds off a little speed, and being surrounded slows you toward a near-stop. Sustained contact from a full surround also knocks you off the bike.
+        -- When riding, zombies that physically press against you slow the bike - a single bump bleeds off a little speed, and being surrounded slows you toward a near-stop. Hitting zombies faster than walking pace can knock you off, and being held by 3 or more zombies does too. Tune it with Zombie Knock-off Risk.
         ZombieSlowdownEnabled = true,
-        -- Scales how hard contacting zombies slow you. 100 = default curve (1 zombie ~85% speed, 4+ near stop). Lower is gentler, higher is harsher. Does not affect the knock-off. Min: 0 Max: 150 Default: 100
+        -- Scales how hard contacting zombies slow you. 100 = default curve (1 zombie ~85% speed, 4+ near stop). Lower is gentler, higher is harsher. Also scales the chance that hitting a zombie knocks you off. Min: 0 Max: 150 Default: 100
         ZombieSlowdownStrength = 100,
         -- How close a zombie must be to count as touching. Higher widens the contact range slightly so zombies count from a touch further out; 0 requires true body overlap. Min: 0 Max: 100 Default: 30
         ZombieContactSensitivity = 30,
+        -- Chance that riding into a zombie faster than walking pace knocks you off the bike, higher when sprinting. 100 = default, 200 = double, 0 = off (only a 4+ zombie surround knocks you off, as before). Min: 0 Max: 200 Default: 100
+        ZombieKnockoffRisk = 100,
+    },
+    BuildableGarageDoor = {
+        -- Set the maximum allowed size for garage doors
+        -- 
+        -- Example:
+        -- 3 mean only 3-tiles doors are allowed (left, middle, right)
+        -- 4 mean 3-tiles and 4-tiles are allowed (left, middle, right) and (left, middle, middle, right) Min: 2 Max: 10 Default: 5
+        MaxSize = 5,
     },
     BunkerGate = {
         -- Closed compounds (a gate at each end of the road, walls all around, watch tower, casemate, sealed military crates) already stand on the main roads into the towns ticked below. They are locked: hack a gate's control panel to take one and open its crates. Each one appears the first time somebody comes near. Turning this off later does not remove those already there.
@@ -3766,6 +3776,18 @@ SandboxVars = {
         KeepOwnership = true,
         -- A powered gate also opens by itself for an allowed player walking up to it (3 tiles), and closes behind them, as it does for vehicles. Off: on foot, open it from its menu.
         AutoOpenOnFoot = false,
+        -- When a powered gate opens by itself for an allowed driver. As soon as a driver is near: within 18 tiles, or further at speed, even parked. Only when driving towards it: a parked car, or one that moves around inside the base, leaves it shut. Never: open it from its menu or with a remote. The gate always closes behind the vehicle. Default = As soon as an allowed driver is near
+        -- 1 = As soon as an allowed driver is near
+        -- 2 = Only when driving towards the gate
+        -- 3 = Never by itself
+        AutoOpenVehicle = 1,
+        -- For mods that add characters who drive. Off: only the vehicles of real players open the gates. On: any driver does, as before (single player).
+        NpcDrivers = false,
+        -- The walls around the platform of the three towers. Lower walls make it easier to look and shoot down in first person (Project Viewpoint). Seen from above only the look changes: the walls never stop a bullet. Towers already built change too. Default = High (1.1 m)
+        -- 1 = High (1.1 m)
+        -- 2 = Medium (0.8 m)
+        -- 3 = Low (0.5 m)
+        TowerWalls = 1,
     },
     Compass_Direction_Indicator = {
         -- On: the direction cone is only drawn while you carry a compass. Off: the direction cone is always drawn. Your position dot on the map is not affected either way.
@@ -4615,7 +4637,11 @@ SandboxVars = {
         -- 1 is the mod's balance. 2 doubles it, 0.5 halves it.
         -- A still never holds more than its own size, so above 1 a full charge can fill the pot and the rest is lost. Min: 0.25 Max: 2.00 Default: 1.00
         StillYield = 1.0,
-        -- How often the four Distilling magazines turn up in loot.
+        -- How long a sealed barrel, metal or wooden, takes to ferment mash, musts and wort.
+        -- 1 is the mod's balance: mash 12 days, cider and grain or rum mash 7, beer 10, wine 14, mead 21. 2 is twice as long, 0.5 half as long.
+        -- Applies to barrels already sealed. Min: 0.25 Max: 4.00 Default: 1.00
+        BarrelFermentTime = 1.0,
+        -- How often the four Distilling and two Home Brewing magazines turn up in loot.
         -- 1 is the mod's balance. 2 is twice as common, 0.5 half as common. 0 means they never spawn, and nobody can learn the recipes they teach unless an admin hands one out.
         -- Read when the world loads. Containers whose loot was already generated keep what they have. Min: 0.00 Max: 4.00 Default: 1.00
         MagazineLoot = 1.0,
@@ -4655,40 +4681,92 @@ SandboxVars = {
         CustomSpawnMultiplier = 1.0,
     },
     NewMusic = {
-        -- Determines how far each client retains tracking for active devices. Set to 0 for infinite range. Min: 0 Max: 36000 Default: 1500
-        MaxTrackingRange = 1500,
-        -- Hard cap on actively synced/playback-managed devices per client. Min: 4 Max: 50 Default: 10
+        -- Sets how many nearby music devices and connected speakers each client can hear at once. Higher values may reduce performance. Min: 1 Max: 100 Default: 10
         ActiveDeviceLimit = 10,
-        -- How fast the battery drains in real life hours. Min: 0.02 Max: 1000.00 Default: 24.00
-        BatteryDrainRate = 24.0,
-        -- How far, in tiles, world playback devices can be heard at max volume. Min: 9 Max: 500 Default: 35
+        -- Sets the maximum distance, in tiles, for world music at full volume. (Will not exceed Music Pack authored distance) Min: 1 Max: 100 Default: 30
         AudioMaxRadius = 35,
-        -- How far, in tiles, zombies are attracted to devices playing at max volume. Attraction range scales down with volume. Min: 9 Max: 200 Default: 105
-        ZombieAttractionRadius = 105,
-        -- Enables disassembly and scrap for New Music devices.
-        Disassembly = true,
-        -- Allows the base mod Zomboid OST items to spawn. Uncheck to disable them.
-        ZomboidOST = false,
-        -- If enabled, vanilla CDs and CD players are replaced by New Music versions.
-        ConvertVanillaCDsAndCDPlayers = true,
-        -- If enabled, cassettes, vinyl records, and CDs can spawn inside their case, cover, or jacket items (if one exists).
+        -- Sets the maximum distance, in tiles, that zombies can hear world music at full volume. Zombie hearing settings may change this distance. Min: 1 Max: 100 Default: 30
+        ZombieAttractionRadius = 30,
+        -- Sets battery life in real-time hours while powered on at normal game speed. Min: 0.02 Max: 1000.00 Default: 5.00
+        BatteryDrainRate = 24.0,
+        -- Allows New Music items to be dismantled for parts.
+        AllowDisassembly = true,
+        -- New Walkmans and CD players found in world loot include headphones.
+        PortablesSpawnWithHeadphones = false,
+        -- Sets how far connected speakers can be placed from a supported device, in tiles. Min: 1 Max: 100 Default: 20
+        MaximumSpeakerDistance = 20,
+        -- Sets how many floors above and below a supported device connected speakers can be placed. Min: 1 Max: 15 Default: 3
+        SpeakerVerticalRange = 3,
+        -- Sets how many speakers can be connected to each supported device. (Should not exceed Device Limit per Client) Min: 1 Max: 100 Default: 5
+        MaximumSpeakersPerDevice = 5,
+        -- Replaces vanilla headphones and earbuds in new loot with New Music versions.
+        RemoveVanillaHeadphones = true,
+        -- Removes vanilla CDs from new loot.
+        RemoveVanillaCDs = true,
+        -- Removes vanilla CD players from new loot.
+        RemoveVanillaCDPlayers = true,
+        -- Adds world loot for music packs without loot locations. Pack-defined loot takes priority and follows media spawn rates. Disable to exclude media with no loot locations.
+        RepresentativeLootSystem = true,
+        -- Spawns media in matching cases when available. Other media spawns loose. Disable to spawn all media loose.
         MediaSpawnsWithCases = true,
-        -- Controls cassette media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.60
+        -- Allows Project Zomboid OST items to appear in world loot.
+        ZomboidOST = false,
+        -- Sets cassette abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
         CassettesSpawnRate = 0.6,
-        -- Controls vinyl media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.30
+        -- Sets vinyl record abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
         VinylRecordsSpawnRate = 0.3,
-        -- Controls CD media spawn intensity. 0.00 disables. Min: 0.00 Max: 4.00 Default: 0.60
+        -- Sets CD abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
         CDsSpawnRate = 0.6,
-        -- Controls walkman spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        -- Sets Walkman abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
         WalkmanSpawnRate = 0.6,
-        -- Controls boombox spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        -- Sets boombox abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
         BoomboxSpawnRate = 0.6,
-        -- Controls CD player spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        -- Sets CD player abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
         CDPlayerSpawnRate = 0.6,
-        -- Controls record player spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
+        -- Sets record player abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
         RecordPlayerSpawnRate = 0.6,
-        -- Controls zombie music-device spawn intensity. Min: 0.00 Max: 4.00 Default: 0.60
-        MusicalZombiesSpawnRate = 0.6,
+        -- Sets Premium Stereo abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
+        PremiumStereoSpawnRate = 0.6,
+        -- Sets the chance for zombies to carry New Music devices or media: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
+        ZombieLootRate = 0.6,
+        -- Music Zombies carrying a Walkman or CD Player also carry headphones.
+        ZombiesHaveHeadphones = true,
+        -- Sets the maximum number of New Music radio consoles in the world. Min: 1 Max: 100 Default: 10
+        MaximumRadioStations = 10,
+        -- Sets the maximum number of playlists each radio station can store. Min: 1 Max: 128 Default: 64
+        PlaylistsPerStation = 64,
+        -- Only administrators can configure, control, or edit commissioned radio stations.
+        AdminOnlyRadioStations = false,
+        -- Sets blank CD-R abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
+        BlankCDRSpawnRate = 0.6,
+        -- Allows CD Drives to be crafted.
+        CraftableCDDrive = true,
+        -- Sets the maximum tracks allowed on newly burned CD-Rs. Min: 1 Max: 256 Default: 99
+        MaximumTracksPerCDR = 99,
+        -- Sets the in-game seconds required to copy each track. Set to 0 for instant copying. Min: 0 Max: 3600 Default: 10
+        CopyTimePerTrack = 10,
+        -- Sets the in-game seconds required to burn each track. Set to 0 for instant burning. Min: 0 Max: 3600 Default: 60
+        BurnTimePerTrack = 60,
+        -- Allows burned CD-Rs in CD Drive media libraries, where they can be used as sources for new CD-Rs.
+        AllowRecordedMediaAsCDRSources = false,
+        -- Sets blank cassette abundance: 0 (none) to 4 (extreme). Default: 0.6. Min: 0.00 Max: 4.00 Default: 0.60
+        BlankCassetteSpawnRate = 0.6,
+        -- Sets the maximum tracks allowed on newly recorded mixtapes. Min: 1 Max: 256 Default: 30
+        MixtapeCapacity = 30,
+        -- Sets the in-game seconds required to record each track. Set to 0 for instant recording. Min: 0 Max: 3600 Default: 60
+        MixTimePerTrack = 60,
+        -- Allows recorded mixtapes in Premium Stereo media libraries, where they can be used as sources for new mixtapes.
+        AllowRecordedMediaAsMixtapeSources = false,
+        -- Allows audible New Music playback to reduce boredom, unhappiness, and stress.
+        MoodMusic = true,
+        -- Sets the number of audible in-game minutes required between mood reductions. Min: 1 Max: 1440 Default: 3
+        MoodInterval = 3,
+        -- Sets how much boredom audible music removes each interval. Min: 0.00 Max: 100.00 Default: 15.00
+        MoodBoredomReduction = 15.0,
+        -- Sets how much unhappiness audible music removes each interval. Min: 0.00 Max: 100.00 Default: 10.00
+        MoodUnhappinessReduction = 10.0,
+        -- Sets how much stress audible music removes each interval. Min: 0.00 Max: 100.00 Default: 10.00
+        MoodStressReduction = 10.0,
     },
     RechargeableBatteries = {
         -- How much time is needed to recharge a 100% empty Battery.  (Time scales with Battery % Level) Min: 0 Max: 1000 Default: 40
@@ -4722,6 +4800,65 @@ SandboxVars = {
         VelocityPercentAcceleration = 200,
         -- Pressing <Run/Sprint + Getting Up/Down> to get up faster will consume this energy in exchange for increasing speed, a higher value will increase energy used. Min: 0.00 Max: 1.00 Default: 0.28
         EnduraceUseWhenAccelerating = 0.28,
+    },
+    RiotAftermath = {
+        -- 0: the cities are wrecked from the start. 7: they look normal for a week. After that they change, block by block, as you come back to them. Min: 0 Max: 365 Default: 0
+        StartDay = 0,
+        -- How much litter, rubbish bags and junk covers city streets. 100 is the normal look. 0 turns it off. Min: 0 Max: 300 Default: 100
+        Trash = 100,
+        -- Trash that trailed into shops through doors and broken windows, and chairs that were knocked over. 100 is the normal look. 0 turns it off. Homes are mostly left alone. Min: 0 Max: 300 Default: 100
+        Interiors = 100,
+        -- How many extra wrecks are left on city streets. 100 is the normal look. 0 turns them off. Has no effect if vehicle spawns are set to None. Min: 0 Max: 300 Default: 100
+        Wrecks = 100,
+        -- How many buildings had a petrol bomb thrown through a window: one charred room, soot up the wall. 100 is the normal look. 0 turns it off. Min: 0 Max: 300 Default: 100
+        BurntBuildings = 100,
+        -- Police lines, burning barricades, triage and evacuation points, army checkpoints, looted shops and pile-ups. This is the share of possible spots that get one. Min: 0 Max: 100 Default: 65
+        Scenes = 65,
+        -- Small scenes between the big ones: a family that never drove off, walls of missing people, bodies under sheets, graves, crashed patrol cars, shops nailed shut. 100 is the normal look. 0 turns them off. Min: 0 Max: 300 Default: 100
+        Stories = 100,
+        -- Fences, razor wire and sandbags around the front door of every police station. Off: no barricades, and the stations stay whole: no fire damage, broken windows or mess. Good for a base. Barricades that already stand in your save are taken down the next time you come by.
+        PoliceStands = true,
+        -- Police lines, burning barricades, cordons and army checkpoints.
+        Roadblocks = true,
+        -- Groups of tents with fires, signs and supplies, and queues for buses that never left.
+        Camps = true,
+        -- Medical tents and rows of body bags at hospitals, car parks and public buildings.
+        Medical = true,
+        -- Crashed cars blocking a road, some with a fire crew. Single wrecks have their own setting.
+        Crashes = true,
+        -- Shops with their stock thrown out on the street, and heaps of rubbish by the bins.
+        Looted = true,
+        -- Chance that a street-facing shop window is already broken. Alarms do not go off. Homes are mostly left alone. Min: 0 Max: 100 Default: 35
+        SmashedWindows = 35,
+        -- Spray paint, posters, missing-person flyers and the marks of search teams on outside walls in the worst-hit areas. Min: 0 Max: 100 Default: 25
+        Graffiti = 25,
+        -- Corpses and blood stains at riot scenes and wrecks. 0 turns them off. Body bags and covered bodies are scenery and always stay. Min: 0 Max: 300 Default: 100
+        Bodies = 100,
+        -- A few police, soldiers, medics and rioters stand around the scenes. 0 leaves the scenes empty. Normal zombie spawns are not changed. Min: 0 Max: 300 Default: 100
+        SceneZombies = 100,
+        -- Smoke rises from some burnt cars in the first three days. It is only smoke and cannot spread.
+        Smoke = true,
+        -- Barricades and wrecks always leave room to drive past. Turn off for fully blocked roads.
+        KeepRoadsOpen = true,
+        -- The further a street is from a centre, the less litter lies there, for about 100 tiles. Off: the trash stops at the edge of the centre. Farms and countryside are never touched.
+        OuterStreets = true,
+        -- On: city streets in an existing save change the next time they load. Areas with player-built things are always left alone. Off: only places you have never been to are changed.
+        ExploredAreas = true,
+        -- What bins, boxes and crates placed by this mod contain. Default = Junk only
+        -- 1 = Empty
+        -- 2 = Junk only
+        -- 3 = Normal loot
+        SceneLoot = 2,
+        -- Off: only the vehicles of the game. On: police cars, ambulances, fire engines, army trucks, ordinary cars and wrecks from your own vehicle mods as well.
+        ModVehicles = false,
+        -- Only used when the setting above is on. How many of the vehicles come from your vehicle mods where the game has its own as well. 0: only where the game has none, such as army trucks. 100: only modded ones, if there are any.
+        -- Police and SWAT cars come from mods more often than the rest.
+        -- Modded vehicles need more power to draw than the ones of the game. Min: 0 Max: 100 Default: 50
+        ModdedCars = 50,
+        -- Finds shopping streets in towns added by other map mods and gives them the same look.
+        ModdedTowns = true,
+        -- Adds a right-click menu that jumps to riot scenes or builds one where you click. Meant for trying the mod out. Scenes you build stay in your save.
+        TestMenu = false,
     },
     SkillRecoveryJournal = {
         -- The amount of experience recovered from reading bound journals.
