@@ -128,7 +128,7 @@ SandboxVars = {
     -- 6 = 0 - 5 Years
     AlarmDecay = 2,
     -- How long after the default start date (July 9, 1993) that plumbing fixtures (eg. sinks) stop being infinite sources of water. Min: -1 Max: 2147483647 Default: 14
-    WaterShutModifier = 21,
+    WaterShutModifier = 28,
     -- How long after the default start date (July 9, 1993) that the world's electricity turns off for good. Min: -1 Max: 2147483647 Default: 14
     ElecShutModifier = 21,
     -- How long alarm batteries can last for after the power shuts off. Min: -1 Max: 2147483647 Default: 14
@@ -498,7 +498,7 @@ SandboxVars = {
     -- 6 = Full
     InitialGas = 2,
     -- If enabled, gas pumps will never run out of fuel
-    FuelStationGasInfinite = false,
+    FuelStationGasInfinite = true,
     -- The minimum amount of gasoline that can spawn in gas pumps. Check the "Advanced" box below to use a custom amount. Min: 0.00 Max: 1.00 Default: 0.00
     FuelStationGasMin = 0.0,
     -- The maximum amount of gasoline that can spawn in gas pumps. Check the "Advanced" box below to use a custom amount. Min: 0.00 Max: 1.00 Default: 0.80
@@ -908,21 +908,21 @@ SandboxVars = {
         -- 4 = None
         -- 5 = Random
         -- 6 = Random between Normal and None
-        Memory = 5,
+        Memory = 2,
         -- Zombie vision radius. Default = Random between Normal and Poor
         -- 1 = Eagle
         -- 2 = Normal
         -- 3 = Poor
         -- 4 = Random
         -- 5 = Random between Normal and Poor
-        Sight = 4,
+        Sight = 2,
         -- Zombie hearing radius. Default = Random between Normal and Poor
         -- 1 = Pinpoint
         -- 2 = Normal
         -- 3 = Poor
         -- 4 = Random
         -- 5 = Random between Normal and Poor
-        Hearing = 4,
+        Hearing = 2,
         -- Activates the new advanced stealth mechanics, which allows you to hide from zombies behind cars, takes traits and weather into account, and much more.
         SpottedLogic = true,
         -- If zombies that have not seen/heard player can attack doors and constructions while roaming.
@@ -1085,6 +1085,45 @@ SandboxVars = {
         Music = 1.0,
         -- Min: 0.00 Max: 1000.00 Default: 1.00
         Insanity = 1.0,
+    },
+    CurlUp = {
+        -- How much unhappiness to remove (negative) or add (positive) every game world minute while you're curled up.
+        --  Min: -100.00 Max: 100.00 Default: -1.66
+        UnhappinessPerMinute = -1.66,
+        -- If "Unhappiness Per Minute" is negative, this is the minimum unhappiness below which curling up won't reduce unhappiness.
+        -- Otherwise, this is the maximum unhappiness above which curling up won't add unhappiness.
+        --  Min: 0.00 Max: 100.00 Default: 30.00
+        UnhappinessLimit = 30.0,
+        -- How much stress to remove (negative) or add (positive) every game world minute while you're curled up.
+        -- Note that nicotine stress isn't affected.
+        --  Min: -100.00 Max: 100.00 Default: -3.33
+        StressPerMinute = -3.33,
+        -- If "Stress Per Minute" is negative, this is the minimum stress below which curling up won't reduce stress.
+        -- Otherwise, this is the maximum stress above which curling up won't add stress.
+        --  Min: 0.00 Max: 100.00 Default: 0.00
+        StressLimit = 0.0,
+        -- You'll only get warm up bonus if your temperature is below this.
+        -- 
+        -- 36.5 is when "Chilly" moodle appears.
+        --  Min: 24.90 Max: 41.10 Default: 36.50
+        TemperatureThreshold = 36.5,
+        -- Metabolic target when you're curled up, helps you warm up.
+        -- 
+        -- When you're sitting it's 1.0, walking is 3.1, running is 6.9, sprinting is 9.5.
+        --  Min: 1.00 Max: 10.30 Default: 3.00
+        WarmUpRate = 3.0,
+        -- Turning this on forcefully enables vignette for every player, and makes them use the vignette settings below.
+        -- 
+        ForceVignette = false,
+        -- Alpha of the vignette overlay, forced if "Force Vignette Settings" is ticked.
+        --  Min: 0.00 Max: 1.00 Default: 0.99
+        ForcedVignetteAlpha = 0.99,
+        -- How long it takes for vignette to fade in, forced if "Force Vignette Settings" is ticked.
+        --  Min: 0 Max: 60000 Default: 2000
+        ForcedVignetteFadeInTime = 2000,
+        -- How long it takes for vignette to fade out, forced if "Force Vignette Settings" is ticked.
+        --  Min: 0 Max: 60000 Default: 500
+        ForcedVignetteFadeOutTime = 500,
     },
     UnifiedCarryWeightFramework = {
         -- PZ hardcoded on java-side to not allow player to carry more than 50kg/lb of items. If you run java mod that removes this limit, then you don't have to cap max weight at 50 and you should uncheck this box.
@@ -3861,45 +3900,6 @@ SandboxVars = {
         -- Minimum time between lines of speech. Repeating the same category of line takes 3x this long. Min: 1 Max: 3600 Default: 1
         SpeechCooldown = 1,
     },
-    CurlUp = {
-        -- How much unhappiness to remove (negative) or add (positive) every game world minute while you're curled up.
-        --  Min: -100.00 Max: 100.00 Default: -1.66
-        UnhappinessPerMinute = -1.66,
-        -- If "Unhappiness Per Minute" is negative, this is the minimum unhappiness below which curling up won't reduce unhappiness.
-        -- Otherwise, this is the maximum unhappiness above which curling up won't add unhappiness.
-        --  Min: 0.00 Max: 100.00 Default: 30.00
-        UnhappinessLimit = 30.0,
-        -- How much stress to remove (negative) or add (positive) every game world minute while you're curled up.
-        -- Note that nicotine stress isn't affected.
-        --  Min: -100.00 Max: 100.00 Default: -3.33
-        StressPerMinute = -3.33,
-        -- If "Stress Per Minute" is negative, this is the minimum stress below which curling up won't reduce stress.
-        -- Otherwise, this is the maximum stress above which curling up won't add stress.
-        --  Min: 0.00 Max: 100.00 Default: 0.00
-        StressLimit = 0.0,
-        -- You'll only get warm up bonus if your temperature is below this.
-        -- 
-        -- 36.5 is when "Chilly" moodle appears.
-        --  Min: 24.90 Max: 41.10 Default: 36.50
-        TemperatureThreshold = 36.5,
-        -- Metabolic target when you're curled up, helps you warm up.
-        -- 
-        -- When you're sitting it's 1.0, walking is 3.1, running is 6.9, sprinting is 9.5.
-        --  Min: 1.00 Max: 10.30 Default: 3.00
-        WarmUpRate = 3.0,
-        -- Turning this on forcefully enables vignette for every player, and makes them use the vignette settings below.
-        -- 
-        ForceVignette = false,
-        -- Alpha of the vignette overlay, forced if "Force Vignette Settings" is ticked.
-        --  Min: 0.00 Max: 1.00 Default: 0.99
-        ForcedVignetteAlpha = 0.99,
-        -- How long it takes for vignette to fade in, forced if "Force Vignette Settings" is ticked.
-        --  Min: 0 Max: 60000 Default: 2000
-        ForcedVignetteFadeInTime = 2000,
-        -- How long it takes for vignette to fade out, forced if "Force Vignette Settings" is ticked.
-        --  Min: 0 Max: 60000 Default: 500
-        ForcedVignetteFadeOutTime = 500,
-    },
     Explosives = {
         -- Off by default. When enabled, the mod's custom throw arc and ground-target marker also apply to vanilla Pipe Bombs, Aerosol Bombs, Smoke Bombs, Flame Traps, Noise Traps, Firecrackers, and Molotov Cocktails (including their sensor, remote, and timer variants where they exist), instead of only this mod's own grenades.
         VanillaBallisticsEnabled = false,
@@ -4249,26 +4249,16 @@ SandboxVars = {
         RequireConstructionPaint = true,
     },
     LTP = {
-        -- Allow players to mine or chisel Salt Licks using a hammer + chisel or a pickaxe. The reward scales based on players Masonry skill level.
-        EnableHarvestSaltLick = true,
-        -- Default = Normal (100%)
-        -- 1 = Very Fast (25%)
-        -- 2 = Fast (50%)
-        -- 3 = Normal (100%)
-        -- 4 = Slow (150%)
-        -- 5 = Very Slow (200%)
-        -- 6 = Extremely Slow (300%)
-        SaltLickChiselTimeMultiplier = 3,
-        -- Default = Normal (100%)
-        -- 1 = Very Fast (25%)
-        -- 2 = Fast (50%)
-        -- 3 = Normal (100%)
-        -- 4 = Slow (150%)
-        -- 5 = Very Slow (200%)
-        -- 6 = Extremely Slow (300%)
-        SaltLickMineTimeMultiplier = 3,
+        -- Has no setting affect; just satisfies my OCD by creating a sweet category heading. Thank you for deciding to use my mod!
+        HEADINGFEATURES = false,
         -- Allow players to mine or chisel Boulders using a hammer + chisel or a pickaxe. The reward scales based on players Masonry skill level.
         EnableHarvestBoulder = true,
+        -- When enabled, a set perventage of Salt Rock is gained when harvesting a boulder along with Stone. Default= Enabled
+        EnableSaltRockFromBoulders = true,
+        -- Allow players to mine or chisel Salt Licks using a hammer + chisel or a pickaxe. The reward scales based on players Masonry skill level.
+        EnableHarvestSaltLick = true,
+        -- Has no setting affect; just satisfies my OCD by creating a sweet category heading. Thank you for deciding to use my mod!
+        HEADINGHARVESTING = false,
         -- Default = Normal (100%)
         -- 1 = Very Fast (25%)
         -- 2 = Fast (50%)
@@ -4285,23 +4275,30 @@ SandboxVars = {
         -- 5 = Very Slow (200%)
         -- 6 = Extremely Slow (300%)
         BoulderMineTimeMultiplier = 3,
-        -- When enabled, a set perventage of Salt Rock is gained when harvesting a boulder along with Stone. Default= Enabled
-        EnableSaltRockFromBoulders = true,
+        -- Default = Normal (100%)
+        -- 1 = Very Fast (25%)
+        -- 2 = Fast (50%)
+        -- 3 = Normal (100%)
+        -- 4 = Slow (150%)
+        -- 5 = Very Slow (200%)
+        -- 6 = Extremely Slow (300%)
+        SaltLickChiselTimeMultiplier = 3,
+        -- Default = Normal (100%)
+        -- 1 = Very Fast (25%)
+        -- 2 = Fast (50%)
+        -- 3 = Normal (100%)
+        -- 4 = Slow (150%)
+        -- 5 = Very Slow (200%)
+        -- 6 = Extremely Slow (300%)
+        SaltLickMineTimeMultiplier = 3,
         -- Sets the percentage of Salt Rock gained when harvesting a Boulder. Default = 20%
         -- 1 = 20%
         -- 2 = 40%
         -- 3 = 60%
         -- 4 = 80%
         SaltRockFromBouldersPercent = 1,
-        -- Controls the loot rarity of LTPE preserved foods. Does not affect vanilla items or other mods. Default = Normal (100%)
-        -- 1 = None (0%)
-        -- 2 = Extremely Rare (10%)
-        -- 3 = Rare (25%)
-        -- 4 = Normal (100%)
-        -- 5 = Common (200%)
-        -- 6 = Very Common (300%)
-        -- 7 = Abundant (500%)
-        PreservedFoodsLootRarity = 4,
+        -- Has no setting affect; just satisfies my OCD by creating a sweet category heading. Thank you for deciding to use my mod!
+        HEADINGRARITY = false,
         -- Controls the loot rarity of LTPE juice bottles and jars. Does not affect vanilla items or other mods. Default = Normal (100%)
         -- 1 = None (0%)
         -- 2 = Extremely Rare (10%)
@@ -4311,6 +4308,15 @@ SandboxVars = {
         -- 6 = Very Common (300%)
         -- 7 = Abundant (500%)
         BeveragesLootRarity = 4,
+        -- Controls the loot rarity of LTPE preserved foods. Does not affect vanilla items or other mods. Default = Normal (100%)
+        -- 1 = None (0%)
+        -- 2 = Extremely Rare (10%)
+        -- 3 = Rare (25%)
+        -- 4 = Normal (100%)
+        -- 5 = Common (200%)
+        -- 6 = Very Common (300%)
+        -- 7 = Abundant (500%)
+        PreservedFoodsLootRarity = 4,
         -- Controls the loot rarity of LTPE preservation ingredients. Does not affect vanilla items or other mods. Default = Normal (100%)
         -- 1 = None (0%)
         -- 2 = Extremely Rare (10%)
@@ -4329,38 +4335,8 @@ SandboxVars = {
         -- 6 = Very Common (300%)
         -- 7 = Abundant (500%)
         SeedsAgriculturalProductsLootRarity = 4,
-        -- Default = Never Expires
-        -- 1 = Never Expires
-        -- 2 = Very Slow (2400 Days)
-        -- 3 = Slow (1200 Days)
-        -- 4 = Normal (600 Days)
-        -- 5 = Fast (300 Days)
-        -- 6 = Very Fast (120 Days)
-        CuredMeatSpoilageMultiplier = 1,
-        -- Default = Never Expires
-        -- 1 = Never Expires
-        -- 2 = Very Slow (2400 Days)
-        -- 3 = Slow (1200 Days)
-        -- 4 = Normal (600 Days)
-        -- 5 = Fast (300 Days)
-        -- 6 = Very Fast (120 Days)
-        PemmicanSpoilageMultiplier = 1,
-        -- Default = Never Expires
-        -- 1 = Never Expires
-        -- 2 = Very Slow (2400 Days)
-        -- 3 = Slow (1200 Days)
-        -- 4 = Normal (600 Days)
-        -- 5 = Fast (300 Days)
-        -- 6 = Very Fast (120 Days)
-        CannedPemmicanSpoilageMultiplier = 1,
-        -- Days till 'Rotten' measured in days. Default = Never Expires
-        -- 1 = Never Expires
-        -- 2 = Very Slow (1460 Days)
-        -- 3 = Slow (730 Days)
-        -- 4 = Normal (365 Days)
-        -- 5 = Fast (183 Days)
-        -- 6 = Very Fast (73 Days)
-        JamSpreadSpoilageMultiplier = 1,
+        -- Has no setting affect; just satisfies my OCD by creating a sweet category heading. Thank you for deciding to use my mod!
+        HEADINGSPOILAGE = false,
         -- Days till 'Rotten' measured in days. Default = Never Expires
         -- 1 = Never Expires
         -- 2 = Very Slow (240 Days)
@@ -4369,6 +4345,22 @@ SandboxVars = {
         -- 5 = Fast (30 Days)
         -- 6 = Very Fast (12 Days)
         AvocadoSpreadSpoilageMultiplier = 1,
+        -- Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (2400 Days)
+        -- 3 = Slow (1200 Days)
+        -- 4 = Normal (600 Days)
+        -- 5 = Fast (300 Days)
+        -- 6 = Very Fast (120 Days)
+        CannedPemmicanSpoilageMultiplier = 1,
+        -- Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (2400 Days)
+        -- 3 = Slow (1200 Days)
+        -- 4 = Normal (600 Days)
+        -- 5 = Fast (300 Days)
+        -- 6 = Very Fast (120 Days)
+        CuredMeatSpoilageMultiplier = 1,
         -- Days till 'Rotten' measured in days. Default = Never Expires
         -- 1 = Never Expires
         -- 2 = Very Slow (1460 Days)
@@ -4376,7 +4368,15 @@ SandboxVars = {
         -- 4 = Normal (365 Days)
         -- 5 = Fast (183 Days)
         -- 6 = Very Fast (73 Days)
-        NutSpreadSpoilageMultiplier = 1,
+        JamSpreadSpoilageMultiplier = 1,
+        -- Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (2400 Days)
+        -- 3 = Slow (1200 Days)
+        -- 4 = Normal (600 Days)
+        -- 5 = Fast (300 Days)
+        -- 6 = Very Fast (120 Days)
+        DriedJerkySpoilageMultiplier = 1,
         -- Days till 'Rotten' measured in days. Default = Never Expires
         -- 1 = Never Expires
         -- 2 = Very Slow (480 Days)
@@ -4385,6 +4385,22 @@ SandboxVars = {
         -- 5 = Fast (60 Days)
         -- 6 = Very Fast (24 Days)
         MincedGarlicSpoilageMultiplier = 1,
+        -- Days till 'Rotten' measured in days. Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (1460 Days)
+        -- 3 = Slow (730 Days)
+        -- 4 = Normal (365 Days)
+        -- 5 = Fast (183 Days)
+        -- 6 = Very Fast (73 Days)
+        NutSpreadSpoilageMultiplier = 1,
+        -- Default = Never Expires
+        -- 1 = Never Expires
+        -- 2 = Very Slow (2400 Days)
+        -- 3 = Slow (1200 Days)
+        -- 4 = Normal (600 Days)
+        -- 5 = Fast (300 Days)
+        -- 6 = Very Fast (120 Days)
+        PemmicanSpoilageMultiplier = 1,
     },
     ZombieVirusVaccineBETA = {
         -- <BHC>Do NOT change this. DEV ONLY. <RGB:1,1,1><LINE> Prints a hella lot of debug info in console.
@@ -4768,6 +4784,10 @@ SandboxVars = {
         -- Sets how much stress audible music removes each interval. Min: 0.00 Max: 100.00 Default: 10.00
         MoodStressReduction = 10.0,
     },
+    PZMagReload = {
+        -- Also play the visible magazine reload for guns from weapon mods that were not tested with this mod. Off: those guns keep their own reload.
+        AnimateUntested = false,
+    },
     RechargeableBatteries = {
         -- How much time is needed to recharge a 100% empty Battery.  (Time scales with Battery % Level) Min: 0 Max: 1000 Default: 40
         CraftTimeBase = 40,
@@ -4838,7 +4858,7 @@ SandboxVars = {
         SceneZombies = 100,
         -- Smoke rises from some burnt cars in the first three days. It is only smoke and cannot spread.
         Smoke = true,
-        -- Barricades and wrecks always leave room to drive past. Turn off for fully blocked roads.
+        -- Every road in the towns keeps one lane open, so you and NPCs from other mods can drive through. Roads that were closed off at a crossing are blocked, but there is always a way round. Turn off for more blocked roads.
         KeepRoadsOpen = true,
         -- The further a street is from a centre, the less litter lies there, for about 100 tiles. Off: the trash stops at the edge of the centre. Farms and countryside are never touched.
         OuterStreets = true,
@@ -4849,9 +4869,16 @@ SandboxVars = {
         -- 2 = Junk only
         -- 3 = Normal loot
         SceneLoot = 2,
-        -- Off: only the vehicles of the game. On: police cars, ambulances, fire engines, army trucks, ordinary cars and wrecks from your own vehicle mods as well.
+        -- How much of their normal loot these cars keep, police and SWAT cars included. It comes on top of the loot settings of your world. 0: empty. 100: all of it.
+        -- There are never any guns or ammo in them. Cars the game places itself are not changed. Min: 0 Max: 100 Default: 25
+        VehicleLoot = 25,
+        -- How many of the cars in roadblocks, checkpoints, pile-ups and other scenes are really there. 100 is the normal look. If Vehicle Spawn Rate is Very Low, there are far fewer in any case. Min: 0 Max: 100 Default: 100
+        SceneCars = 100,
+        -- On: if one of your mods adds military vehicles, they replace the camo pickups at checkpoints and in other army scenes. No such mod, nothing changes. Off: always the camo pickups of the game. Works on its own, whatever the next setting says.
+        ArmyVehicles = true,
+        -- Off: only the vehicles of the game. On: police cars, ambulances, fire engines, ordinary cars and wrecks from your own vehicle mods as well. Military vehicles have their own setting.
         ModVehicles = false,
-        -- Only used when the setting above is on. How many of the vehicles come from your vehicle mods where the game has its own as well. 0: only where the game has none, such as army trucks. 100: only modded ones, if there are any.
+        -- Only used when the setting above is on. How many of the vehicles come from your vehicle mods where the game has its own as well. 0: only where the game has none, such as buses. 100: only modded ones, if there are any.
         -- Police and SWAT cars come from mods more often than the rest.
         -- Modded vehicles need more power to draw than the ones of the game. Min: 0 Max: 100 Default: 50
         ModdedCars = 50,
