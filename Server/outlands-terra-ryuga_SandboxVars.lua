@@ -3803,6 +3803,23 @@ SandboxVars = {
         -- 2 = Only when there is power
         -- 3 = Never
         AccessCard = 2,
+        -- Multiplayer. The owner of a gate or building can set a code on it, and whoever entered it once may open it. Never (default): no code can be set, and those already set do nothing. Only with power: the panel is electric. Default = Never
+        -- 1 = Always, with or without power
+        -- 2 = Only when there is power
+        -- 3 = Never
+        AccessCode = 3,
+        -- From 4 to 8. Codes already set keep their length. Min: 4 Max: 8 Default: 4
+        CodeLength = 4,
+        -- After this many wrong codes in a row, the panel does not answer that player for a minute. Min: 1 Max: 10 Default: 3
+        CodeTries = 3,
+        -- From 1 to 5. After this many wrong codes on the same gate or building, whoever entered them, a siren draws the zombies. The count starts again after a right code or 10 minutes. Min: 1 Max: 5 Default: 5
+        CodeAlarm = 5,
+        -- The siren of a missed hack or of too many wrong codes. 0: no siren. Min: 0 Max: 600 Default: 60
+        AlarmSeconds = 60,
+        -- How far the zombies hear the siren. 0: no siren. Min: 0 Max: 500 Default: 250
+        AlarmRadius = 250,
+        -- The level it takes to build the gates, walls, towers and casemates. 0: anybody can, with the tools and materials. Min: 0 Max: 10 Default: 6
+        BuildLevel = 6,
         -- Without power a gate is pushed by hand: the Strength level it takes. Never asked of its owner. Min: 0 Max: 10 Default: 6
         GateStrength = 6,
         -- Without power: the share of the endurance bar (in percent) spent each time a gate is opened or closed by hand, for a character with Fitness 0. Each level of Fitness takes 7 percent of it off: 65 percent of it at Fitness 5, 30 percent at Fitness 10. Min: 0 Max: 100 Default: 15
@@ -3815,11 +3832,13 @@ SandboxVars = {
         KeepOwnership = true,
         -- A powered gate also opens by itself for an allowed player walking up to it (3 tiles), and closes behind them, as it does for vehicles. Off: on foot, open it from its menu.
         AutoOpenOnFoot = false,
-        -- When a powered gate opens by itself for an allowed driver. As soon as a driver is near: within 18 tiles, or further at speed, even parked. Only when driving towards it: a parked car, or one that moves around inside the base, leaves it shut. Never: open it from its menu or with a remote. The gate always closes behind the vehicle. Default = As soon as an allowed driver is near
+        -- When a powered gate opens by itself for a vehicle with somebody allowed on board, driver or passenger. As soon as it is near (distance below), or further at speed, even parked. Only when driving towards it: a parked car, or one that moves around inside the base, leaves it shut. Never: open it from its menu or with a remote. The gate always closes behind the vehicle. Default = As soon as an allowed driver is near
         -- 1 = As soon as an allowed driver is near
         -- 2 = Only when driving towards the gate
         -- 3 = Never by itself
         AutoOpenVehicle = 1,
+        -- In tiles. A gate opens sooner for a vehicle that comes fast. Min: 4 Max: 40 Default: 18
+        AutoOpenDistance = 18,
         -- For mods that add characters who drive. Off: only the vehicles of real players open the gates. On: any driver does, as before (single player).
         NpcDrivers = false,
         -- The walls around the platform of the three towers. Lower walls make it easier to look and shoot down in first person (Project Viewpoint). Seen from above only the look changes: the walls never stop a bullet. Towers already built change too. Default = High (1.1 m)
@@ -3827,6 +3846,8 @@ SandboxVars = {
         -- 2 = Medium (0.8 m)
         -- 3 = Low (0.5 m)
         TowerWalls = 1,
+        -- A zombie caught between the two steel blocks dies. Off: the blocks close on it without hurting it.
+        CrushZombies = false,
     },
     Compass_Direction_Indicator = {
         -- On: the direction cone is only drawn while you carry a compass. Off: the direction cone is always drawn. Your position dot on the map is not affected either way.
@@ -4787,6 +4808,8 @@ SandboxVars = {
     PZMagReload = {
         -- Also play the visible magazine reload for guns from weapon mods that were not tested with this mod. Off: those guns keep their own reload.
         AnimateUntested = false,
+        -- Vanilla pistols keep the slide back when you shoot them empty, until you reload. It's just visual.
+        SlideLock = true,
     },
     RechargeableBatteries = {
         -- How much time is needed to recharge a 100% empty Battery.  (Time scales with Battery % Level) Min: 0 Max: 1000 Default: 40
@@ -4822,70 +4845,89 @@ SandboxVars = {
         EnduraceUseWhenAccelerating = 0.28,
     },
     RiotAftermath = {
-        -- 0: the cities are wrecked from the start. 7: they look normal for a week. After that they change, block by block, as you come back to them. Min: 0 Max: 365 Default: 0
+        -- 0: the towns are wrecked from the start. 7: they look normal for a week. After that they change, block by block, as you come back to them. Min: 0 Max: 365 Default: 0
         StartDay = 0,
-        -- How much litter, rubbish bags and junk covers city streets. 100 is the normal look. 0 turns it off. Min: 0 Max: 300 Default: 100
+        -- The further from the centre, the less there is, up to the last houses. Schools and shops further out are looted as well. Off: only the centres. Farms and countryside are never touched.
+        OuterStreets = true,
+        -- Gives shopping streets in towns from map mods the same look.
+        ModdedTowns = true,
+        -- On: streets in an existing save change the next time they load. Places with player-built things are always left alone. Off: only places you have never been to are changed.
+        ExploredAreas = true,
+        -- ENABLE THIS FOR NPC MODS!!! On: every road in the towns keeps one lane free from end to end, for you and for NPCs from other mods. All barricades, roadblocks and checkpoints have been split open in the middle. Off: about one in three has been split open, the others close the whole road, and more is in the way.
+        KeepRoadsOpen = true,
+        -- For slow PCs. About a third of the trash, half the wrecks and bodies, fewer scene cars and zombies, and no smoke. The work is spread over more frames as well. When you drive fast, some things may turn up a little later. Streets that are already done keep what they have.
+        LowEnd = false,
+        -- How much trash lies in the streets. 100: normal. 0: none at all, indoors and in scenes as well. Min: 0 Max: 300 Default: 100
         Trash = 100,
-        -- Trash that trailed into shops through doors and broken windows, and chairs that were knocked over. 100 is the normal look. 0 turns it off. Homes are mostly left alone. Min: 0 Max: 300 Default: 100
-        Interiors = 100,
-        -- How many extra wrecks are left on city streets. 100 is the normal look. 0 turns them off. Has no effect if vehicle spawns are set to None. Min: 0 Max: 300 Default: 100
-        Wrecks = 100,
-        -- How many buildings had a petrol bomb thrown through a window: one charred room, soot up the wall. 100 is the normal look. 0 turns it off. Min: 0 Max: 300 Default: 100
-        BurntBuildings = 100,
-        -- Police lines, burning barricades, triage and evacuation points, army checkpoints, looted shops and pile-ups. This is the share of possible spots that get one. Min: 0 Max: 100 Default: 65
-        Scenes = 65,
-        -- Small scenes between the big ones: a family that never drove off, walls of missing people, bodies under sheets, graves, crashed patrol cars, shops nailed shut. 100 is the normal look. 0 turns them off. Min: 0 Max: 300 Default: 100
-        Stories = 100,
-        -- Fences, razor wire and sandbags around the front door of every police station. Off: no barricades, and the stations stay whole: no fire damage, broken windows or mess. Good for a base. Barricades that already stand in your save are taken down the next time you come by.
-        PoliceStands = true,
-        -- Police lines, burning barricades, cordons and army checkpoints.
-        Roadblocks = true,
-        -- Groups of tents with fires, signs and supplies, and queues for buses that never left.
-        Camps = true,
-        -- Medical tents and rows of body bags at hospitals, car parks and public buildings.
-        Medical = true,
-        -- Crashed cars blocking a road, some with a fire crew. Single wrecks have their own setting.
-        Crashes = true,
-        -- Shops with their stock thrown out on the street, and heaps of rubbish by the bins.
-        Looted = true,
-        -- Chance that a street-facing shop window is already broken. Alarms do not go off. Homes are mostly left alone. Min: 0 Max: 100 Default: 35
-        SmashedWindows = 35,
-        -- Spray paint, posters, missing-person flyers and the marks of search teams on outside walls in the worst-hit areas. Min: 0 Max: 100 Default: 25
+        -- Black and torn trash bags at the kerb, beside houses and in scenes.
+        TrashBags = true,
+        -- Bikes, fallen bins and benches, crates, pallets and other things left on pavements and along walls.
+        LooseThings = true,
+        -- Cardboard boxes and shopping carts, wherever they would stand.
+        BoxesCarts = true,
+        -- How many outside walls in the worst-hit areas have paint or paper on them. 25: normal. 0: none. Min: 0 Max: 100 Default: 25
         Graffiti = 25,
-        -- Corpses and blood stains at riot scenes and wrecks. 0 turns them off. Body bags and covered bodies are scenery and always stay. Min: 0 Max: 300 Default: 100
+        -- Graffiti and what people wrote on the walls. Off: only posters.
+        SprayPaint = true,
+        -- Posters, missing persons and notices of the county. Off: only graffiti.
+        Posters = true,
+        -- Houses near the centres that the county has closed: tape on every door and window, a notice, and what the people in white left in the yard. 100: about 3 in 5 close to a centre, fewer further out. 0: none. Min: 0 Max: 150 Default: 100
+        TapedHouses = 100,
+        -- The marks that search teams sprayed beside front doors.
+        HouseMarks = true,
+        -- A few shops whose owners nailed planks over the windows in time.
+        BoardedShops = true,
+        -- Chance that a shop window facing the street is broken. Alarms do not go off. Homes are mostly left alone. 0: none. Min: 0 Max: 100 Default: 35
+        SmashedWindows = 35,
+        -- Buildings where a petrol bomb went through a window: one charred room, soot up the wall. 100: normal. 0: none. Min: 0 Max: 300 Default: 100
+        BurntBuildings = 100,
+        -- Trash inside buildings and furniture that was knocked over. Homes get much less of it than shops and schools. It goes up and down with the trash in the streets. 100: normal. 0: none. Min: 0 Max: 300 Default: 100
+        Interiors = 100,
+        -- Camp beds in the gyms of schools, and the queue outside.
+        Shelters = true,
+        -- How many of the possible spots get one of the scenes below. 65: normal. 0: no scenes at all. Min: 0 Max: 100 Default: 65
+        Scenes = 65,
+        -- Fences, razor wire and sandbags around the front door of every police station. Off: the stations stay whole, with no damage or mess. Good for a base. Barricades that already stand in your save are taken down the next time you come by.
+        PoliceStands = true,
+        -- Police lines, burning barricades, cordons and army checkpoints. A lane leads through about one in three, or through all of them with Keep Roads Drivable on.
+        Roadblocks = true,
+        -- Queues for buses that never left, at the car parks of big shops.
+        EvacPoints = true,
+        -- Tents with fires, signs and supplies.
+        Camps = true,
+        -- Triage tents and rows of body bags at hospitals and in car parks.
+        Medical = true,
+        -- Crashed cars across a road, some with a fire crew. Single wrecks have their own setting.
+        Crashes = true,
+        -- Shops with their stock thrown out on the street, and heaps of trash by the bins.
+        Looted = true,
+        -- Things between the big scenes: a family that never drove off, graves, crashed patrol cars, a night watch round a fire. 100: normal. 0: none. Min: 0 Max: 300 Default: 100
+        Stories = 100,
+        -- Corpses and blood in the streets, at scenes and wrecks. 100: normal. 0: none. Min: 0 Max: 300 Default: 100
         Bodies = 100,
-        -- A few police, soldiers, medics and rioters stand around the scenes. 0 leaves the scenes empty. Normal zombie spawns are not changed. Min: 0 Max: 300 Default: 100
+        -- Body bags and bodies under sheets. They are scenery, nobody gets up.
+        BodyBags = true,
+        -- A few police, soldiers, medics and rioters around the scenes. Normal zombie spawns are not changed. 100: normal. 0: none. Min: 0 Max: 300 Default: 100
         SceneZombies = 100,
+        -- Crashed and burnt cars on their own. 100: normal. 0: none. There are none either if vehicle spawns are set to None. Min: 0 Max: 300 Default: 100
+        Wrecks = 100,
+        -- How many of the cars in roadblocks, pile-ups and other scenes are there. 100: normal. 0: none. With very few vehicle spawns there are fewer in any case. Min: 0 Max: 100 Default: 100
+        SceneCars = 100,
         -- Smoke rises from some burnt cars in the first three days. It is only smoke and cannot spread.
         Smoke = true,
-        -- Every road in the towns keeps one lane open, so you and NPCs from other mods can drive through. Roads that were closed off at a crossing are blocked, but there is always a way round. Turn off for more blocked roads.
-        KeepRoadsOpen = true,
-        -- The further a street is from a centre, the less litter lies there, for about 100 tiles. Off: the trash stops at the edge of the centre. Farms and countryside are never touched.
-        OuterStreets = true,
-        -- On: city streets in an existing save change the next time they load. Areas with player-built things are always left alone. Off: only places you have never been to are changed.
-        ExploredAreas = true,
-        -- What bins, boxes and crates placed by this mod contain. Default = Junk only
+        -- If one of your mods adds military vehicles, they replace the camo pickups in army scenes. Without such a mod nothing changes.
+        ArmyVehicles = true,
+        -- Police cars, ambulances, fire engines, ordinary cars and wrecks from your vehicle mods as well. Off: only the vehicles of the game.
+        ModVehicles = false,
+        -- Only used when the setting above is on. 0: only where the game has none of its own, such as buses. 100: only modded ones, if there are any. Police and SWAT cars come from mods more often than the rest. Modded vehicles need more power to draw. Min: 0 Max: 100 Default: 50
+        ModdedCars = 50,
+        -- What is in the bins, boxes and crates that this mod puts down. Default = Junk only
         -- 1 = Empty
         -- 2 = Junk only
         -- 3 = Normal loot
         SceneLoot = 2,
-        -- How much of their normal loot these cars keep, police and SWAT cars included. It comes on top of the loot settings of your world. 0: empty. 100: all of it.
-        -- There are never any guns or ammo in them. Cars the game places itself are not changed. Min: 0 Max: 100 Default: 25
+        -- How much of their normal loot the cars of this mod keep. It comes on top of the loot settings of your world. 0: empty. 100: all of it. There are never any guns or ammo in them. Cars the game places itself are not changed. Min: 0 Max: 100 Default: 25
         VehicleLoot = 25,
-        -- How many of the cars in roadblocks, checkpoints, pile-ups and other scenes are really there. 100 is the normal look. If Vehicle Spawn Rate is Very Low, there are far fewer in any case. Min: 0 Max: 100 Default: 100
-        SceneCars = 100,
-        -- On: if one of your mods adds military vehicles, they replace the camo pickups at checkpoints and in other army scenes. No such mod, nothing changes. Off: always the camo pickups of the game. Works on its own, whatever the next setting says.
-        ArmyVehicles = true,
-        -- Off: only the vehicles of the game. On: police cars, ambulances, fire engines, ordinary cars and wrecks from your own vehicle mods as well. Military vehicles have their own setting.
-        ModVehicles = false,
-        -- Only used when the setting above is on. How many of the vehicles come from your vehicle mods where the game has its own as well. 0: only where the game has none, such as buses. 100: only modded ones, if there are any.
-        -- Police and SWAT cars come from mods more often than the rest.
-        -- Modded vehicles need more power to draw than the ones of the game. Min: 0 Max: 100 Default: 50
-        ModdedCars = 50,
-        -- Finds shopping streets in towns added by other map mods and gives them the same look.
-        ModdedTowns = true,
-        -- Adds a right-click menu that jumps to riot scenes or builds one where you click. Meant for trying the mod out. Scenes you build stay in your save.
-        TestMenu = false,
     },
     SkillRecoveryJournal = {
         -- The amount of experience recovered from reading bound journals.
@@ -5320,7 +5362,7 @@ SandboxVars = {
         Trait_unfit = true,
         -- Adds 40% of the base chance. Only the strongest trait counts.
         Trait_weak = true,
-        -- Each jerk removes 3–5 points. After ten jerks, each new jerk adds 1–5 points to the chance of snapping. Travel wear requires tension.
+        -- At standard intensity a jerk costs 3–5 durability points. After ten jerks, each new jerk adds 1–5 points to the chance of snapping. A taut rope also wears while moving.
         RopeDurabilityEnabled = true,
         -- Starting durability for a newly attached rope, from 1 to 100%. Wear is applied only when rope durability is enabled. Min: 1 Max: 100 Default: 100
         RopeDurabilityPercent = 100,
@@ -5328,11 +5370,11 @@ SandboxVars = {
         SheetRopeDurabilityEnabled = true,
         -- Starting durability for a newly attached cloth rope, from 1 to 100%. Min: 1 Max: 100 Default: 100
         SheetRopeDurabilityPercent = 100,
-        -- At 50 a fresh sheet rope at 100% breaks on its second hard jerk. Ordinary jerks remove one quarter of this value, rounded down to at least one point. Min: 1 Max: 100 Default: 50
+        -- At standard intensity and a value of 50, a fresh sheet rope at 100% breaks on its second hard jerk. Ordinary jerks remove one quarter of this value, rounded down to at least one point. Min: 1 Max: 100 Default: 50
         SheetRopeJerkDamage = 50,
-        -- Enable to lose 1–2 points per jerk on intact chains. Damaged heavy chains always wear out. Towing eye wear is separate.
+        -- At standard intensity, intact chains lose 1–2 points per jerk. A damaged heavy chain always wears. Towing eye wear is independent.
         HeavyChainDurabilityEnabled = false,
-        -- Starting durability for a newly attached heavy chain, from 1 to 100%. Each qualifying jerk removes 1–2 percentage points; the chain breaks at 0%. Min: 1 Max: 100 Default: 100
+        -- Starting strength for heavy and hooked chains. A damaged chain starts with 70% of this value even when wear on intact chains is disabled. Min: 1 Max: 100 Default: 100
         HeavyChainDurabilityPercent = 100,
         -- Rope and cloth rope lose durability once per real-time minute only while the towline is taut and the towing vehicle moves at least this speed. Heavy chain is affected by jerks only. Min: 0.01 Max: 5.00 Default: 0.05
         WearSpeedThreshold = 0.05,
@@ -5360,6 +5402,18 @@ SandboxVars = {
         ShowMaterialWear = true,
         -- At 50%, dirt appears after 80 tiles on natural ground and becomes heavy after 280. Driving on roads in the rain rinses it off. Zero hides dirt and freezes its level. Min: 0 Max: 500 Default: 50
         DirtRate = 50,
+        -- Standard uses fatigue and panic (1.2x each) and drunkenness (1.9x). Realistic includes all 10 conditions. Multipliers stack. Switching profiles keeps your custom values. Zombies are unaffected. Default = As saved
+        -- 1 = Disabled
+        -- 2 = Standard
+        -- 3 = Realistic
+        -- 4 = Custom
+        -- 5 = As saved
+        StatusMode = 5,
+        -- Scales wear on towlines and towing eyes during jerks and rope wear under load. Advanced values refer to standard intensity. Starting durability and the chance to snap after repeated jerks stay the same. Default = Standard
+        -- 1 = Low (0.5x)
+        -- 2 = Standard
+        -- 3 = High (2x)
+        WearIntensity = 2,
     },
     ZuperCarts = {
         -- Rare: half default chances. Default: balanced chances. Common: double default chances. Custom: use the percentages on each cart page. Editing a percentage automatically selects Custom. Type and location switches apply to every preset. Changes affect future unrolled locations; existing carts stay in the world. Default = Default
